@@ -207,7 +207,7 @@ export const SiteShell: React.FC<{
           <div className="ae-scroll-progress" aria-hidden="true" />
         </header>
 
-        {/* Right-Side Slide-In Overlay Navigation Drawer (01-14) — rendered unconditionally for static SSR */}
+        {/* Right-Side Slide-In Overlay Navigation Drawer (01-16) — rendered unconditionally for static SSR */}
         <div
           id="nav-drawer-backdrop"
           onClick={closeDrawer}
@@ -233,7 +233,7 @@ export const SiteShell: React.FC<{
             transform: drawerOpen ? 'translateX(0)' : 'translateX(100%)',
             transition: 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1)',
           }}
-          className="fixed top-0 right-0 z-[1060] h-full w-full max-w-md glass-drawer flex flex-col justify-between p-6 overflow-y-auto"
+          className="fixed top-0 right-0 z-[1060] h-full w-full max-w-md glass-drawer flex flex-col justify-between p-6 overflow-y-auto overscroll-contain"
         >
           <div>
             <div className="flex items-center justify-between pb-4 border-b border-slate-800/80">
@@ -308,21 +308,29 @@ export const SiteShell: React.FC<{
                     target={route.external ? '_blank' : undefined}
                     rel={route.external ? 'noopener noreferrer' : undefined}
                     onClick={closeDrawer}
-                    className={`drawer-link-item flex items-center gap-3 px-3.5 py-2.5 rounded-lg border text-sm transition-colors ${
+                    className={`drawer-link-item group flex items-center gap-3 px-3.5 py-2.5 rounded-lg border text-sm transition-colors ${
                       active
                         ? 'border-cyan-400/50 bg-cyan-400/10 text-white font-medium'
                         : 'border-transparent hover:border-slate-700 hover:bg-slate-900/70 text-slate-300'
                     }`}
                   >
-                    <span className="font-mono-tabular text-xs text-cyan-400">{route.num}</span>
-                    <span>{route.label}</span>
+                    <span className="font-mono-tabular text-xs text-cyan-400 shrink-0">{route.num}</span>
+                    <span className="flex-1 min-w-0">{route.label}</span>
+                    {route.externalArrow && (
+                      <span
+                        className="text-xs text-slate-400/80 group-hover:text-cyan-300 transition-colors shrink-0"
+                        aria-hidden="true"
+                      >
+                        ↗
+                      </span>
+                    )}
                   </a>
                 );
               })}
             </nav>
           </div>
 
-          <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
+          <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400 shrink-0">
             <span>Powered by Olympiad Edge</span>
             <a
               href="https://github.com/Arithmo-Edge"
@@ -377,39 +385,52 @@ export const SiteShell: React.FC<{
                 </div>
               </div>
 
-              {/* Column 2: 14-Page Showcase Matrix */}
+              {/* Column 2: 16-Portal Showcase Matrix */}
               <div className="lg:col-span-7">
                 <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-300 mb-3">
-                  14-Page Showcase Matrix
+                  16-Portal Showcase Matrix
                 </h3>
                 <nav
-                  aria-label="Footer 14-Page Showcase Matrix"
+                  aria-label="Footer 16-Portal Showcase Matrix"
                   className="grid grid-cols-1 sm:grid-cols-2 gap-x-3 gap-y-1 text-xs text-slate-400"
                 >
-                  {NAV_ROUTES.map((route) => {
-                    const isActive = !route.external && route.href === pageId;
-                    const routeName = route.label.replace(/^\d+\.\s*/, '');
-                    return (
-                      <a
-                        key={route.href}
-                        href={route.href}
-                        target={route.external ? '_blank' : undefined}
-                        rel={route.external ? 'noopener noreferrer' : undefined}
-                        aria-current={isActive ? 'page' : undefined}
-                        className="ae-footer-matrix-link"
-                      >
-                        <span className="flex items-center gap-2 min-w-0">
-                          <span className="font-mono-tabular text-[11px] text-cyan-400 shrink-0">
-                            {route.num}
-                          </span>
-                          <span className="truncate">{routeName}</span>
-                        </span>
-                        <span className="ae-footer-arrow shrink-0" aria-hidden="true">
-                          →
-                        </span>
-                      </a>
-                    );
-                  })}
+                  {[NAV_ROUTES.slice(0, 8), NAV_ROUTES.slice(8, 16)].map((columnRoutes, colIdx) => (
+                    <div key={colIdx} className="grid grid-cols-1 gap-y-1">
+                      {columnRoutes.map((route) => {
+                        const isActive = !route.external && route.href === pageId;
+                        const routeName = route.label.replace(/^\d+\.\s*/, '');
+                        return (
+                          <a
+                            key={route.href}
+                            href={route.href}
+                            target={route.external ? '_blank' : undefined}
+                            rel={route.external ? 'noopener noreferrer' : undefined}
+                            aria-current={isActive ? 'page' : undefined}
+                            className="ae-footer-matrix-link group"
+                          >
+                            <span className="flex items-center gap-2 min-w-0">
+                              <span className="font-mono-tabular text-[11px] text-cyan-400 shrink-0">
+                                {route.num}
+                              </span>
+                              <span className="truncate">{routeName}</span>
+                            </span>
+                            {route.externalArrow ? (
+                              <span
+                                className="text-xs text-slate-400/80 group-hover:text-cyan-300 transition-colors shrink-0"
+                                aria-hidden="true"
+                              >
+                                ↗
+                              </span>
+                            ) : (
+                              <span className="ae-footer-arrow shrink-0" aria-hidden="true">
+                                →
+                              </span>
+                            )}
+                          </a>
+                        );
+                      })}
+                    </div>
+                  ))}
                 </nav>
               </div>
             </div>

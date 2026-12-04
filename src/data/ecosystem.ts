@@ -21,6 +21,7 @@ export const NAV_ROUTES: Array<{
   label: string;
   shortLabel: string;
   external?: boolean;
+  externalArrow?: boolean;
 }> = [
   {num: '01', href: 'index.html', label: '01. Home', shortLabel: '01. Home'},
   {
@@ -101,6 +102,22 @@ export const NAV_ROUTES: Array<{
     label: '14. Visual Gallery',
     shortLabel: '14. Visual Gallery',
     external: true,
+  },
+  {
+    num: '15',
+    href: 'https://arithmo-edge.github.io/Contest-Portal/',
+    label: '15. Contest Mechanisms & Problem Setting Rulebook',
+    shortLabel: '15. Contest Mechanisms & Problem Setting Rulebook',
+    external: true,
+    externalArrow: true,
+  },
+  {
+    num: '16',
+    href: 'https://rayaantasnim.github.io/Rating-Telemetry/',
+    label: '16. Rating Telemetry Hub',
+    shortLabel: '16. Rating Telemetry Hub',
+    external: true,
+    externalArrow: true,
   },
 ];
 

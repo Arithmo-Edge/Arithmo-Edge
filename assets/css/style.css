@@ -294,6 +294,9 @@ header .flex.items-center.gap-3:hover .nav-brand-logo {
   max-width: 28rem;
   height: 100vh;
   height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   transform: translateX(100%);
   visibility: hidden;
   pointer-events: none;
