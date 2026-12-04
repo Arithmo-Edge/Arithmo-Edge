@@ -66,7 +66,8 @@ const HQ_TIERS: HqTierSpec[] = [
     minElo: 500,
     subscriptionGrant: 'Free Pro+ Priority Suite',
     perks: 'Free Pro+ Perks + Priority Coordination Tools + Rated Public Competing (Conflict-Free Rounds Only)',
-    duties: 'Operates T-30s Pre-Match Contract Page, handles live clarifications, and authorizes 30s reserve hot-swaps.',
+    duties:
+      'Operates the 5-Minute Pre-Contest Contract Page, handles live clarifications, and authorizes 30s reserve hot-swaps.',
     authorityScope: 'Live contest ops & reserve hot-swap',
   },
   {
@@ -79,8 +80,9 @@ const HQ_TIERS: HqTierSpec[] = [
     minElo: 750,
     subscriptionGrant: 'Free Singularity ($12.99/mo) + HQ AI',
     perks: 'Free Singularity Subscription Perks ($12.99/mo value) + Headquarters AI Access + Rated Public Competing',
-    duties: 'Chairs 4-Step Forensic Appeals, conducts 5-min Live Skill Audits, and queries Supreme Headquarters AI.',
-    authorityScope: '4-Step Forensic Appeals & Supreme HQ AI',
+    duties:
+      'Ratifies Stage 3 Total + 1 Sunday Mega vaults, chairs 12h Dual-Track Appeals (1-officer signoff; appealable to Tier 5), and queries Supreme Headquarters AI.',
+    authorityScope: 'Total + 1 Ratification & Supreme HQ AI',
   },
   {
     key: 'sovereign',
@@ -92,8 +94,9 @@ const HQ_TIERS: HqTierSpec[] = [
     minElo: 1000,
     subscriptionGrant: '100% Unlimited All Plans & Packs + HQ AI',
     perks: '100% UNLIMITED Free Access to ALL Paid & Pay-As-You-Go Features + Supreme Headquarters AI',
-    duties: 'Final constitutional governance, Prime Sovereign Certificate endorsements, and Strict Positional Chronology oversight.',
-    authorityScope: 'Constitutional quorum & induction certification',
+    duties:
+      'Final tier on 12h Supreme Appeals (Tier 5 rulings are final; Tiers 1–4 appealable here), audits negligent HQ officers (HQ ELO loss, Tier drop, expulsion), and endorses Sovereign Certificates.',
+    authorityScope: 'Supreme Appeal Finality & HQ Accountability',
   },
 ];
 
@@ -127,12 +130,12 @@ const CONFLICT_SCENARIOS: ConflictScenario[] = [
   },
   {
     id: 'tested-tuesday',
-    label: 'Tuesday Algebra Sprint (Tester)',
-    roundName: 'Tuesday Algebra Expert Round (17:00 UTC)',
-    involvement: 'Test-solved problem set at T-48h for SymPy difficulty calibration',
+    label: 'Mon–Thu Algebra Div (Tester)',
+    roundName: 'Algebra Codeforces-Div Expert Round (#02)',
+    involvement: 'Stage 2 Human Audit / SymPy test-solve on Total + 1 vault',
     canCompeteRated: false,
     reason:
-      'Automatic Contest Lockout triggered: Pre-contest test-solvers possess prior problem knowledge and are blocked from rated entry for that specific round.',
+      'Automatic Contest Lockout triggered: Pre-contest testers & Stage 2/3 auditors hold prior knowledge and are blocked from rated entry for that specific round.',
   },
   {
     id: 'peer-audit',
@@ -186,8 +189,8 @@ const GOVERNANCE_FAQS = [
     a: 'Yes, via HQ Competitor Privilege. Any HQ member can compete as a regular rated contestant in all public matches and World Cup qualifiers except in the specific rounds they authored, audited, or test-solved.',
   },
   {
-    q: 'Who accesses the Supreme Headquarters AI?',
-    a: 'Supreme Headquarters AI is restricted strictly to verified 750+ HQ ELO Chief Arbiters and Top 3 Prime Sovereigns inside the isolated arithmo-edge.github.io/hq-core/ war-room to assist with 4-Step Forensic Appeals and vault integrity audits.',
+    q: 'How do Prime Sovereign Supreme Appeals & HQ Officer Accountability work?',
+    a: 'Post-T+12h Dual-Track 12h Supreme Appeals (Hack + 2-button Server/Rubric) require certification by 2 HQ officers for Tiers 1–3 or 1 officer for Tiers 4–5. Tier 5 (Prime Sovereign) rulings are final; Tiers 1–4 rulings can be appealed to Prime Sovereigns, and negligent HQ officers lose HQ ELO, drop Tier, or face permanent expulsion.',
   },
 ];
 
@@ -298,38 +301,38 @@ export const GovernancePage: React.FC = () => {
           </div>
 
           <HeroReveal delay={0.24}>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-6 min-w-0 leading-relaxed">
                 <div className="text-xs font-mono-tabular text-cyan-300">
                   <CountUpStat value={5} suffix=" Monotonic Tiers" delayMs={0} />
                 </div>
                 <div className="font-display text-lg font-bold text-white mt-1">
                   <CountUpStat value={100} delayMs={60} /> → <CountUpStat value={1000} suffix="+ HQ ELO" delayMs={180} useGrouping={false} />
                 </div>
-                <div className="text-xs text-slate-400 mt-1">Earn Plus, Pro &amp; Singularity free via merit</div>
+                <div className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">Earn Plus, Pro &amp; Singularity free via merit</div>
               </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-6 min-w-0 leading-relaxed">
                 <div className="text-xs font-mono-tabular text-violet-300">
                   <CountUpStat value={3} suffix="-Gate Induction" delayMs={220} />
                 </div>
                 <div className="font-display text-lg font-bold text-white mt-1">
                   <CountUpStat value={200} prefix="+" suffix=" Contrib" delayMs={260} /> + <CountUpStat value={6} suffix=" Clean" delayMs={380} />
                 </div>
-                <div className="text-xs text-slate-400 mt-1">100% trust score + Sovereign Certificate</div>
+                <div className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">100% trust score + Sovereign Certificate</div>
               </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-6 min-w-0 leading-relaxed">
                 <div className="text-xs font-mono-tabular text-emerald-300">Conflict-Free Privilege</div>
                 <div className="font-display text-lg font-bold text-white mt-1">
                   <CountUpStat value={100} suffix="% Rated Competing" delayMs={440} />
                 </div>
-                <div className="text-xs text-slate-400 mt-1">Blocked only on authored/audited rounds</div>
+                <div className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">Blocked only on authored/audited rounds</div>
               </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
+              <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-6 min-w-0 leading-relaxed">
                 <div className="text-xs font-mono-tabular text-amber-300">Patronage Firewall</div>
                 <div className="font-display text-lg font-bold text-white mt-1">
                   <CountUpStat value={0} suffix=" ELO · 0 Authority" delayMs={660} />
                 </div>
-                <div className="text-xs text-slate-400 mt-1">Cryptographic separation of wallet &amp; rank</div>
+                <div className="text-xs sm:text-sm text-slate-400 mt-1.5 leading-relaxed">Cryptographic separation of wallet &amp; rank</div>
               </div>
             </div>
           </HeroReveal>
@@ -943,8 +946,8 @@ export const GovernancePage: React.FC = () => {
             title="Zero-Leverage Patronage & Automatic Conflict Recusal"
             summary="Every HQ arbiter recuses automatically on authored contests while financial patronage remains cryptographically separated from ELO and match adjudication."
             details={[
-              'Three standard induction gates (+200 Contribution ELO, 6 clean rated matches, Sovereign Certificate & User Consent) pair with Strict Positional Chronology to block cronyism or sudden leapfrogging.',
-              'Supreme Headquarters AI inside Subsite #12 supports 750+ Chief Arbiters and Top 3 Prime Sovereigns exclusively for fair forensic appeals and QPRT-4 vault audits.',
+              'Three standard induction gates (+200 Contribution ELO, 6 clean rated matches, Sovereign Certificate & User Consent) pair with Strict Positional Chronology, while Sunday Mega rounds follow 4-Stage Audit + Total + 1 Backup verification.',
+              'Dual-Track 12h Supreme Appeals require 2 officers (Tiers 1–3) or 1 (Tiers 4–5): Tier 5 rulings are final, Tiers 1–4 are appealable, and negligent officers face HQ ELO loss, Tier demotion, or permanent expulsion.',
             ]}
             accentColor="#F59E0B"
             reverse

@@ -26,8 +26,8 @@ import {
 
 const HOME_FAQS = [
   {
-    q: 'Are rated competitions, Daily rounds, and Sunday Mega Arena truly free forever?',
-    a: 'Yes. Competing in all 5 Core Arenas, Daily Mon–Sat rated contests, Sunday Mega Arena, 1v1 Bullet Blitz, Solo Virtual Gym, and qualifying for the Top 128 Annual World Cup requires $0.00. Paid plans and Wallet packs fund optional AI mentoring compute and convenience tools—never ELO points.',
+    q: 'Are rated competitions, weekly rounds, and Periodic Sunday Mega truly free forever?',
+    a: 'Yes. Competing in all 5 Core Arenas, Mon–Thu Codeforces-Div rounds (#01–#04), Friday Flagship Mixed Olympiad (#05), Saturday Special Window Championships, Periodic Sunday Mega Contests, 2–10p Arena Duels, Solo Virtual Gym, and qualifying for the Top 128 Annual World Cup requires $0.00. Paid plans and Wallet packs fund optional AI mentoring compute and convenience tools—never ELO points.',
   },
   {
     q: 'Why does Arithmo-Edge currently use arithmo-edge.github.io instead of a .com domain?',
@@ -35,11 +35,11 @@ const HOME_FAQS = [
   },
   {
     q: 'How does the Genesis Launch Early-Bird offer work?',
-    a: 'At launch, the first 50 verified @handles receive 3 months FREE Singularity ($12.99/mo value), the next 100 verified @handles receive 3 months FREE Pro ($5.99/mo value), and the first 5 KYB-approved Founding Academies receive 25% OFF their first 3 months. Referring 3 verified friends grants +$2.00 closed-loop Arithmo Wallet Credit.',
+    a: 'Inside our first 500 Early-Bird cohort, entrants must compete in at least 2 Rated contests with at least 2 successful solves in each to unlock rewards & badges: the first 50 qualified @handles receive 3 months FREE Singularity ($12.99/mo value), the next 100 receive 3 months FREE Pro ($5.99/mo value), and the first 5 KYB-approved Founding Academies receive 25% OFF their first 3 months. Referring 3 verified friends grants +$2.00 closed-loop Arithmo Wallet Credit.',
   },
   {
-    q: 'Where do 1v1 duels and Shadow Bot Gauntlets happen vs official Contests?',
-    a: 'Every 1v1 Rated Duel, Direct Rival Challenge, and Shadow Bot Gauntlet lives strictly inside the 5 Core Arenas (Subsites #1–#5), while the Contest Portal (Subsite #6) runs Live and Upcoming Official & Warm-Up Contests exclusively.',
+    q: 'Where do 2–10p Arena Duels and Shadow Bot Gauntlets happen vs official Contests?',
+    a: 'Every 2–10 player Arena Duel (1–120 min, Unrated default + mutual Rated), Direct Rival Challenge (15-min URL), and Shadow Bot Gauntlet lives strictly inside the 5 Core Arenas (Subsites #1–#5), while the Contest Portal (Subsite #6) runs Live and Upcoming Official & Warm-Up Contests exclusively.',
   },
 ];
 
@@ -84,9 +84,9 @@ export const HomePage: React.FC = () => {
 
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 prose-measure leading-relaxed">
-                  Unifying 5 Core Mathematical Arenas, 60 meritocratic progression tiers, 1v1 Bullet Blitz duels,
-                  post-contest proof auditing, and 42 specialized AI engines inside a zero pay-to-win global competition
-                  infrastructure calibrated by real-time ELO and QPRT-4 integrity guards.
+                  Unifying 5 Core Mathematical Arenas, 60 meritocratic progression tiers, 2–10 player Arena Duels (1–120
+                  min), post-contest proof auditing, and 42 specialized AI engines inside a zero pay-to-win global
+                  competition infrastructure calibrated by a 20-ELO system and QPRT-4 integrity guards.
                 </p>
               </HeroReveal>
 
@@ -201,8 +201,8 @@ export const HomePage: React.FC = () => {
                     </p>
                     <p className="text-justify">
                       Arithmo Edge eliminates that asymmetry. Engineered as a federated, zero-to-low-cost global
-                      infrastructure, Arithmo Edge brings sub-second latency, real-time ELO matchmaking, 1v1 Bullet
-                      Blitz duels, live Codeforces-style rated contests,{' '}
+                      infrastructure, Arithmo Edge brings sub-second latency, real-time ELO matchmaking, 2–10p Arena
+                      Duels, live Codeforces-style rated contests,{' '}
                       <TechTooltip term="Find the Flaw">peer-hacking phases</TechTooltip>, and deterministic{' '}
                       <TechTooltip term="SymPy">symbolic verification</TechTooltip> to pure Olympiad mathematics—making
                       elite mathematical training and verifiable competitive credentials accessible to every student on
@@ -293,8 +293,8 @@ export const HomePage: React.FC = () => {
                     <h3 className="font-display text-xl font-bold text-white">The Olympiad Arena Revolution</h3>
                     <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
                       <strong className="text-white">
-                        5 Core Mathematical Arenas · 60 Progression Tiers · 1v1 Bullet Blitz &amp; Shadow Bot Gauntlet ·
-                        Proof-Based Grading &amp; Find the Flaw
+                        5 Core Mathematical Arenas · 20-ELO Telemetry · 2–10p Arena Duels &amp; Shadow Bot Gauntlet ·
+                        Proof Grading &amp; 6h Find the Flaw
                       </strong>
                       —built to bring real-time competitive adrenaline to every Olympiad aspirant worldwide.
                     </p>
@@ -366,11 +366,12 @@ export const HomePage: React.FC = () => {
               </h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Every Genesis cohort seat unlocks premium AI mentoring and batch academy tools without ever altering live
-                ELO math ratings. First 50 verified <code className="font-mono-tabular text-cyan-300">@handles</code>{' '}
-                start with 3 months FREE Singularity when claiming opens on December 16, 2026.
+                ELO math ratings. First 500 Early-Bird members must compete in{' '}
+                <strong className="text-white">at least 2 Rated contests with at least 2 successful solves in each</strong>{' '}
+                to unlock cohort badges &amp; rewards (First 50 receive 3 months FREE Singularity when claiming opens Dec 16).
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
-                Subsequent Cohort #2 entrants (next 100 verified <code className="font-mono-tabular">@handles</code>)
+                Subsequent Pro 100 entrants (next 100 qualified <code className="font-mono-tabular">@handles</code>)
                 receive 3 months FREE Pro, the first 5 KYB-approved Founding Academies lock 25% off for 3 months, and
                 community referrals award +$2.00 closed-loop Arithmo Wallet credit for every 3 verified friends.
               </p>
@@ -496,7 +497,7 @@ export const HomePage: React.FC = () => {
             title="5 Core Arenas: Interactive Track & Syllabus Explorer"
             subtitle={
               <>
-                1v1 Rated Duels, 5-Minute Direct Rival Challenges, and{' '}
+                2–10p Arena Duels (1–120m), 15-Minute Direct Rival URLs, and{' '}
                 <TechTooltip term="Shadow Bot Gauntlet">Shadow Bot Gauntlets</TechTooltip> live strictly inside these 5
                 Core Arenas (Subsites #1–#5), keeping 10 Core Arena{' '}
                 <TechTooltip term="Strict No-Mixed ELO Policy">ELOs completely isolated</TechTooltip>.
@@ -564,7 +565,7 @@ export const HomePage: React.FC = () => {
                 <div className="rounded-xl border border-slate-800 bg-slate-950/75 p-4 space-y-1">
                   <div className="text-slate-400 font-mono-tabular">Play Modes Hosted Here</div>
                   <div className="font-semibold text-white leading-relaxed">
-                    Ranked Arena Duel (60s Pool &rarr; Stealth Bot) · Direct Rival (5m Quota-Safe) · Shadow Bot Gauntlet (Spark–Apex)
+                    2–10p Arena Duels (1–120m · +5..+50 pts) · Direct Rival (15m URL · 0 Quota Loss) · Shadow Bot Gauntlet
                   </div>
                 </div>
               </div>
@@ -626,34 +627,34 @@ export const HomePage: React.FC = () => {
             }
           />
 
-          <div className="ae-kpi-grid grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-            <SpotlightCard className="rounded-xl p-5">
+          <div className="ae-kpi-grid grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-cyan-400">
                 <CountUpStat value={14} delayMs={0} />
               </div>
-              <div className="text-sm font-semibold text-white mt-1">Federated Websites</div>
-              <div className="text-xs text-slate-400 mt-1">1 Core Portal + 13 Subsites on arithmo-edge.github.io</div>
+              <div className="text-sm font-semibold text-white mt-1.5">Federated Websites</div>
+              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">1 Core Portal + 13 Subsites on arithmo-edge.github.io</div>
             </SpotlightCard>
-            <SpotlightCard className="rounded-xl p-5">
+            <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-violet-400">
                 <CountUpStat value={60} delayMs={220} />
               </div>
-              <div className="text-sm font-semibold text-white mt-1">ELO Rank Titles</div>
-              <div className="text-xs text-slate-400 mt-1">5 Core Arenas · 12 Tiers Each · (General + Expert) / 2</div>
+              <div className="text-sm font-semibold text-white mt-1.5">ELO Rank Titles</div>
+              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">5 Core Arenas · 12 Tiers Each · (General + Expert) / 2</div>
             </SpotlightCard>
-            <SpotlightCard className="rounded-xl p-5">
+            <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-amber-400">
                 <CountUpStat value={42} delayMs={440} />
               </div>
-              <div className="text-sm font-semibold text-white mt-1">Specialized AI Engines</div>
-              <div className="text-xs text-slate-400 mt-1">Gemini + Qwen-Math + SymPy + 24 QPRT-4 + 12 Forge</div>
+              <div className="text-sm font-semibold text-white mt-1.5">Specialized AI Engines</div>
+              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">Gemini + Qwen-Math + SymPy + 24 QPRT-4 + 12 Forge</div>
             </SpotlightCard>
-            <SpotlightCard className="rounded-xl p-5">
+            <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-emerald-400">
                 <CountUpStat value={0} suffix=" ELO" delayMs={660} />
               </div>
-              <div className="text-sm font-semibold text-white mt-1">Sold or Gifted Ever</div>
-              <div className="text-xs text-slate-400 mt-1">Subscriptions fund AI &amp; Labs; Patrons earn 0 ELO</div>
+              <div className="text-sm font-semibold text-white mt-1.5">Sold or Gifted Ever</div>
+              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">Subscriptions fund AI &amp; Labs; Patrons earn 0 ELO</div>
             </SpotlightCard>
           </div>
 
@@ -676,11 +677,11 @@ export const HomePage: React.FC = () => {
                   Unrated Guest Access &amp; Verified @handle Security
                 </h3>
                 <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
-                  Guests browse all 14 live standings freely and audit{' '}
+                  Guests browse all 20 ELO leaderboards freely and audit{' '}
                   <TechTooltip term="Find the Flaw">Find the Flaw</TechTooltip>. Registered{' '}
                   <code className="font-mono-tabular text-cyan-300">@handles</code> unlock rated competitions guarded by
-                  mandatory Live Contest Full-Screen &amp; App/Tab Lockdown, optional Mon–Sat{' '}
-                  <TechTooltip term="Module 7">Module 7</TechTooltip>, and Sunday Mega proctoring under{' '}
+                  mandatory Live Contest Full-Screen &amp; App/Tab Lockdown (3-Strike General / 5-Strike Expert), optional Mon–Fri{' '}
+                  <TechTooltip term="Module 7">Module 7</TechTooltip>, and Periodic Sunday Mega &amp; World Cup proctoring under{' '}
                   <TechTooltip term="QPRT-4">QPRT-4</TechTooltip>.
                 </p>
               </div>

@@ -28,24 +28,28 @@ interface SegmentSpec {
 
 const GENERAL_MODE_MECHANICS = [
   {
-    label: 'Flow Discipline',
-    title: 'One-by-One Sequential Flow',
-    detail: 'Locked single-question viewport with native Touch Numpad & Zen Focus Mode.',
+    label: 'Overtime Loop',
+    title: '1 Wrong / 2 Skip Overtime',
+    detail:
+      '+10 numeric / +5 MCQ scoring; wrong on 1st chance = Time Penalty + 1 Overtime Attempt (2 total); Skip = Time Penalty + 2 Overtime Attempts (3 total) while clock holds. Early completion ends immediately.',
   },
   {
-    label: 'Hindsight Lock',
-    title: 'Strict No Back-Review',
-    detail: 'Submitted or skipped items lock immediately so velocity reflects real-time fluency.',
+    label: 'Chess Increment',
+    title: '+30s Server Increment',
+    detail:
+      'Chess-style +30s added on every submission so server latency never penalizes solvers, paired with Touch Numpad & Live Public Standings.',
   },
   {
-    label: 'Recovery Loop',
-    title: 'Second-Chance Overtime Loop',
-    detail: 'Missed calculations queue into a brief end-of-round overtime loop for partial credit.',
+    label: 'Tab Lockdown',
+    title: '3-Strike Tab Security',
+    detail:
+      'Strike 1 = Warning, Strike 2 = -2 pts penalty, Strike 3 = automatic forced submission & immediate contest termination.',
   },
   {
-    label: 'Settlement Speed',
-    title: 'T+30m ELO Update',
-    detail: 'Deterministic numeric answers finalize isolated General ELO within 30 minutes.',
+    label: 'Settlement Window',
+    title: 'T+3h Appeals & Rollout',
+    detail:
+      '3-hour Answer-Key Appeal window (T+0 to T+3h crediting all valid solvers) with gradual General ELO update between T+30m and T+3h.',
   },
 ] as const;
 
@@ -57,7 +61,7 @@ const GENERAL_SEGMENTS: SegmentSpec[] = [
     duration: '30 Minutes',
     eloCap: 'Max Cap: 1199 ELO',
     accentHex: '#00F0FF',
-    scopeNote: 'Rapid foundational arithmetic, modular residues & single-step Olympiad fluency.',
+    scopeNote: 'Rapid foundational arithmetic, modular residues & single-step Olympiad fluency (+10 num / +5 MCQ).',
   },
   {
     segmentNum: 'Segment 2',
@@ -66,7 +70,7 @@ const GENERAL_SEGMENTS: SegmentSpec[] = [
     duration: '35 Minutes',
     eloCap: 'Max Cap: 1799 ELO',
     accentHex: '#22D3EE',
-    scopeNote: 'Intermediate Diophantine counting, algebraic identities & geometric angle chasing.',
+    scopeNote: 'Intermediate Diophantine counting, algebraic identities & angle chasing (+30s increment).',
   },
   {
     segmentNum: 'Segment 3',
@@ -75,7 +79,7 @@ const GENERAL_SEGMENTS: SegmentSpec[] = [
     duration: '45 Minutes',
     eloCap: 'Max Cap: 2399 ELO',
     accentHex: '#38BDF8',
-    scopeNote: 'Multi-invariant computation, root-of-unity filters & extremal bounds under time pressure.',
+    scopeNote: 'Multi-invariant computation, root-of-unity filters & extremal bounds with Overtime Attempts.',
   },
   {
     segmentNum: 'Segment 4',
@@ -90,29 +94,34 @@ const GENERAL_SEGMENTS: SegmentSpec[] = [
 
 const EXPERT_MODE_MECHANICS = [
   {
-    label: 'Workspace Layout',
-    title: '3-Column Toph-Style Dashboard',
-    detail: 'Problem list, zero-tag statement & proof composer synchronized side by side.',
+    label: 'Admission Gate',
+    title: '5-Min Pre-Contest Contract',
+    detail:
+      'Registration closes 5 mins before start; latecomers must read the Contract Page for at least 1 full minute inside their active clock.',
   },
   {
-    label: 'Problem Order',
-    title: 'Free A–Z Navigation',
-    detail: 'Switch seamlessly between all assigned proof problems at any point on the clock.',
+    label: 'Dynamic Attempts',
+    title: '2–5 Subs + Attempt Decay',
+    detail:
+      'Setter configures 2 to 5 max subs/problem + Codeforces resubmission; dynamic 10–50 pts decay (1st: 100%, 2nd: 50%, 3rd–5th: 1/3).',
   },
   {
-    label: 'Submission Cap',
-    title: 'Strict Max 2 Submissions / Problem',
-    detail: 'Eliminates trial-and-error spam and enforces scratchpad rigor before lock.',
+    label: 'Clock & Upload',
+    title: '+1m Increment & Photo Pause',
+    detail:
+      'Chess-style +1 minute increment per submission, automatic clock pause during photo upload & Adaptive Rolling Last-6 ink @handle watermark check.',
   },
   {
-    label: 'Native Authoring',
-    title: 'GeoGebra + Drag-and-Drop LaTeX',
-    detail: 'Interactive construction canvas & modular proof block composer built in-browser.',
+    label: 'Security & Ties',
+    title: '5-Strike Lock & 5-Level Tie',
+    detail:
+      'Free A–Z 3-column workbench with GeoGebra + LaTeX, 5-Strike tab security & deterministic 5-Level Tie-Breaker.',
   },
   {
-    label: 'Verification Window',
-    title: 'Peer Review & T+7h ELO Update',
-    detail: 'ProofGrader AI + 2000+ Sentinel Peer Review & 6h Find the Flaw finalize Expert ELO at T+7h.',
+    label: 'Hack + Grading',
+    title: '6h Flaw + 6h Grade = T+12h',
+    detail:
+      'Room-based Find the Flaw (6h, instant Gemini + 42-Node AI) + 6h grading = T+12h settlement, followed by 12h Prime Sovereign Supreme Appeals.',
   },
 ] as const;
 
@@ -124,7 +133,7 @@ const EXPERT_SEGMENTS: SegmentSpec[] = [
     duration: '75 Minutes',
     eloCap: 'Max Cap: 1199 ELO',
     accentHex: '#8B5CF6',
-    scopeNote: 'Introductory deductive proofs in parity, modular congruence & Euclidean triangle geometry.',
+    scopeNote: 'Introductory deductive proofs (10–50 pts, 2–5 subs) in parity, congruences & triangle geometry.',
   },
   {
     segmentNum: 'Segment 2',
@@ -133,7 +142,7 @@ const EXPERT_SEGMENTS: SegmentSpec[] = [
     duration: '90 Minutes',
     eloCap: 'Max Cap: 1799 ELO',
     accentHex: '#A78BFA',
-    scopeNote: 'Complete functional equations, Cauchy-Schwarz bounds, cyclic quadrilaterals & induction.',
+    scopeNote: 'Functional equations, Cauchy-Schwarz bounds, cyclic quads (+1m increment & Photo Upload Pause).',
   },
   {
     segmentNum: 'Segment 3',
@@ -142,7 +151,7 @@ const EXPERT_SEGMENTS: SegmentSpec[] = [
     duration: '120 Minutes',
     eloCap: 'Max Cap: 2399 ELO',
     accentHex: '#F59E0B',
-    scopeNote: 'National Olympiad caliber LTE valuations, circle inversions, Turán graphs & Peer Review.',
+    scopeNote: 'National Olympiad LTE valuations, circle inversions, Turán graphs & Rolling Last-6 watermark check.',
   },
   {
     segmentNum: 'Segment 4',
@@ -151,7 +160,7 @@ const EXPERT_SEGMENTS: SegmentSpec[] = [
     duration: '150 Minutes',
     eloCap: 'Unlimited ELO',
     accentHex: '#F43F5E',
-    scopeNote: 'Uncapped IMO Shortlist & Putnam frontier proof rounds graded for absolute logical airtightness.',
+    scopeNote: 'Uncapped IMO Shortlist & Putnam frontier proof rounds settled at T+12h with 12h Supreme Appeals.',
   },
 ];
 
@@ -165,28 +174,28 @@ const BDMO_CATS: Record<
   }
 > = {
   Primary: {
-    gradeSpan: 'Grades 3–5 · National Foundation Track',
-    focus: 'Parity, modular clock puzzles, combinatorial counting & clean divisibility proofs.',
-    ratedMode: 'Default Expert-Only Rated (Zero ELO-Segment Fragmentation)',
-    duration: '90 Minutes · Max 2 Subs/Q · T+2h Audit',
+    gradeSpan: 'Grades 3–5 · Dec 21–22, 2026 · Pure Integer Track',
+    focus: 'Parity, modular clock puzzles, combinatorial counting & clean pure-integer computations.',
+    ratedMode: 'Top 10 Profile Medals + Printable Digital Certificates',
+    duration: '60 Minutes · Pure Integer Mode',
   },
   Junior: {
-    gradeSpan: 'Grades 6–8 · Olympiad Emerging Track',
+    gradeSpan: 'Grades 6–8 · Dec 21–22, 2026 · Dual-Mode Track',
     focus: 'Angle chasing, Diophantine factorizations, functional substitutions & Pigeonhole bounds.',
-    ratedMode: 'Default Expert-Only Rated (Categorized by Academic Division)',
-    duration: '100 Minutes · Max 2 Subs/Q · T+2h Audit',
+    ratedMode: 'Top 10 Profile Medals + Printable Digital Certificates',
+    duration: '75 Minutes · Dual-Mode (10/5 pts)',
   },
   Secondary: {
-    gradeSpan: 'Grades 9–10 · National Camp Track',
+    gradeSpan: 'Grades 9–10 · Dec 21–22, 2026 · Hybrid Checkpoints + Proof',
     focus: 'LTE, cyclic radical axes, Cauchy-Schwarz inequalities & extremal invariant constructions.',
-    ratedMode: 'Default Expert-Only Rated + 2000+ Peer Review Eligible',
-    duration: '120 Minutes · Max 2 Subs/Q · T+3h Audit',
+    ratedMode: 'Top 10 Profile Medals + Printable Digital Certificates',
+    duration: '100 Minutes · Checkpoints (5/3 pts) + Proof + 2m Upload Grace',
   },
   'Higher Secondary': {
-    gradeSpan: 'Grades 11–12 · IMO Selection Warm-Up Track',
-    focus: 'Projective harmonic bundles, Vieta jumping, polynomial roots of unity & graph Turán bounds.',
-    ratedMode: 'Default Expert-Only Rated · Golden Vault + Authored Audit',
-    duration: '150 Minutes · Max 2 Subs/Q · T+3h Audit',
+    gradeSpan: 'Grades 11–12 · Dec 21–22, 2026 · Hybrid Checkpoints + Proof',
+    focus: 'Projective harmonic bundles, Vieta jumping, roots of unity & graph Turán bounds.',
+    ratedMode: 'Top 10 Profile Medals + Printable Digital Certificates',
+    duration: '120 Minutes · Checkpoints (5/3 pts) + Proof + 2m Upload Grace',
   },
 };
 
@@ -196,12 +205,12 @@ const CONTEST_FAQS = [
     a: 'Under the Minimum 3-Competitor Quorum rule, any contest with fewer than 3 active contenders is cleanly Suspended before lock. Registered users suffer zero ELO or streak loss, and the sealed problem set is NEVER pushed to Arithmo Database or Virtual Gym—preserving 100% novelty for future rounds.',
   },
   {
-    q: 'Why are Special Warm-Up Championships divided by Primary, Junior, Secondary, and Higher Secondary?',
-    a: 'Periodic special events like the BdMO Warm-Up Championship mirror authentic school Olympiad age divisions alongside the core daily 4-segment General and Expert arenas, defaulting to Expert-Only Rated proof competition.',
+    q: 'Why is Saturday an Official Rest Day & Special Window, and how does Sunday Mega work?',
+    a: 'Mon–Thu run frequent Codeforces-Div rounds (#01–#04), Friday hosts the guaranteed flagship Mixed Olympiad (#05), Saturday is reserved strictly for National Championships (Dec 21–22 BdMO Warm-Up), Inter-Academy Clashes, or corporate specials, and Sunday Mega is periodic with setter-controlled rules (opening with Sunday Mega #01: The Infinite Gauntlet) feeding Championship ELO (+35% bonus to Overall All-Rounder ELO).',
   },
   {
-    q: 'What is enforced during Mandatory Live Rated Contest Full-Screen & App/Tab Lockdown?',
-    a: 'During live rated sessions, new tabs, browser tab/app switches, split-screen views, clipboard copy-paste, and DevTools triggers are actively blocked—causing immediate integrity flag escalation and automatic submission or disqualification upon repeated breach.',
+    q: 'How do Prime Sovereign Supreme Appeals & HQ Officer Accountability work after T+12h?',
+    a: 'Expert Find the Flaw runs for 6h (Gemini + 42-Node AI instant verdicts) plus 6h server grading (= T+12h), followed by dual-track 12h appeals (Hack + 2-button Server/Rubric). Tiers 1–3 require 2 HQ officers and Tiers 4–5 require 1; Tier 5 (Prime Sovereign) rulings are final, whereas Tiers 1–4 can be appealed to Prime Sovereigns and negligent HQ officers lose HQ ELO, drop Tier, or face permanent expulsion.',
   },
 ];
 
@@ -230,7 +239,7 @@ export const ContestsPage: React.FC = () => {
         });
       } else {
         setNumpadStatus({
-          text: 'Incorrect integer · Routed to Second-Chance Overtime Loop',
+          text: 'Incorrect on 1st chance · Time Penalty + 1 Overtime Attempt (2 total), +30s increment active',
           cls: 'text-xs text-amber-300 text-center',
         });
       }
@@ -245,9 +254,9 @@ export const ContestsPage: React.FC = () => {
           cls: 'p-4 rounded-xl bg-emerald-500/10 border border-emerald-400/40 text-sm text-emerald-200',
           content: (
             <>
-              <strong>Opponent Proof Flaw Verified (+5 to +50 pts):</strong> Division by (<em>a &minus; b</em>) fails
-              when <em>p</em> | (<em>a &minus; b</em>). Opponent submission loses credit for unhandled boundary case;
-              auditor earns bonus ELO points.
+              <strong>Opponent Proof Flaw Verified (+5 to +20 pts):</strong> Division by (<em>a &minus; b</em>) fails
+              when <em>p</em> | (<em>a &minus; b</em>). Victim receives 0 pts for the problem (no extra penalty) and
+              the challenger earns +5 to +20 pts via instant Gemini + 42-Node AI verdict.
             </>
           ),
         }
@@ -256,9 +265,9 @@ export const ContestsPage: React.FC = () => {
             cls: 'p-4 rounded-xl bg-cyan-400/10 border border-cyan-400/40 text-sm text-cyan-200',
             content: (
               <>
-                <strong>Official Problem Flaw Confirmed (+25 to +100 pts):</strong> Counterexample <em>p</em> = 2,{' '}
-                <em>a</em> = 3, <em>b</em> = 1 satisfies 2 | (9 &minus; 1). Triggers automatic <strong>2-minute</strong>{' '}
-                SymPy Global Rejudge across all standings.
+                <strong>2-Button Server / Rubric Appeal + SymPy Global Rejudge:</strong> Counterexample <em>p</em> = 2,{' '}
+                <em>a</em> = 3, <em>b</em> = 1 triggers automated <strong>SymPy</strong> Global Rejudge and
+                can escalate through the 12h Dual-Track Supreme Appeal docket certified by Tier 4/5 HQ officers.
               </>
             ),
           }
@@ -267,10 +276,10 @@ export const ContestsPage: React.FC = () => {
               cls: 'p-4 rounded-xl bg-rose-500/10 border border-rose-400/40 text-sm text-rose-200',
               content: (
                 <>
-                  <strong>False Hack Penalty (-10 pts):</strong> Prime factorization <em>p</em> | (<em>a</em> &minus;{' '}
-                  <em>b</em>)(<em>a</em> + <em>b</em>) implies <em>p</em> | (<em>a</em> &minus; <em>b</em>) or{' '}
-                  <em>p</em> | (<em>a</em> + <em>b</em>) holds by Euclid&apos;s Lemma. Deducts -10 points to prevent
-                  spam challenges.
+                  <strong>Failed Hack Transfer (-5 pts Hacker &rarr; +5 pts Victim):</strong> Prime factorization{' '}
+                  <em>p</em> | (<em>a</em> &minus; <em>b</em>)(<em>a</em> + <em>b</em>) holds by Euclid&apos;s Lemma.{' '}
+                  <strong>-5 pts</strong> deducts from the challenger and transfers as <strong>+5 pts</strong> directly
+                  to the defended victim.
                 </>
               ),
             }
@@ -278,7 +287,7 @@ export const ContestsPage: React.FC = () => {
 
   return (
     <>
-      {/* Section 1: Hero + 7-Day Zero-Rest Calendar */}
+      {/* Section 1: Hero + Weekly Schedule */}
       <section className="relative overflow-hidden border-b border-slate-800/70">
         <WebGLHeroCanvas accentHex="#F59E0B" secondaryHex="#00F0FF" />
         <div
@@ -301,11 +310,10 @@ export const ContestsPage: React.FC = () => {
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-justify text-base sm:text-lg text-slate-300 leading-relaxed prose-measure">
                   Strictly focused on <span className="text-white font-semibold">Live &amp; Upcoming Contests</span>{' '}
-                  (while 1v1 and Bot zones live inside Subsites #1–#5), the Contest Engine operates a{' '}
-                  <span className="text-white font-semibold">7-Day Zero-Rest Calendar</span> driven by dedicated{' '}
-                  <span className="text-cyan-300 font-semibold">General Mode (Initiate → Finalist)</span> and{' '}
-                  <span className="text-violet-300 font-semibold">Expert Mode (Apprentice → Apex)</span> tracks,
-                  alongside 3-Competitor Quorum seals and Top 128 Annual World Cup brackets.
+                  (while 2–10p Arena Duels and Bot zones live inside Subsites #1–#5), the Contest Engine operates a{' '}
+                  <span className="text-white font-semibold">Flexible Weekly Calendar</span> with Codeforces-Div
+                  domain rounds (Mon–Thu), guaranteed Friday Flagship Mixed Olympiad (#05), Saturday Rest Day &amp;
+                  Special Window, and periodic <span className="text-amber-300 font-semibold">Sunday Mega Contests</span>.
                 </p>
               </HeroReveal>
             </div>
@@ -320,10 +328,12 @@ export const ContestsPage: React.FC = () => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/45 to-transparent" />
                   <div className="absolute bottom-0 inset-x-0 p-6">
-                    <div className="text-xs text-amber-300 font-mono-tabular">Sunday Mega Arena · NO Rest Day</div>
+                    <div className="text-xs text-amber-300 font-mono-tabular">
+                      Periodic Sunday Mega · Dynamic Setter Control
+                    </div>
                     <p className="ae-prose text-justify text-sm text-slate-200 mt-1">
-                      Core HQ authored · Default Expert Mode only · 100 min · 10 Qs · max 2 subs/Q · 2h Find the Flaw +
-                      1h MBTS = T+3h finalization.
+                      Starts with <em>Sunday Mega #01: The Infinite Gauntlet</em> (60m AI sequential speed-run, 3
+                      attempts, Point-of-No-Return Skip). Total + 1 4-Stage Audit &bull; Championship ELO (+35% bonus).
                     </p>
                   </div>
                 </div>
@@ -335,9 +345,9 @@ export const ContestsPage: React.FC = () => {
             <div className="mb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-slate-800/90 rounded-2xl bg-[#070b16]/80 divide-y sm:divide-y-0 sm:divide-x divide-slate-800/80 overflow-hidden">
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-white">
-                  <CountUpStat value={7} suffix=" Days / Week" delayMs={0} />
+                  <CountUpStat value={5} suffix=" Active Days + Rest" delayMs={0} />
                 </div>
-                <div className="text-xs text-slate-400">Zero-Rest Daily &amp; Sunday Mega Schedule</div>
+                <div className="text-xs text-slate-400">Mon–Thu Div · Fri Flagship · Sat Rest &amp; Special</div>
               </div>
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300">
@@ -355,7 +365,7 @@ export const ContestsPage: React.FC = () => {
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-emerald-300">
                   <CountUpStat value={128} prefix="Top " suffix=" World Cup" delayMs={660} />
                 </div>
-                <div className="text-xs text-slate-400">6-Round Knockout Championship Bracket</div>
+                <div className="text-xs text-slate-400">128 &rarr; 64 &rarr; 32 &rarr; 16 &rarr; 8 &rarr; Final 4</div>
               </div>
             </div>
           </HeroReveal>
@@ -363,42 +373,57 @@ export const ContestsPage: React.FC = () => {
           <ScrollReveal>
             <div className="ae-bento-grid grid md:grid-cols-2 gap-5">
               <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-[#00F0FF]">Monday</div>
-                <h2 className="font-display text-base font-bold text-white">Number Theory</h2>
-                <p className="ae-prose text-justify text-xs text-slate-300">17:00 UTC Expert (0+ ELO) · 20:00 UTC General</p>
-              </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-[#8B5CF6]">Tuesday</div>
-                <h2 className="font-display text-base font-bold text-white">Algebra</h2>
-                <p className="ae-prose text-justify text-xs text-slate-300">17:00 UTC Expert (0+ ELO) · 20:00 UTC General</p>
-              </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-[#F59E0B]">Wednesday</div>
-                <h2 className="font-display text-base font-bold text-white">Geometry</h2>
-                <p className="ae-prose text-justify text-xs text-slate-300">17:00 UTC Expert (0+ ELO) · 20:00 UTC General</p>
-              </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-[#10B981]">Thursday</div>
-                <h2 className="font-display text-base font-bold text-white">Combinatorics &amp; Permutation</h2>
-                <p className="ae-prose text-justify text-xs text-slate-300">17:00 UTC Expert (0+ ELO) · 20:00 UTC General</p>
-              </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-[#F43F5E]">Friday</div>
-                <h2 className="font-display text-base font-bold text-white">Mixed Mathematical Olympiad</h2>
-                <p className="ae-prose text-justify text-xs text-slate-300">17:00 UTC Expert (0+ ELO) · 20:00 UTC General</p>
-              </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
-                <div className="font-mono-tabular text-xs text-cyan-300">Saturday · Special Theme Episodes</div>
-                <h2 className="font-display text-base font-bold text-white">Rotating Olympiad Editions</h2>
+                <div className="font-mono-tabular text-xs text-[#00F0FF]">Mon – Thu · Frequent Codeforces-Div Cadence</div>
+                <h2 className="font-display text-base font-bold text-white">
+                  Arenas #01–#04 Domain-Isolated Rounds
+                </h2>
                 <p className="ae-prose text-justify text-xs text-slate-300">
-                  IMO Simulation · Number Theory Contest · Arithmo Special · Olympiad Challenge · Math Query
+                  Frequent (non-daily) Div rounds across Number Theory (#01), Algebra (#02), Geometry (#03), and
+                  Combinatorics (#04) in both General &amp; Expert tracks.
                 </p>
               </SpotlightCard>
-              <SpotlightCard className="rounded-xl p-5 space-y-1.5 border-rose-500/40 bg-rose-500/5 md:col-span-2">
-                <div className="font-mono-tabular text-xs text-rose-400">Sunday · NO Rest Day</div>
-                <h2 className="font-display text-base font-bold text-white">Sunday Mega Arena Contest</h2>
+              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
+                <div className="font-mono-tabular text-xs text-[#F43F5E]">Friday · Guaranteed Weekly Flagship</div>
+                <h2 className="font-display text-base font-bold text-white">Mixed Mathematical Olympiad (#05)</h2>
                 <p className="ae-prose text-justify text-xs text-slate-300">
-                  Core HQ Authored · Expert Only · Mandatory Module 7 · T+3h Finalization
+                  Weekly anchor round across all 4 General segments (T+3h settlement) and 4 Expert segments (T+12h
+                  settlement) driving Overall All-Rounder standing.
+                </p>
+              </SpotlightCard>
+              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
+                <div className="font-mono-tabular text-xs text-emerald-300">Saturday · Official Rest Day &amp; Special Window</div>
+                <h2 className="font-display text-base font-bold text-white">
+                  National Championships &amp; Academy Clashes
+                </h2>
+                <p className="ae-prose text-justify text-xs text-slate-300">
+                  No regular daily rounds—reserved strictly for National &amp; Seasonal Championships (e.g., Dec 21–22
+                  BdMO Warm-Up), Inter-Academy Clashes, or corporate specials.
+                </p>
+              </SpotlightCard>
+              <SpotlightCard className="rounded-xl p-5 space-y-1.5">
+                <div className="font-mono-tabular text-xs text-amber-300">Sunday · Periodic Flagship Custom</div>
+                <h2 className="font-display text-base font-bold text-white">Periodic Sunday Mega Contest</h2>
+                <p className="ae-prose text-justify text-xs text-slate-300">
+                  Not every Sunday (like Codeforces Kotlin Heroes). Dynamic setter rules &amp; optional 3–6h room
+                  hacking; feeds Championship ELO (+35% bonus to Overall All-Rounder ELO; Top 3 stacking profile medals
+                  &times;N).
+                </p>
+              </SpotlightCard>
+              <SpotlightCard className="rounded-xl p-5 space-y-2 border-rose-500/40 bg-rose-500/5 md:col-span-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono-tabular">
+                  <span className="text-rose-300">Sunday Mega #01 &amp; Total + 1 Backup Protocol</span>
+                  <span className="text-amber-300">4-Stage Audit &bull; Stage 3 Tier 4/5 Ratification</span>
+                </div>
+                <h2 className="font-display text-base font-bold text-white">
+                  Inaugural Edition: Sunday Mega #01 &mdash; The Infinite Gauntlet
+                </h2>
+                <p className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
+                  60-minute zero-dashboard sequential speed-run powered by our 42-Engine AI (Checkpoints + MCQ, max 3
+                  attempts/problem, permanent Point-of-No-Return Skip). Every Sunday Mega uses the{' '}
+                  <strong className="text-white">Total + 1 Backup Problem Rule</strong>: setters author{' '}
+                  <code className="font-mono-tabular text-cyan-300">Total + 1</code> problems &rarr; Stage 1 Gemini AI
+                  audit (auto-fixes minor errors or drops invalid problems with minor Contribution/HQ ELO penalty; if none
+                  dropped, backup joins the live round) &rarr; Stage 2 Human Audit &rarr; Stage 3 Tier 4/5 Ratification.
                 </p>
               </SpotlightCard>
             </div>
@@ -413,9 +438,9 @@ export const ContestsPage: React.FC = () => {
       >
         <ScrollReveal>
           <SectionHeader
-            kicker="02 · Primary Daily Mode A · 20:00 UTC Velocity Competition"
+            kicker="02 · Mode A · Velocity Competition (+10 Numeric / +5 MCQ)"
             title="General Mode — Velocity & Sequential Arena (4 Segments)"
-            subtitle="Engineered for high-speed numerical accuracy without hindsight editing. Competitors advance through a one-by-one sequential flow with strict no back-review, a Second-Chance Overtime Loop on missed prompts, and rapid T+30m General ELO updates."
+            subtitle="Upper-capped across Initiate (≤1199), Contender (≤1799), Advanced (≤2399), and Finalist (Unlimited) with Overtime Attempts (1 wrong / 2 skip), +30s chess increment, 3-Strike Tab Security, and T+3h Answer-Key Appeals."
           />
 
           <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-cyan-400/30 space-y-6">
@@ -426,7 +451,7 @@ export const ContestsPage: React.FC = () => {
                 </span>
                 <div>
                   <div className="text-xs font-mono-tabular text-cyan-300">
-                    Core Daily Format · Isolated General ELO Track
+                    Mon–Thu Div &amp; Friday Flagship · Isolated General ELO Track
                   </div>
                   <h3 className="font-display text-lg sm:text-xl font-bold text-white">
                     Sequential Computational Mechanics &amp; 4 Rated Segments
@@ -435,59 +460,59 @@ export const ContestsPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 text-xs font-mono-tabular text-cyan-200 border border-cyan-400/30 bg-cyan-400/10 rounded-lg px-3.5 py-2">
                 <Clock3 className="w-4 h-4 text-cyan-300 shrink-0" />
-                <span>ELO Finalized at T+30m</span>
+                <span>T+0–T+3h Appeals · ELO T+30m–T+3h</span>
               </div>
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {GENERAL_MODE_MECHANICS.map((mech) => (
                 <div
                   key={mech.title}
-                  className="rounded-xl border border-slate-800 bg-slate-950/75 p-4 space-y-1.5"
+                  className="rounded-xl border border-slate-800 bg-slate-950/75 p-6 min-w-0 space-y-2 leading-relaxed"
                 >
                   <div className="text-[11px] font-mono-tabular uppercase tracking-wider text-cyan-300">
                     {mech.label}
                   </div>
-                  <div className="font-display text-sm font-bold text-white">{mech.title}</div>
-                  <p className="text-xs text-slate-300 leading-relaxed">{mech.detail}</p>
+                  <div className="font-display text-base font-bold text-white">{mech.title}</div>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{mech.detail}</p>
                 </div>
               ))}
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {GENERAL_SEGMENTS.map((seg) => (
                 <SpotlightCard
                   key={seg.name}
-                  className="rounded-2xl p-5 space-y-4 border-slate-800 bg-[#070c18]/90 flex flex-col justify-between"
+                  className="rounded-2xl p-6 min-w-0 space-y-4 border-slate-800 bg-[#070c18]/90 flex flex-col justify-between leading-relaxed"
                 >
-                  <div className="space-y-2">
-                    <div className="flex items-center justify-between gap-2">
+                  <div className="space-y-2.5 min-w-0">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <span
                         className="text-xs font-mono-tabular font-semibold"
                         style={{color: seg.accentHex}}
                       >
                         {seg.segmentNum}
                       </span>
-                      <span className="text-[11px] font-mono-tabular text-slate-300 border border-slate-800 bg-slate-950/90 rounded-md px-2 py-0.5">
+                      <span className="text-[11px] font-mono-tabular text-slate-300 border border-slate-800 bg-slate-950/90 rounded-md px-2.5 py-0.5 shrink-0">
                         {seg.eloCap}
                       </span>
                     </div>
                     <h4 className="font-display text-xl font-bold text-white">
                       {seg.segmentNum} &mdash; {seg.name}
                     </h4>
-                    <p className="text-xs text-slate-300 leading-relaxed">{seg.scopeNote}</p>
+                    <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{seg.scopeNote}</p>
                   </div>
 
-                  <div className="pt-3 border-t border-slate-800/80 space-y-2 text-xs font-mono-tabular">
-                    <div className="flex items-center justify-between">
+                  <div className="pt-3.5 border-t border-slate-800/80 space-y-2 text-xs font-mono-tabular">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Volume</span>
                       <span className="text-white font-semibold">{seg.count}</span>
                     </div>
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Clock</span>
                       <span className="text-cyan-300 font-semibold">{seg.duration}</span>
                     </div>
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Eligibility</span>
                       <span className="text-emerald-300 font-semibold">{seg.eloCap}</span>
                     </div>
@@ -506,9 +531,9 @@ export const ContestsPage: React.FC = () => {
       >
         <ScrollReveal>
           <SectionHeader
-            kicker="03 · Primary Daily Mode B · 17:00 UTC Deductive Proof Arena"
+            kicker="03 · Mode B · Deductive Proof Arena (10–50 pts Decay)"
             title="Expert Mode — 3-Column Olympiad Proof Arena (4 Segments)"
-            subtitle="Designed for full IMO-caliber deductive proofs inside a 3-column Toph-style dashboard. Features free A–Z navigation across problems, strict max 2 submissions per problem, embedded GeoGebra & Drag-and-Drop LaTeX editor, Peer Review, and T+7h Expert ELO updates."
+            subtitle="Designed for IMO-caliber deductive proofs inside a 3-column workbench. Features 5-Minute Pre-Contest Contract, 2 to 5 max submissions/problem + Codeforces resubmission, +1m increment, auto-clock pause on photo upload, Rolling Last-6 ink watermark check, 5-Strike tab lock, 5-Level Tie-Breaker, and T+12h settlement."
           />
 
           <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-violet-400/30 space-y-6">
@@ -519,7 +544,7 @@ export const ContestsPage: React.FC = () => {
                 </span>
                 <div>
                   <div className="text-xs font-mono-tabular text-violet-300">
-                    Core Daily Format · Isolated Expert ELO Track
+                    Mon–Thu Div &amp; Friday Flagship · Isolated Expert ELO Track
                   </div>
                   <h3 className="font-display text-lg sm:text-xl font-bold text-white">
                     Toph-Style Proof Workbench &amp; 4 Canonical Proof Segments
@@ -528,59 +553,61 @@ export const ContestsPage: React.FC = () => {
               </div>
               <div className="flex items-center gap-2 text-xs font-mono-tabular text-violet-200 border border-violet-400/30 bg-violet-400/10 rounded-lg px-3.5 py-2">
                 <Clock3 className="w-4 h-4 text-violet-300 shrink-0" />
-                <span>Peer Review + T+7h ELO Update</span>
+                <span>6h Hack + 6h Grade = T+12h</span>
               </div>
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
-              {EXPERT_MODE_MECHANICS.map((mech) => (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {EXPERT_MODE_MECHANICS.map((mech, idx) => (
                 <div
                   key={mech.title}
-                  className="rounded-xl border border-slate-800 bg-slate-950/75 p-4 space-y-1.5"
+                  className={`rounded-xl border border-slate-800 bg-slate-950/75 p-6 min-w-0 space-y-2 leading-relaxed${
+                    idx === EXPERT_MODE_MECHANICS.length - 1 ? ' md:col-span-2' : ''
+                  }`}
                 >
                   <div className="text-[11px] font-mono-tabular uppercase tracking-wider text-violet-300">
                     {mech.label}
                   </div>
-                  <div className="font-display text-sm font-bold text-white">{mech.title}</div>
-                  <p className="text-xs text-slate-300 leading-relaxed">{mech.detail}</p>
+                  <div className="font-display text-base font-bold text-white">{mech.title}</div>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{mech.detail}</p>
                 </div>
               ))}
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {EXPERT_SEGMENTS.map((seg) => (
                 <SpotlightCard
                   key={seg.name}
-                  className="rounded-2xl p-5 space-y-4 border-slate-800 bg-[#070c18]/90 flex flex-col justify-between"
+                  className="rounded-2xl p-6 min-w-0 space-y-4 border-slate-800 bg-[#070c18]/90 flex flex-col justify-between leading-relaxed"
                 >
-                  <div className="space-y-2">
-                    <div className="flex items-center justify-between gap-2">
+                  <div className="space-y-2.5 min-w-0">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <span
                         className="text-xs font-mono-tabular font-semibold"
                         style={{color: seg.accentHex}}
                       >
                         {seg.segmentNum}
                       </span>
-                      <span className="text-[11px] font-mono-tabular text-slate-300 border border-slate-800 bg-slate-950/90 rounded-md px-2 py-0.5">
+                      <span className="text-[11px] font-mono-tabular text-slate-300 border border-slate-800 bg-slate-950/90 rounded-md px-2.5 py-0.5 shrink-0">
                         {seg.eloCap}
                       </span>
                     </div>
                     <h4 className="font-display text-xl font-bold text-white">
                       {seg.segmentNum} &mdash; {seg.name}
                     </h4>
-                    <p className="text-xs text-slate-300 leading-relaxed">{seg.scopeNote}</p>
+                    <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{seg.scopeNote}</p>
                   </div>
 
-                  <div className="pt-3 border-t border-slate-800/80 space-y-2 text-xs font-mono-tabular">
-                    <div className="flex items-center justify-between">
+                  <div className="pt-3.5 border-t border-slate-800/80 space-y-2 text-xs font-mono-tabular">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Volume</span>
                       <span className="text-white font-semibold">{seg.count}</span>
                     </div>
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Clock</span>
                       <span className="text-violet-300 font-semibold">{seg.duration}</span>
                     </div>
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       <span className="text-slate-400">Eligibility</span>
                       <span className="text-amber-300 font-semibold">{seg.eloCap}</span>
                     </div>
@@ -661,8 +688,8 @@ export const ContestsPage: React.FC = () => {
                   </span>
                 </div>
                 <p className="ae-prose text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  Minimum 3-competitor quorum satisfied. T-30s Contract unlocks authorship credentials, Full-Screen
-                  Lockdown engages, and post-round archives publish cleanly to Virtual Gym &amp; Arithmo Database.
+                  Minimum 3-competitor quorum satisfied. 5-Minute Pre-Contest Contract unlocks authorship credentials,
+                  Full-Screen Lockdown engages, and post-round archives publish cleanly to Virtual Gym &amp; Arithmo Database.
                 </p>
               </div>
             </div>
@@ -707,9 +734,9 @@ export const ContestsPage: React.FC = () => {
             alt="Dynamic 3-mode contest attribution footer credits for human, HQ, and AI rounds"
             kicker="Transparent Authorship Attribution"
             title="Live Footer Credits for Human, Core HQ & Autonomous Rounds"
-            summary="Every contest footer renders verified Problemsetter, Auditor, and Tester @handles—preserving attribution clarity across human-authored specials and autonomous daily sprints."
+            summary="Every contest footer renders verified Problemsetter, Auditor, and Tester @handles—preserving attribution clarity across human-authored specials and autonomous Codeforces-Div rounds."
             details={[
-              'At T-30s prior to contest start, authorship metadata unlocks dynamically across Mode 1 (Human Forge Originals), Mode 2 (Core HQ 5×4 Golden Vaults), and Mode 3 (Autonomous Anti-LLM Synthesis).',
+              'When registration closes 5 minutes prior to launch under the 5-Minute Pre-Contest Contract, authorship metadata unlocks dynamically across Mode 1 (Human Forge Originals), Mode 2 (Core HQ 5×4 Golden Vaults), and Mode 3 (Autonomous Anti-LLM Synthesis).',
               'Attribution badges tie directly into HQ Competitor Privilege checks so test-solvers and problem auditors never enter rated stands for rounds they inspected beforehand.',
             ]}
             accentColor="#00F0FF"
@@ -718,11 +745,11 @@ export const ContestsPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 6: Multi-Stage Registration & T-30s Pre-Match Contract */}
+      {/* Section 6: Multi-Stage Registration & 5-Minute Pre-Contest Contract */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60">
         <ScrollReveal>
           <SectionHeader
-            kicker="06 · Deterministic Round Admission & T-30s Contract"
+            kicker="06 · Deterministic Round Admission & 5-Minute Contract"
             title="Three-Stage Launch Lifecycle & Authorship Verification"
           />
           <div className="ae-bento-grid ae-bento-grid-3 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -731,35 +758,36 @@ export const ContestsPage: React.FC = () => {
               <h3 className="font-display text-lg font-bold text-white">4-Segment Contract Binding</h3>
               <p className="ae-prose text-justify text-sm text-slate-300">
                 Competitors register with a <code className="font-mono-tabular text-cyan-300">@handle</code> (Rated) or
-                enter as Unrated Guests (0 ELO), selecting General (Initiate–Finalist) or Expert (Apprentice–Apex) tracks.
+                enter as Unrated Guests (0 ELO), selecting General (Initiate–Finalist) or Expert (Apprentice–Apex) tracks
+                before registration seals 5 minutes prior to start.
               </p>
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-6 space-y-2">
-              <div className="font-mono-tabular text-xs text-amber-300">Stage 2 · T-30s Contract Lock</div>
-              <h3 className="font-display text-lg font-bold text-white">Names &amp; @handles Attribution</h3>
+              <div className="font-mono-tabular text-xs text-amber-300">Stage 2 · 5-Min Pre-Contest Contract</div>
+              <h3 className="font-display text-lg font-bold text-white">1-Min Active-Clock Latecomer Rule</h3>
               <p className="ae-prose text-justify text-sm text-slate-300">
-                Opens 30 seconds before launch displaying round rules + Problemsetters, Auditors, and Testers alongside
-                full-screen lockdown consent.
+                Opens 5 minutes before launch displaying rules + Problemsetters, Auditors, and Testers. Latecomers
+                joining after T-0 must read the Contract Page for at least 1 full minute inside their active clock.
               </p>
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-6 space-y-2">
               <div className="font-mono-tabular text-xs text-emerald-300">Stage 3 · T-0 Live Launch</div>
-              <h3 className="font-display text-lg font-bold text-white">AI Hard-Lock &amp; App Lockdown</h3>
+              <h3 className="font-display text-lg font-bold text-white">AI Hard-Lock &amp; 3/5-Strike Lockdown</h3>
               <p className="ae-prose text-justify text-sm text-slate-300">
-                Subsite #8 hard-locks automatically; Mandatory Full-Screen &amp; App/Tab Lockdown + IndexedDB offline
-                vault activate across the session.
+                Subsite #8 hard-locks automatically; 3-Strike (General) or 5-Strike (Expert) Tab Lockdown + IndexedDB
+                offline vault + Adaptive Rolling Last-6 ink <code className="font-mono-tabular">@handle</code> checks engage.
               </p>
             </SpotlightCard>
           </div>
           <CyberMediaFrame
             src={MEDIA.contestsLifecycle}
-            alt="Three-stage registration, T-30s contract lock, and T-0 full-screen launch"
+            alt="Three-stage registration, 5-Minute Pre-Contest Contract, and T-0 full-screen launch"
             kicker="Deterministic Admission Lifecycle"
-            title="Pre-Registration → T-30s Contract → T-0 Lockdown"
-            summary="Structured transition gates verify handle standing, publish authorship credits 30 seconds before lock, and engage IndexedDB offline resilience at T-0."
+            title="Pre-Registration → 5-Minute Contract → T-0 Lockdown"
+            summary="Registration seals 5 minutes prior to launch, publishes authorship credits cleanly, enforces a mandatory 1-minute read inside active clock for latecomers, and protects offline drafting in IndexedDB."
             details={[
-              'At T-0 launch, QPRT-4 edge middleware severs Subsite #8 (Personal AI) and Subsite #9 (Guild AI) while hydrating encrypted IndexedDB scratchpads so brief ISP brownouts never interrupt drafting.',
-              'Contenders entering Sunday Mega Arena or Top 128 World Cup rounds also complete local browser WebRTC checks for Module 7 Adaptive Gaze Guard and 3-Axis Audio containment.',
+              'At T-0 launch, QPRT-4 edge middleware severs Subsite #8 (Personal AI) and Subsite #9 (Guild AI) while hydrating encrypted IndexedDB scratchpads and enabling automatic clock pause during photo uploads.',
+              'Contenders entering Sunday Mega or Top 128 World Cup rounds also complete local browser WebRTC checks for Module 7 Adaptive Gaze Guard and 3-Axis Audio containment.',
             ]}
             accentColor="#8B5CF6"
             reverse
@@ -784,7 +812,7 @@ export const ContestsPage: React.FC = () => {
                   [
                     {id: 'general', label: 'General Velocity Flow'},
                     {id: 'expert', label: 'Expert 3-Column Dashboard'},
-                    {id: 'contract', label: 'T-30s Pre-Match Contract'},
+                    {id: 'contract', label: '5-Min Pre-Contest Contract'},
                   ] as const
                 ).map((tab) => {
                   const active = contestTab === tab.id;
@@ -811,15 +839,11 @@ export const ContestsPage: React.FC = () => {
             >
               <div className="lg:col-span-6 space-y-4">
                 <h3 className="font-display text-xl font-bold text-white">
-                  General Velocity Flow + Overtime Loop + Zen Focus Mode
+                  General Velocity (+10/+5) &bull; Overtime &bull; +30s Increment
                 </h3>
                 <p className="ae-prose text-sm text-slate-300 leading-relaxed">
-                  Single-problem sequential interface engineered for rapid arithmetic and Olympiad computation across{' '}
-                  <span className="text-white font-medium">Initiate, Contender, Advanced, and Finalist</span> segments.
-                  Missed items enter the <span className="text-white font-medium">Second-Chance Overtime Loop</span>,
-                  paired with a native <span className="text-white font-medium">Mobile Touch Numpad</span>,{' '}
-                  <span className="text-white font-medium">Strict No Back-Review</span>, and{' '}
-                  <span className="text-white font-medium">T+30m ELO settlement</span>.
+                  Single-problem flow across <span className="text-white font-medium">Initiate (&le;1199), Contender (&le;1799), Advanced (&le;2399), and Finalist (Unlimited)</span>.{' '}
+                  Wrong 1st chance unlocks <span className="text-white font-medium">1 Overtime Attempt</span> (2 total); Skip unlocks <span className="text-white font-medium">2 Overtime Attempts</span> (3 total), paired with <span className="text-white font-medium">+30s server increment</span>, 3-Strike Tab Security (-2 pts at Strike 2, forced submit at Strike 3), and a <span className="text-white font-medium">3h Answer-Key Appeal window (T+3h rollout)</span>.
                 </p>
                 <div className="p-4 rounded-xl bg-slate-950/75 border border-slate-800 text-xs text-slate-300 space-y-2">
                   <div className="text-cyan-300 font-semibold">
@@ -904,27 +928,27 @@ export const ContestsPage: React.FC = () => {
                     </li>
                   </ul>
                   <div className="pt-2 border-t border-slate-800/80 text-[11px] font-mono-tabular text-slate-400">
-                    Free A–Z Navigation · Strict Max 2 Subs/Problem
+                    Free A–Z Navigation &bull; 2–5 Subs + Resubmission
                   </div>
                 </div>
                 <div className="p-5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-3">
                   <div className="text-xs font-mono-tabular text-violet-400">
-                    Column 2 · Statement &amp; GeoGebra Tool
+                    Column 2 · Statement &amp; Photo Upload Pause
                   </div>
-                  <h4 className="font-display font-bold text-white">Zero-Fragmentation Statement View</h4>
+                  <h4 className="font-display font-bold text-white">Zero-Tag Statement + GeoGebra</h4>
                   <p className="ae-prose text-xs text-slate-300 leading-relaxed">
-                    Topic tags remain hidden during live competition. Geometry problems embed an interactive
-                    GeoGebra-style Geometry canvas directly beside the prompt.
+                    Topic tags stay hidden; photo uploads automatically pause the clock while Adaptive Rolling Last-6
+                    ink <code className="font-mono-tabular">@handle</code> watermark checks run transparently.
                   </p>
                 </div>
                 <div className="p-5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-3">
                   <div className="text-xs font-mono-tabular text-amber-400">
-                    Column 3 · Drag-and-Drop LaTeX Editor
+                    Column 3 · 10–50 pts Decay + +1m Increment
                   </div>
-                  <h4 className="font-display font-bold text-white">Proof-Based Grading + Peer Review</h4>
+                  <h4 className="font-display font-bold text-white">Attempt Decay &amp; T+12h Settlement</h4>
                   <p className="ae-prose text-xs text-slate-300 leading-relaxed">
-                    Compose structured proofs using Drag-and-Drop LaTeX blocks capped at strict max 2 submissions per
-                    problem, audited via Peer Review &amp; T+7h ELO update.
+                    Attempt decay (100% / 50% / 1/3), +1 min submission increment, 5-Strike tab lock, and 5-Level
+                    Tie-Breaker settle at T+12h (6h Find the Flaw + 6h grading).
                   </p>
                 </div>
               </div>
@@ -933,14 +957,16 @@ export const ContestsPage: React.FC = () => {
             <div data-contest-panel="contract" className={contestTab === 'contract' ? '' : 'hidden'}>
               <div className="p-6 rounded-xl bg-slate-950/85 border border-cyan-400/30 space-y-4 max-w-3xl">
                 <div className="flex items-center justify-between text-xs text-cyan-300">
-                  <span>T-30s Pre-Match Contract Page</span>
-                  <span className="font-mono-tabular">Opens 30s Before Lock</span>
+                  <span>5-Minute Pre-Contest Contract Page</span>
+                  <span className="font-mono-tabular">Reg Closes 5m Prior &bull; 1m Read Gate</span>
                 </div>
-                <h3 className="font-display text-xl font-bold text-white">Verified Authorship Attribution</h3>
+                <h3 className="font-display text-xl font-bold text-white">
+                  Authorship Attribution &amp; Active-Clock Latecomer Rule
+                </h3>
                 <p className="ae-prose text-sm text-slate-300 leading-relaxed">
-                  Displays ONLY Names &amp; <code className="font-mono-tabular text-cyan-300">@handles</code> of
-                  Problemsetters, Auditors, and Testers alongside General (Initiate–Finalist) / Expert
-                  (Apprentice–Apex) segment contracts and mandatory Full-Screen Lockdown terms.
+                  Registration closes 5 minutes prior to start and displays verified Problemsetters, Auditors, and
+                  Testers alongside segment bounds and 3-Strike (General) / 5-Strike (Expert) Lockdown terms. Latecomers
+                  must read this Contract Page for at least 1 full minute inside their active clock before entering.
                 </p>
               </div>
             </div>
@@ -949,11 +975,11 @@ export const ContestsPage: React.FC = () => {
             src={MEDIA.contestsDualMode}
             alt="General Velocity Flow and Expert 3-column Olympiad proof workspace"
             kicker="Dual-Mode Interface Telemetry"
-            title="Zero-Latency General Flow & Toph-Style Expert Workspace"
-            summary="General runners sweep sequential tasks on touch numpads while Expert contenders draft multi-lemma LaTeX proofs alongside embedded geometry tools."
+            title="General +30s Overtime Flow & Expert 10–50 pts Proof Workbench"
+            summary="General runners use Touch Numpads with 1/2 Overtime Attempts and T+3h Answer-Key Appeals, while Expert contenders use 2–5 subs/problem, Photo Upload Pause, and 5-Level Tie-Breakers."
             details={[
-              'General Mode isolates distraction via Zen Focus Mode and routes missed computations cleanly into a Second-Chance Overtime Loop without requiring desktop hardware.',
-              'Expert Mode binds three synchronized columns—Apprentice through Apex free A–Z navigation, zero-fragmentation statements with GeoGebra diagrams, and Drag-and-Drop LaTeX blocks capped at 2 submissions per problem.',
+              'General Mode (+10 numeric / +5 MCQ) adds +30s per submission, enforces 3-Strike Tab Security (Warning -> -2 pts -> forced submit), and settles ELO across T+30m–T+3h.',
+              'Expert Mode binds three synchronized columns with 2–5 configurable submissions + Codeforces resubmission, 100% / 50% / 1/3 attempt decay, +1m increment, and Adaptive Rolling Last-6 ink @handle watermark verification.',
             ]}
             accentColor="#10B981"
             className="mt-6"
@@ -961,21 +987,21 @@ export const ContestsPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 8: Interactive Find the Flaw Proof-Audit Demo */}
+      {/* Section 8: Interactive Find the Flaw Proof-Audit Demo & Supreme Appeals */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60">
         <ScrollReveal>
           <SpotlightCard className="rounded-2xl p-6 sm:p-8 space-y-6">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="text-xs text-rose-300 font-medium mb-1">
-                  08 · Post-Contest Hacking (6h Daily / 2h Sunday Mega)
+                  08 · Room-Based Find the Flaw (6h + 6h = T+12h) &amp; 12h Supreme Appeals
                 </p>
                 <h2 className="section-title-fluid font-display font-bold text-white">
-                  Interactive <span className="text-cyan-300">Find the Flaw</span> Proof-Audit Demo
+                  Interactive <span className="text-cyan-300">Find the Flaw</span> &amp; Prime Sovereign Appeal Demo
                 </h2>
               </div>
               <span className="font-mono-tabular text-xs text-slate-400">
-                Guests without @handle can participate too
+                Instant Gemini + 42-Node AI Verdicts &bull; Dual-Track 12h Appeals
               </span>
             </div>
 
@@ -1005,12 +1031,12 @@ export const ContestsPage: React.FC = () => {
                     : 'border-slate-800 bg-slate-900/60 hover:border-cyan-400/50'
                 }`}
               >
-                <div className="text-xs font-mono-tabular text-emerald-400">Opponent Hack (+5 to +50 pts)</div>
+                <div className="text-xs font-mono-tabular text-emerald-400">Successful Hack (+5 to +20 pts)</div>
                 <div className="font-semibold text-white text-sm mt-1">
                   Expose Division by Zero Case (a = b mod p)
                 </div>
                 <div className="text-xs text-slate-400 mt-1">
-                  Audit opponent submission for unhandled <em>a</em> &equiv; <em>b</em> (mod <em>p</em>) branch.
+                  Victim gets 0 pts (no extra penalty); challenger earns +5 to +20 pts.
                 </div>
               </button>
               <button
@@ -1023,10 +1049,10 @@ export const ContestsPage: React.FC = () => {
                     : 'border-slate-800 bg-slate-900/60 hover:border-cyan-400/50'
                 }`}
               >
-                <div className="text-xs font-mono-tabular text-cyan-400">Official Problem Flaw (+25 to +100 pts)</div>
-                <div className="font-semibold text-white text-sm mt-1">Submit Counterexample p = 2</div>
+                <div className="text-xs font-mono-tabular text-cyan-400">2-Button Server / Rubric Appeal</div>
+                <div className="font-semibold text-white text-sm mt-1">Trigger Rejudge / Dual-Track Appeal</div>
                 <div className="text-xs text-slate-400 mt-1">
-                  Triggers 2-min SymPy Global Rejudge across the entire contest standing.
+                  Certified by HQ (2 officers Tiers 1–3, 1 for Tiers 4–5); Tier 5 Sovereign ruling is final.
                 </div>
               </button>
               <button
@@ -1039,9 +1065,11 @@ export const ContestsPage: React.FC = () => {
                     : 'border-slate-800 bg-slate-900/60 hover:border-rose-400/50'
                 }`}
               >
-                <div className="text-xs font-mono-tabular text-rose-400">False Claim (-10 pts Penalty)</div>
+                <div className="text-xs font-mono-tabular text-rose-400">Failed Hack (-5 pts &rarr; +5 pts Victim)</div>
                 <div className="font-semibold text-white text-sm mt-1">Challenge Valid Prime Factorization</div>
-                <div className="text-xs text-slate-400 mt-1">Test unsuccessful hack penalty enforcement.</div>
+                <div className="text-xs text-slate-400 mt-1">
+                  Deducts -5 pts from hacker and awards +5 pts directly to victim.
+                </div>
               </button>
             </div>
 
@@ -1067,22 +1095,26 @@ export const ContestsPage: React.FC = () => {
               <div className="md:col-span-4 aspect-[16/10] md:aspect-auto min-h-[185px] relative media-frame">
                 <ResilientImage
                   src={MEDIA.contestsFlaw}
-                  alt="Post-contest Find the Flaw proof audit and SymPy global rejudge window"
+                  alt="Post-contest Find the Flaw proof audit and Supreme Appeal window"
                   loading="lazy"
                   accentColor="#F43F5E"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050811] via-transparent to-transparent" />
               </div>
               <div className="md:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5">
-                <div className="text-xs font-mono-tabular text-rose-300">Adversarial Proof Peer-Hacking</div>
+                <div className="text-xs font-mono-tabular text-rose-300">
+                  Room Hacking (T+0–T+6h) + Server Grading (T+6h–T+12h) + 12h Supreme Appeals
+                </div>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Unverified proof steps, missing boundary branches, or flawed problem statements face deterministic
-                  verification and transparent T+7h daily Expert or T+3h Sunday Mega standing finalization.
+                  Room-based Find the Flaw runs for 6 hours (T+0 to T+6h) with instant Gemini + 42-Node AI verdicts
+                  (+5 to +20 pts for valid hacks; -5 pts deducted from failed hacker and credited +5 pts to victim),
+                  followed by 6 hours of server grading = T+12h total settlement (Sunday Mega offers a 3–6h toggle).
                 </p>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Valid counterexamples against opponent proofs award +5 to +50 audit points while confirmed problem
-                  statement flaws trigger an automated 2-minute Python/SymPy Global Rejudge (+25 to +100 points)—balanced
-                  by a -10 point false-hack deterrent to keep audit queues surgical.
+                  Following T+12h, Dual-Track 12h Prime Sovereign Supreme Appeals (Hack + 2-button Server/Rubric) are
+                  certified by HQ (2 officers for Tiers 1–3, 1 for Tiers 4–5). Tier 5 (Prime Sovereign) rulings are
+                  final, while Tiers 1–4 decisions can be appealed—and negligent officers lose HQ ELO, drop Tier, or face
+                  permanent expulsion.
                 </p>
               </div>
             </div>
@@ -1094,7 +1126,7 @@ export const ContestsPage: React.FC = () => {
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60">
         <ScrollReveal>
           <SectionHeader
-            kicker="09 · Proof-Based Grading + 2000+ ELO Peer Review & Native Authoring"
+            kicker="09 · Proof-Based Grading + Photo Upload Pause & Native Authoring"
             title="Hybrid ProofGrader AI, Drag-and-Drop LaTeX & GeoGebra Studio"
           />
           <div className="grid lg:grid-cols-12 gap-6 items-stretch">
@@ -1112,35 +1144,34 @@ export const ContestsPage: React.FC = () => {
                 <h3 className="font-display text-lg font-bold text-white">Zero External Tools Required</h3>
                 <p className="ae-prose text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Construct circumcircles, radical axes, and inversions directly in Expert Column 2&apos;s GeoGebra-style
-                  canvas while assembling modular congruence &amp; induction blocks in Column 3&apos;s Drag-and-Drop
-                  LaTeX editor.
+                  canvas, upload watermarked scripts with automatic clock pause, and assemble proofs in Column 3.
                 </p>
               </div>
             </SpotlightCard>
 
             <div className="lg:col-span-7 grid sm:grid-cols-2 gap-4">
               <SpotlightCard className="rounded-2xl p-6 space-y-2">
-                <div className="text-xs font-mono-tabular text-cyan-300">Max 2 Submissions/Q</div>
-                <h3 className="font-display text-base font-bold text-white">Anti-Guessing Proof Discipline</h3>
+                <div className="text-xs font-mono-tabular text-cyan-300">2 to 5 Subs/Problem + Decay</div>
+                <h3 className="font-display text-base font-bold text-white">Codeforces Resubmission &amp; Decay</h3>
                 <p className="ae-prose text-xs text-slate-300 leading-relaxed">
-                  Capping submissions at 2 per Expert problem enforces authentic IMO scratchpad verification before
-                  final proof submission.
+                  Setters configure 2 to 5 max submissions per problem with Codeforces-style resubmission (1st: 100%, 2nd:
+                  50%, 3rd–5th: 1/3 decay) and +1m increment per submit.
                 </p>
               </SpotlightCard>
               <SpotlightCard className="rounded-2xl p-6 space-y-2">
-                <div className="text-xs font-mono-tabular text-emerald-300">2000+ ELO Sentinels</div>
-                <h3 className="font-display text-base font-bold text-white">Blind Peer Calibration</h3>
+                <div className="text-xs font-mono-tabular text-emerald-300">Rolling Last-6 Ink Watermark</div>
+                <h3 className="font-display text-base font-bold text-white">Handwritten Upload Verification</h3>
                 <p className="ae-prose text-xs text-slate-300 leading-relaxed">
-                  Qualified 2000+ ELO reviewers audit anonymized Expert Apprentice &amp; Intermediate proofs jointly with
-                  ProofGrader AI for Contribution ELO.
+                  Uploading handwritten proofs triggers an automatic clock pause and Adaptive Rolling Last-6 ink{' '}
+                  <code className="font-mono-tabular">@handle</code> watermark audit alongside 2000+ Peer Review.
                 </p>
               </SpotlightCard>
               <SpotlightCard className="rounded-2xl p-6 space-y-2 sm:col-span-2">
-                <div className="text-xs font-mono-tabular text-violet-300">IndexedDB Keystroke Recovery</div>
+                <div className="text-xs font-mono-tabular text-violet-300">IndexedDB Keystroke Recovery &amp; 5-Level Tie-Breaker</div>
                 <h3 className="font-display text-base font-bold text-white">Millisecond Local Auto-Save</h3>
                 <p className="ae-prose text-xs text-slate-300 leading-relaxed">
-                  Every LaTeX lemma and GeoGebra construction point persists locally in IndexedDB so temporary ISP drops
-                  never erase competition progress.
+                  Every LaTeX lemma and GeoGebra construction point persists locally in IndexedDB while standings
+                  resolve cleanly via our deterministic 5-Level Tie-Breaker.
                 </p>
               </SpotlightCard>
             </div>
@@ -1148,16 +1179,16 @@ export const ContestsPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 10: Special & Seasonal Championships (Moved Lower Down — Periodic Events) */}
+      {/* Section 10: Special & Seasonal Championships (Saturday Special Window — Dec 21–22 BdMO) */}
       <section
         id="special-championships"
         className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60"
       >
         <ScrollReveal>
           <SectionHeader
-            kicker="10 · Periodic Special Events Alongside Core Daily Contests"
+            kicker="10 · Saturday Rest & Special Window · Dec 21–22, 2026"
             title="Special & Seasonal Championships"
-            subtitle="Alongside the core daily 4-segment General and Expert arenas above, Arithmo-Edge hosts periodic human-authored seasonal events—including the BdMO Warm-Up Championship segmented by authentic Olympiad school age divisions (Primary, Junior, Secondary, Higher Secondary)."
+            subtitle="Reserved cleanly on the Saturday Special Window so Mon–Fri arenas stay focused: inspect the inaugural BdMO Warm-Up Championship (Dec 21–22, 2026) awarding Top 10 profile medals + printable digital certificates across all 4 age categories."
           />
 
           <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-amber-400/30 space-y-6">
@@ -1165,7 +1196,7 @@ export const ContestsPage: React.FC = () => {
               <div>
                 <div className="flex items-center gap-2 text-xs font-mono-tabular text-amber-300">
                   <CalendarClock className="w-4 h-4" />
-                  <span>Periodic Special Event · Default Expert-Only Rated</span>
+                  <span>Dec 21–22, 2026 &bull; Top 10 Medals + Printable Digital Certificates</span>
                 </div>
                 <h3 className="font-display text-xl sm:text-2xl font-bold text-white mt-1">
                   BdMO Warm-Up Championship Division Explorer
@@ -1207,7 +1238,7 @@ export const ContestsPage: React.FC = () => {
                 </div>
               </div>
               <div className="rounded-xl border border-emerald-400/30 bg-emerald-500/10 p-4 space-y-1">
-                <div className="text-emerald-300 font-mono-tabular">Rating &amp; Format Lock</div>
+                <div className="text-emerald-300 font-mono-tabular">Duration &amp; Format</div>
                 <div data-bdmo-mode="" className="text-white font-semibold">
                   {BDMO_CATS[bdmoCategory].ratedMode}
                 </div>
@@ -1228,17 +1259,16 @@ export const ContestsPage: React.FC = () => {
               </div>
               <div className="lg:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5">
                 <div className="text-xs font-mono-tabular text-amber-300">
-                  Periodic Human-Authored Special Event · Age-Cohort Bracket
+                  Tailored Category Mechanics &bull; Dec 21–22, 2026
                 </div>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Unlike everyday rated rounds partitioned by the 4 General (Initiate–Finalist) or Expert
-                  (Apprentice–Apex) ELO segments, seasonal Warm-Up Championships align with regional and national school
-                  Olympiad cohorts—preserving strict Expert-Only Rated proof standards.
+                  Rather than forcing every age group into a single rigid rulebook, Primary runs pure integer speed
+                  (60m), Junior runs Dual-Mode (75m, 10/5 pts), and Secondary (100m) / Higher Secondary (120m) pair
+                  hybrid checkpoints (5/3 pts) with full deductive proof + 2m upload grace.
                 </p>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Every division receives bespoke problem calibration authored jointly under Chief Mathematical Architect
-                  guidelines, combining foundational parity and pigeonhole proofs in younger grades with full projective
-                  and Vieta-jumping challenges in Higher Secondary selection rounds.
+                  Top 10 finishers in each division unlock permanent profile medals and printable digital certificates
+                  backed by verified ChronoVault verification hashes.
                 </p>
               </div>
             </div>
@@ -1259,7 +1289,7 @@ export const ContestsPage: React.FC = () => {
                 <div className="text-xs font-mono-tabular text-violet-300">Virtual Gym (#/Virtual)</div>
                 <h3 className="font-display text-xl font-bold text-white">Ghost Leaderboard Simulation</h3>
                 <p className="ae-prose text-sm text-slate-300 leading-relaxed">
-                  Replay any concluded round (with quorum ≥ 3) under identical 100-minute constraints. Your run
+                  Replay any concluded round (with quorum &ge; 3) under identical timer constraints. Your run
                   interleaves live with a <span className="font-mono-tabular text-violet-300">#/Virtual</span> ghost
                   badge and projects rating delta without modifying historical official standings.
                 </p>
@@ -1274,19 +1304,19 @@ export const ContestsPage: React.FC = () => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#050811] via-[#050811]/35 to-transparent" />
                   <div className="absolute bottom-3 left-4 text-xs font-mono-tabular text-amber-300">
-                    Top 128 Annual World Cup (👑) · Mandatory Module 7
+                    Top 128 Annual World Cup (👑) &bull; Top 128 Medals &bull; Top 8 Certs
                   </div>
                 </div>
                 <div className="p-6 space-y-2.5">
-                  <h3 className="font-display text-xl font-bold text-white">6-Round Progressive Half-Elimination</h3>
+                  <h3 className="font-display text-xl font-bold text-white">Progressive Halving Elimination</h3>
                   <p className="ae-prose text-sm text-slate-300 leading-relaxed">
-                    The top 128 All-Rounder &amp; Mixed Olympiad contenders battle across 6 Progressive Half-Elimination
-                    brackets (
+                    Top 128 All-Rounder &amp; Mixed Olympiad qualifiers compete across progressive halving elimination
+                    (
                     <code className="font-mono-tabular text-amber-200">
-                      128 &rarr; 64 &rarr; 32 &rarr; 16 &rarr; 8 &rarr; 4 &rarr; Champion
+                      128 &rarr; 64 &rarr; 32 &rarr; 16 &rarr; 8 &rarr; Final 4
                     </code>
-                    ) under mandatory Module 7 + Full-Screen Lockdown, awarding permanent{' '}
-                    <span className="text-amber-300 font-semibold">👑 Golden Crowns</span>.
+                    ) under mandatory Module 7 + Full-Screen Lockdown—awarding Top 128 profile medals, Top 8 printable
+                    digital certificates, and permanent <span className="text-amber-300 font-semibold">👑 Golden Crowns</span>.
                   </p>
                 </div>
               </SpotlightCard>

@@ -676,10 +676,13 @@ export const ShadowBotGauntletWidget: React.FC = () => {
   const [poolState, setPoolState] = useState<'idle' | 'searching' | 'stealth'>('idle');
   const [poolTimer, setPoolTimer] = useState<number>(60);
 
-  // Direct Rival Challenge 5-min URL expiry state
+  // Direct Rival Challenge 15-min URL expiry state
   const [rivalHandle, setRivalHandle] = useState<string>('@euler_seeker');
-  const [rivalSeconds, setRivalSeconds] = useState<number>(300);
+  const [rivalSeconds, setRivalSeconds] = useState<number>(900);
   const [rivalFallbackOptIn, setRivalFallbackOptIn] = useState<boolean>(true);
+  const [duelMinutes, setDuelMinutes] = useState<number>(15);
+  const [playerSlots, setPlayerSlots] = useState<number>(2);
+  const [mutualRated, setMutualRated] = useState<boolean>(false);
   const [rivalState, setRivalState] = useState<'draft' | 'active' | 'expired' | 'pool30' | 'stealth'>('draft');
 
   const arena = ARENA_CATALOG[arenaKey];
@@ -773,10 +776,12 @@ export const ShadowBotGauntletWidget: React.FC = () => {
         >
           <div className="flex items-center justify-between text-xs font-mono-tabular text-cyan-300 mb-1">
             <span>Button 01</span>
-            <span>60s Pool</span>
+            <span>1–120m · 2–10p</span>
           </div>
-          <div className="font-display text-base font-bold text-white">Ranked Arena Duel</div>
-          <p className="text-xs text-slate-400 mt-1">±100 ELO global matchmaking with 60s Stealth ELO-Mirror fallback.</p>
+          <div className="font-display text-base font-bold text-white">Arena Duel Room</div>
+          <p className="text-xs text-slate-400 mt-1">
+            2–10 players across 1/5/15/30/60/120 min · infinite unseen/AI stream (+5 to +50 pts, 0 negative marks).
+          </p>
         </button>
 
         <button
@@ -791,11 +796,11 @@ export const ShadowBotGauntletWidget: React.FC = () => {
         >
           <div className="flex items-center justify-between text-xs font-mono-tabular text-violet-300 mb-1">
             <span>Button 02</span>
-            <span>5-Min URL</span>
+            <span>15-Min URL</span>
           </div>
           <div className="font-display text-base font-bold text-white">Direct Rival Challenge</div>
           <p className="text-xs text-slate-400 mt-1">
-            5-min invite link; zero quota deduction on expiry, or 30s pool fallback.
+            15-min invite link; Unrated default + mutual-consent Rated, zero quota loss on expiry.
           </p>
         </button>
 
@@ -830,10 +835,10 @@ export const ShadowBotGauntletWidget: React.FC = () => {
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <div data-sbg-subsite="" className="text-xs font-mono-tabular text-cyan-300">
-              {arena.subsite} · Ranked Global Pool
+              {arena.subsite} · {duelMinutes}m · {playerSlots}-Player Arena Duel
             </div>
             <h4 className="font-display text-lg font-bold text-white mt-0.5">
-              60-Second Global Search → Stealth ELO-Mirror Bot
+              2–10 Player Arena Duels · Infinite Unseen/AI Stream &amp; 3-Level Tie-Breaker
             </h4>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -846,7 +851,7 @@ export const ShadowBotGauntletWidget: React.FC = () => {
               }}
               className="btn-cyber px-4 py-2 text-xs whitespace-nowrap shrink-0"
             >
-              Queue Ranked Duel ({userElo} ±100 ELO)
+              Open {duelMinutes}m Duel ({playerSlots}p · {mutualRated ? 'Mutual Rated' : 'Unrated Default'})
             </button>
             <button
               type="button"
@@ -859,32 +864,82 @@ export const ShadowBotGauntletWidget: React.FC = () => {
                 poolState === 'searching' ? '' : 'hidden'
               }`}
             >
-              Simulate 60s No-Human Fallback
+              Engage Stealth Backfill
             </button>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-800 bg-slate-900/50 p-3.5 text-xs">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="text-slate-400 mr-1 font-mono-tabular">Duration:</span>
+            {[1, 5, 15, 30, 60, 120].map((m) => (
+              <button
+                key={m}
+                type="button"
+                data-sbg-duration={m}
+                onClick={() => setDuelMinutes(m)}
+                className={`px-2.5 py-1 rounded-md border font-mono-tabular transition-colors ${
+                  duelMinutes === m
+                    ? 'border-cyan-400 bg-cyan-400/15 text-white font-semibold'
+                    : 'border-slate-800 bg-slate-950 text-slate-400 hover:text-white'
+                }`}
+              >
+                {m}m
+              </button>
+            ))}
+          </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <label className="flex items-center gap-2 text-slate-300">
+              <span className="font-mono-tabular text-slate-400">Players (2–10):</span>
+              <select
+                value={playerSlots}
+                onChange={(e) => setPlayerSlots(Number(e.target.value))}
+                className="rounded-lg bg-slate-950 border border-slate-700 px-2 py-1 font-mono-tabular text-white"
+              >
+                {[2, 3, 4, 5, 6, 8, 10].map((n) => (
+                  <option key={n} value={n}>
+                    {n} Players
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="flex items-center gap-2 text-slate-300 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={mutualRated}
+                onChange={(e) => setMutualRated(e.target.checked)}
+                className="accent-cyan-400 w-3.5 h-3.5"
+              />
+              <span>Mutual-Consent Rated</span>
+            </label>
           </div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-4 text-xs">
           <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 space-y-1">
-            <div className="text-slate-400">Queue Window Status</div>
+            <div className="text-slate-400">Infinite Unseen/AI Stream</div>
             <div data-sbg-pool-status="" className="font-mono-tabular text-base font-bold text-white">
-              {poolState === 'idle' && 'Standby · Ready to Queue'}
+              {poolState === 'idle' && `${duelMinutes}m · ${playerSlots}p · +5 to +50 pts/Q`}
               {poolState === 'searching' && `Searching ±100 ELO Pool (${poolTimer}s left)`}
               {poolState === 'stealth' && 'Matched: @tasnim_nt_04 (Stealth Mirror)'}
             </div>
-            <p className="ae-prose text-justify text-slate-400">Silent seamless handoff at T=60s eliminates infinite empty lobby waits.</p>
+            <p className="ae-prose text-justify text-slate-400">
+              Zero negative marks across an unbounded stream ranked by our 3-level tie-breaker.
+            </p>
           </div>
           <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 space-y-1">
-            <div className="text-slate-400">Opponent ELO Mirror</div>
+            <div className="text-slate-400">Match Bracket ({playerSlots} Players)</div>
             <div data-sbg-pool-elo="" className="font-mono-tabular text-base font-bold text-cyan-300">
               {poolState === 'stealth' ? `${userElo} ELO (Exact Live Mirror)` : `${userElo - 100} – ${userElo + 100} ELO`}
             </div>
             <p className="ae-prose text-justify text-slate-400">Realistic human-like @handle &amp; authentic solve cadence envelope.</p>
           </div>
           <div className="rounded-xl border border-emerald-400/30 bg-emerald-500/10 p-4 space-y-1">
-            <div className="text-emerald-300">Rating &amp; Anti-Inflation Guard</div>
-            <div className="font-mono-tabular text-base font-bold text-white">100% Rated · 0.75× K-Factor</div>
-            <p className="ae-prose text-justify text-slate-300">Counts as full official rated match while capping bot-farming variance.</p>
+            <div className="text-emerald-300">Rating Mode &amp; Safeguard</div>
+            <div className="font-mono-tabular text-base font-bold text-white">
+              {mutualRated ? 'Mutual-Consent Rated · 0.75× K' : 'Default Unrated (Opt-In Rated)'}
+            </div>
+            <p className="ae-prose text-justify text-slate-300">Zero ELO risk by default; mutually agree to count toward Arena ELO.</p>
           </div>
         </div>
       </div>
@@ -918,7 +973,7 @@ export const ShadowBotGauntletWidget: React.FC = () => {
                 onChange={(e) => setRivalFallbackOptIn(e.target.checked)}
                 className="accent-violet-400 w-4 h-4"
               />
-              <span>Convert to Global Pool (30s Stealth Bot) if unaccepted</span>
+              <span>Opt-in Global Pool fallback after 15-min expiry</span>
             </label>
           </div>
           <div className="lg:col-span-4 flex flex-wrap gap-2 lg:justify-end">
@@ -926,13 +981,13 @@ export const ShadowBotGauntletWidget: React.FC = () => {
               type="button"
               data-sbg-rival-mint=""
               onClick={() => {
-                setRivalSeconds(300);
+                setRivalSeconds(900);
                 setRivalState('active');
               }}
               className="btn-cyber px-4 py-2.5 text-xs whitespace-nowrap shrink-0"
             >
               <Link2 className="w-3.5 h-3.5" />
-              <span>Mint 5-Min Link</span>
+              <span>Mint 15-Min Link</span>
             </button>
             <button
               type="button"
@@ -950,7 +1005,7 @@ export const ShadowBotGauntletWidget: React.FC = () => {
                 rivalState === 'active' ? '' : 'hidden'
               }`}
             >
-              Fast-Forward 5m
+              Fast-Forward 15m
             </button>
           </div>
         </div>
@@ -958,15 +1013,15 @@ export const ShadowBotGauntletWidget: React.FC = () => {
         <div className="rounded-xl border border-slate-800 bg-slate-900/70 p-4 flex flex-wrap items-center justify-between gap-4 text-xs">
           <div className="space-y-1">
             <div data-sbg-rival-status="" className="font-mono-tabular text-violet-300">
-              {rivalState === 'draft' && `Invite URL: ${arena.subsite}duel/pending-${rivalHandle.replace('@', '')}`}
+              {rivalState === 'draft' && `Invite URL (${duelMinutes}m · ${playerSlots}p): ${arena.subsite}duel/pending-${rivalHandle.replace('@', '')}`}
               {rivalState === 'active' &&
-                `LIVE INVITE (${Math.floor(rivalSeconds / 60)}:${String(rivalSeconds % 60).padStart(2, '0')} remaining): awaiting ${rivalHandle}`}
-              {rivalState === 'expired' && 'Invite Expired at 5:00 — ZERO Quota Deduction!'}
+                `LIVE 15-MIN INVITE (${Math.floor(rivalSeconds / 60)}:${String(rivalSeconds % 60).padStart(2, '0')} left): awaiting ${rivalHandle} (${duelMinutes}m · Unrated Default)`}
+              {rivalState === 'expired' && 'Invite Expired at 15:00 — ZERO Quota Loss!'}
               {rivalState === 'pool30' && `Converted to Global Pool (${rivalSeconds}s to Stealth Bot Fallback)`}
-              {rivalState === 'stealth' && 'Stealth ELO-Mirror Bot Engaged (100% Rated · 0.75× K-Factor)'}
+              {rivalState === 'stealth' && 'Stealth ELO-Mirror Bot Engaged (0.75× K-Factor)'}
             </div>
             <p className="text-slate-400">
-              Unaccepted rival URLs self-expire after exactly 5 minutes with zero daily or token pack deduction.
+              Unaccepted rival URLs self-expire after 15 minutes with zero quota deduction, defaulting to Unrated with mutual-consent Rated option.
             </p>
           </div>
           <span className="font-mono-tabular text-emerald-300 shrink-0">Quota Deducted: 0 Tokens</span>
@@ -1095,7 +1150,7 @@ export const ShadowBotGauntletWidget: React.FC = () => {
               <div className="text-xs font-mono-tabular text-slate-400 mb-2">
                 Click Any of the 12 Canonical Shadow Bot Personas:
               </div>
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {SHADOW_BOT_PERSONAS.map((persona) => {
                   const active = persona.name === matchedPersona.name;
                   return (
@@ -1105,16 +1160,16 @@ export const ShadowBotGauntletWidget: React.FC = () => {
                       data-sbg-persona={persona.exampleElo}
                       data-sbg-persona-name={persona.name}
                       onClick={() => setBotElo(persona.exampleElo)}
-                      className={`rounded-lg border px-2.5 py-2 text-left transition-all ${
+                      className={`rounded-lg border px-4 py-3 min-w-0 text-left transition-all ${
                         active
                           ? 'bg-slate-800 border-cyan-400 text-white'
                           : 'bg-slate-900/60 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700'
                       }`}
                     >
-                      <div className="font-display text-xs font-bold truncate" style={active ? {color: persona.accentColor} : undefined}>
+                      <div className="font-display text-xs sm:text-sm font-bold truncate" style={active ? {color: persona.accentColor} : undefined}>
                         {persona.name}
                       </div>
-                      <div className="font-mono-tabular text-[10px]">
+                      <div className="font-mono-tabular text-[11px] mt-0.5">
                         {persona.minElo >= 3000 ? '3000+' : `${persona.minElo}–${persona.maxElo}`}
                       </div>
                     </button>
@@ -1141,7 +1196,7 @@ export const DynamicCreditsPreview: React.FC = () => {
     <div data-credits-root="" className="glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p className="text-xs font-mono-tabular text-cyan-300">T-30s &amp; Contest Dashboard Footer Attribution</p>
+          <p className="text-xs font-mono-tabular text-cyan-300">5-Min Contract &amp; Contest Dashboard Footer Attribution</p>
           <h3 className="section-title-fluid font-display font-bold text-white">
             3-Mode Dynamic Contest Dashboard Footer Credits
           </h3>
@@ -1182,22 +1237,22 @@ export const DynamicCreditsPreview: React.FC = () => {
           <span className="text-cyan-300">Example: BdMO Warm-Up Championship / Forge Open Round</span>
           <span className="text-slate-400">Rendered on Contest Footer</span>
         </div>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 font-mono-tabular text-xs">
-          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-3">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 font-mono-tabular text-xs leading-relaxed">
+          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-6 min-w-0">
             <div className="text-slate-400">Written by</div>
-            <div className="text-white font-semibold mt-1">&quot;@jaleeshabib&quot;</div>
+            <div className="text-white text-sm font-semibold mt-1.5">&quot;@jaleeshabib&quot;</div>
           </div>
-          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-3">
+          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-6 min-w-0">
             <div className="text-slate-400">Tested by</div>
-            <div className="text-white font-semibold mt-1">&quot;@dhaka_sentinel&quot;</div>
+            <div className="text-white text-sm font-semibold mt-1.5">&quot;@dhaka_sentinel&quot;</div>
           </div>
-          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-3">
+          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-6 min-w-0">
             <div className="text-slate-400">Audit by</div>
-            <div className="text-white font-semibold mt-1">&quot;@archon_rigor&quot;</div>
+            <div className="text-white text-sm font-semibold mt-1.5">&quot;@archon_rigor&quot;</div>
           </div>
-          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-3">
+          <div className="rounded-lg border border-slate-800 bg-slate-900/75 p-6 min-w-0">
             <div className="text-slate-400">Finalized by</div>
-            <div className="text-cyan-300 font-semibold mt-1">&quot;@rayaantasnim&quot;</div>
+            <div className="text-cyan-300 text-sm font-semibold mt-1.5">&quot;@rayaantasnim&quot;</div>
           </div>
         </div>
         <div className="text-xs text-slate-400 font-mono-tabular">
@@ -1230,7 +1285,7 @@ export const DynamicCreditsPreview: React.FC = () => {
         }`}
       >
         <div className="text-xs font-mono-tabular text-violet-300">
-          Daily Automated / SymPy-Verified Contest Footer
+          Automated Mon–Thu / SymPy-Verified Contest Footer
         </div>
         <div className="font-display text-lg sm:text-xl font-bold text-white">
           &quot;Autonomous Creation by Arithmo Back End AI Engines&quot;

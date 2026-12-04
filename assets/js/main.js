@@ -56,7 +56,7 @@ const ARENA_CATALOG = {
     name: "Number Theory",
     color: "#00F0FF",
     subsite: "arithmo-edge.github.io/number-theory/",
-    day: "Monday Rated Rounds",
+    day: "Mon–Thu Codeforces-Div Rounds",
     titles: [
       { min: 0, max: 499, title: "FOUNDRY INITIATE" },
       { min: 500, max: 899, title: "COMPOSITE APPRENTICE" },
@@ -78,7 +78,7 @@ const ARENA_CATALOG = {
     name: "Algebra",
     color: "#8B5CF6",
     subsite: "arithmo-edge.github.io/algebra/",
-    day: "Tuesday Rated Rounds",
+    day: "Mon–Thu Codeforces-Div Rounds",
     titles: [
       { min: 0, max: 499, title: "VARIABLE INITIATE" },
       { min: 500, max: 899, title: "LINEAR APPRENTICE" },
@@ -100,7 +100,7 @@ const ARENA_CATALOG = {
     name: "Geometry",
     color: "#F59E0B",
     subsite: "arithmo-edge.github.io/geometry/",
-    day: "Wednesday Rated Rounds",
+    day: "Mon–Thu Codeforces-Div Rounds",
     titles: [
       { min: 0, max: 499, title: "EUCLIDEAN INITIATE" },
       { min: 500, max: 899, title: "ANGLE APPRENTICE" },
@@ -122,7 +122,7 @@ const ARENA_CATALOG = {
     name: "Combinatorics & Permutation",
     color: "#10B981",
     subsite: "arithmo-edge.github.io/combinatorics/",
-    day: "Thursday Rated Rounds",
+    day: "Mon–Thu Codeforces-Div Rounds",
     titles: [
       { min: 0, max: 499, title: "COUNTING INITIATE" },
       { min: 500, max: 899, title: "FACTORIAL APPRENTICE" },
@@ -144,7 +144,7 @@ const ARENA_CATALOG = {
     name: "Mixed Mathematical Olympiad",
     color: "#F43F5E",
     subsite: "arithmo-edge.github.io/mixed-olympiad/",
-    day: "Friday + Sunday Mega Anchor",
+    day: "Guaranteed Weekly Friday Flagship",
     titles: [
       { min: 0, max: 499, title: "OLYMPIAD INITIATE" },
       { min: 500, max: 899, title: "AXIOM APPRENTICE" },
@@ -180,14 +180,14 @@ const SHADOW_BOT_PERSONAS = [
 ];
 
 const CHECKOUT_ITEMS = [
-  { id: "plus-monthly", category: "Subscription", name: "Plus Monthly ($2.99)", price: 2.99, perks: ["60 AI messages (10 Premium 2x + 50 General 1x)", "35 Shadow Bot Gauntlets/mo (max 2/day, Unbounded)", "Basic Analytics + Contest History"] },
-  { id: "pro-monthly", category: "Subscription", name: "Pro Monthly ($5.99)", price: 5.99, perks: ["150 AI queries (30 Premium 2x + 120 General 1x)", "50 Shadow Bot Gauntlets/mo (max 3/day, Unbounded)", "Smart Mistake Deck & Private Rooms"] },
-  { id: "singularity-monthly", category: "Subscription", name: "Singularity Monthly ($12.99)", price: 12.99, perks: ["Unlimited AI Premium (2x Hybrid)", "150 Shadow Bot Gauntlets/mo (max 2/hr, Unbounded)", "Forge Contest Hosting + Priority Appeals"] },
-  { id: "shadow-20", category: "Shadow Bot Pack", name: "Shadow Spark 20-Pack ($0.99)", price: 0.99, perks: ["+20 Permanent Shadow Bot Gauntlet credits", "Zero expiration date · Stacks cleanly atop Free/Pro/Singularity limits", "Full 0–3200+ Bot ELO range access"] },
-  { id: "shadow-75", category: "Shadow Bot Pack", name: "Shadow Strategist 75-Pack ($2.99)", price: 2.99, perks: ["+75 Permanent Shadow Bot Gauntlet credits", "Ideal for weekend marathon Unrated Sparring below/above your ELO", "Instant giftable pack option via Arithmo Wallet"] },
-  { id: "shadow-250", category: "Shadow Bot Pack", name: "Shadow Sovereign 250-Pack ($7.99)", price: 7.99, perks: ["+250 Permanent Shadow Bot Gauntlet credits", "Deep pre-World Cup preparation against Vanguard & Apex BOT profiles", "Closed-loop wallet refund protection inside 60s checkout grace"] },
-  { id: "shadow-24h", category: "Shadow Bot Pack", name: "24-Hour Shadow Blitz Unlimited ($1.99)", price: 1.99, perks: ["24-hour Unlimited Shadow Bot Gauntlets (Zero hourly/daily throttles)", "Auto-adapts across all 5 Core Arenas (NT, Algebra, Geometry, Comb, Mixed)", "Unbeatable pre-Sunday Mega Arena blitz warm-up"] },
-  { id: "shadow-guild-100", category: "Shadow Bot Pack", name: "Guild Bot Training Roster 100-Pack ($4.99)", price: 4.99, perks: ["100 Institutional Shadow Bot duel tokens assignable across @academy members", "Mentor-configured custom ELO ranges (e.g., 1600–2100 Sentinel drills)", "Isolated cleanly via Dual-Handle Context Routing"] },
+  { id: "plus-plan", category: "Personal Plan", name: "Plus Monthly ($2.99)", price: 2.99, perks: ["40 AI General (1x) queries/mo", "20 Shadow Bot Gauntlets/mo (max 2/day, ±200 ELO)", "Ad-Free UI & 10 Virtual Gym runs"] },
+  { id: "pro-plan", category: "Personal Plan", name: "Pro Monthly ($5.99)", price: 5.99, perks: ["150 AI queries (30 Premium 2x + 120 General 1x)", "50 Shadow Bot Gauntlets/mo (max 3/day, Unbounded)", "Smart Mistake Deck & Private Rooms"] },
+  { id: "singularity-plan", category: "Personal Plan", name: "Singularity Monthly ($12.99)", price: 12.99, perks: ["Unlimited AI Premium (2x Hybrid)", "150 Shadow Bot Gauntlets/mo (max 2/hr, Unbounded)", "Forge Contest Hosting + Priority Appeals"] },
+  { id: "shadow-sparring-10", category: "Shadow Bot Pack", name: "Shadow Sparring 10-Pack ($0.99)", price: 0.99, perks: ["10 Gauntlet duels (zero expiration)", "Supports Rated ≥ User ELO or Unrated sparring", "Full post-match SymPy step log"] },
+  { id: "24h-unlimited-shadow", category: "Shadow Bot Pack", name: "24h Unlimited Shadow Pass ($1.99)", price: 1.99, perks: ["Unlimited Shadow Bot runs for 24h", "Instant slider sweep across 0–3200+ personas", "Auto-exports misses to Mistake Deck"] },
+  { id: "7d-unbounded-calibration", category: "Shadow Bot Pack", name: "7-Day Unbounded Calibration Key ($1.49)", price: 1.49, perks: ["Unlocks 0–3200+ Unbounded ELO slider for 7 days", "Challenge Vanguard (2885) & Apex (3000+) bots", "Zero ELO risk on Unrated (< User ELO) runs"] },
+  { id: "grandmaster-gauntlet-25", category: "Shadow Bot Pack", name: "Grandmaster Gauntlet 25-Pack ($2.49)", price: 2.49, perks: ["25 permanent Gauntlet entries", "Unlocks multi-arena consecutive sparring", "Compatible with @handle friend gifting"] },
+  { id: "72h-weekend-marathon", category: "Shadow Bot Pack", name: "72h Weekend Bot Marathon ($3.49)", price: 3.49, perks: ["72 hours Unlimited Unbounded Gauntlet access", "Includes 3x Arena Duel Telemetry Replay exports", "Ideal for BdMO / IMO final weekend tuning"] },
   { id: "ai-general-20", category: "Core Token Pack", name: "AI General Starter 20-Pack ($0.99)", price: 0.99, perks: ["20 permanent AI General (1x) tokens", "Zero expiration deadline", "Supports @handle gifting"] },
   { id: "ai-grandmaster-24h", category: "Core Token Pack", name: "24-Hour AI Grandmaster Sprint ($3.99)", price: 3.99, perks: ["24h Unlimited General (1x) & Premium (2x)", "Gemini Pro + Qwen-Math + SymPy access", "Instant activation"] },
 ];
@@ -998,7 +998,7 @@ const PORTALS_14 = [
     categoryLabel: "Core Mathematical Arena",
     tag: "01 · Subsite #1",
     shortTitle: "Number Theory Arena",
-    roleSummary: "Monday Rated Rounds · #00F0FF Electric Cyan · 12 Ranks & Modular Rigor",
+    roleSummary: "Mon–Thu Codeforces-Div Rounds · #00F0FF Electric Cyan · 12 Ranks & Modular Rigor",
     displayUrl: "arithmo-edge.github.io/number-theory/",
     fullUrl: "https://arithmo-edge.github.io/number-theory/",
     titleHeader: "Subsite #1: Number Theory Arena",
@@ -1007,7 +1007,7 @@ const PORTALS_14 = [
     access: "Fixed #00F0FF Electric Cyan · Guest Unrated (0 ELO) / @handle Rated",
     accentColor: "#00F0FF",
     themeLabel: "#00F0FF Electric Cyan (Locked Arena Theme)",
-    schedule: "Monday Rated Rounds · 17:00 UTC Expert (0+ ELO) / 20:00 UTC General",
+    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
     eloTracks: "2 Isolated Tracks: NT General ELO + NT Expert ELO (12 Canonical Titles)",
     aiSecurityStack: "SymPyVeritas, ProofGrader, TagArchitect, Browser BigInt Miller-Rabin",
     sdkSyncHooks: [
@@ -1018,13 +1018,13 @@ const PORTALS_14 = [
     ],
     keyCapabilities: [
       "12 exclusive Number Theory badges from Foundry Initiate (0–499) to Arithmetic Singularity (3000+)",
-      "General Mode Touch Numpad & Second-Chance Overtime Loop for rapid integer evaluation",
-      "Expert 4-Segment Contracts with Drag-and-Drop LaTeX congruence & induction proof blocks",
+      "General Mode Touch Numpad, Overtime Attempts (1 wrong / 2 skip) & +30s increment",
+      "Expert 4-Segment Contracts (2–5 subs/Q, 10–50 pts decay, +1m increment & LaTeX blocks)",
       "Zero-Fragmentation hidden sub-topics during live contests; unlocked post-round in Database",
     ],
     subsystems: [
-      { name: "General Arithmetic Velocity Track", scope: "20:00 UTC Mondays · Speed & Precision", detail: "Single-problem sequential sprint focused on modular remainders, totient evaluations, and prime bounds with deterministic local validation." },
-      { name: "Expert 4-Segment Proof Track", scope: "17:00 UTC Mondays · Max 2 Subs/Q", detail: "Multi-segment Olympiad proof contest graded via ProofGrader AI + 2000+ ELO Grandmaster Peer Review and audited in 6-hour Find the Flaw." },
+      { name: "General Arithmetic Velocity Track", scope: "Mon–Thu Codeforces-Div · Speed & Precision", detail: "Sequential sprint (+10 num / +5 MCQ) with Overtime Attempts (1 wrong / 2 skip), +30s increment, and 3-Strike lockdown." },
+      { name: "Expert 4-Segment Proof Track", scope: "Mon–Thu Codeforces-Div · 2–5 Subs/Q (10–50 pts)", detail: "Multi-segment Olympiad proof contest graded via ProofGrader AI + Peer Review and audited in 6h Room Find the Flaw + 6h grading (T+12h)." },
       { name: "Strict No-Hint Tag Shield", scope: "Zero-Fragmentation Policy", detail: "Suppresses all lemma hints (e.g., Zsigmondy, Hensel’s Lemma) until the final submission bell rings, cultivating authentic IMO problem recognition." },
     ],
     arenaKey: "nt",
@@ -1044,7 +1044,7 @@ const PORTALS_14 = [
     categoryLabel: "Core Mathematical Arena",
     tag: "02 · Subsite #2",
     shortTitle: "Algebra Arena",
-    roleSummary: "Tuesday Rated Rounds · #8B5CF6 Vibrant Violet · Functional Equations & Inequalities",
+    roleSummary: "Mon–Thu Codeforces-Div Rounds · #8B5CF6 Vibrant Violet · Functional Equations & Inequalities",
     displayUrl: "arithmo-edge.github.io/algebra/",
     fullUrl: "https://arithmo-edge.github.io/algebra/",
     titleHeader: "Subsite #2: Algebra Arena",
@@ -1053,7 +1053,7 @@ const PORTALS_14 = [
     access: "Fixed #8B5CF6 Vibrant Violet · Guest Unrated / @handle Rated",
     accentColor: "#8B5CF6",
     themeLabel: "#8B5CF6 Vibrant Violet (Locked Arena Theme)",
-    schedule: "Tuesday Rated Rounds · 17:00 UTC Expert (0+ ELO) / 20:00 UTC General",
+    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
     eloTracks: "2 Isolated Tracks: Algebra General ELO + Algebra Expert ELO (12 Tiers)",
     aiSecurityStack: "SymPyVeritas, TrapWeaver, ProofGrader, AdversarialRedTeam AI",
     sdkSyncHooks: [
@@ -1066,7 +1066,7 @@ const PORTALS_14 = [
       "12 Algebra titles spanning Variable Initiate (0–499) up to Algebraic Singularity (3000+)",
       "Dedicated LaTeX inequality, summation, and quantifier block composer in Expert Mode",
       "Boundary-case rigor checks catching missing injectivity/surjectivity or zero-domain branches",
-      "Paired with Tuesday Double-Header schedule + 6-hour Find the Flaw counterexample window",
+      "Paired with Mon–Thu Codeforces-Div cadence + 6h Room Find the Flaw & 6h grading (T+12h)",
     ],
     subsystems: [
       { name: "Functional Equation Auditor", scope: "Domain & Branch Checking", detail: "Trains solvers to verify pointwise solutions like f(x) = x vs pathological piecewise families under ProofGrader + Find the Flaw scrutiny." },
@@ -1090,7 +1090,7 @@ const PORTALS_14 = [
     categoryLabel: "Core Mathematical Arena",
     tag: "03 · Subsite #3",
     shortTitle: "Geometry Arena",
-    roleSummary: "Wednesday Rated Rounds · #F59E0B Laser Amber · Built-In GeoGebra Construction Studio",
+    roleSummary: "Mon–Thu Codeforces-Div Rounds · #F59E0B Laser Amber · Built-In GeoGebra Construction Studio",
     displayUrl: "arithmo-edge.github.io/geometry/",
     fullUrl: "https://arithmo-edge.github.io/geometry/",
     titleHeader: "Subsite #3: Geometry Arena",
@@ -1099,14 +1099,14 @@ const PORTALS_14 = [
     access: "Fixed #F59E0B Laser Amber · Guest Unrated / @handle Rated",
     accentColor: "#F59E0B",
     themeLabel: "#F59E0B Laser Amber (Locked Arena Theme)",
-    schedule: "Wednesday Rated Rounds · 17:00 UTC Expert (0+ ELO) / 20:00 UTC General",
+    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
     eloTracks: "2 Isolated Tracks: Geometry General ELO + Geometry Expert ELO (12 Tiers)",
     aiSecurityStack: "GeoGebra Sandbox, ProofGrader, AxiomCheck, AdversarialRedTeam AI",
     sdkSyncHooks: [
       "Interactive canvas diagram snapshots saved into IndexedDB local proof checkpoints",
       "LaTeX figure referencing links synthetic constructions cleanly into Expert proof steps",
       "AxiomCheck verifies non-degeneracy assumptions (acute vs obtuse triangle configurations)",
-      "Wednesday double-header telemetry synced atomically to Subsite #7 Standings",
+      "Mon–Thu Codeforces-Div telemetry synced atomically to Subsite #7 Standings",
     ],
     keyCapabilities: [
       "Embedded GeoGebra-style interactive construction tool inside Expert Column 2",
@@ -1136,7 +1136,7 @@ const PORTALS_14 = [
     categoryLabel: "Core Mathematical Arena",
     tag: "04 · Subsite #4",
     shortTitle: "Combinatorics & Permutation",
-    roleSummary: "Thursday Rated Rounds · #10B981 Mint Emerald · Graph Theory, Games & Invariants",
+    roleSummary: "Mon–Thu Codeforces-Div Rounds · #10B981 Mint Emerald · Graph Theory, Games & Invariants",
     displayUrl: "arithmo-edge.github.io/combinatorics/",
     fullUrl: "https://arithmo-edge.github.io/combinatorics/",
     titleHeader: "Subsite #4: Combinatorics & Permutation Arena",
@@ -1145,14 +1145,14 @@ const PORTALS_14 = [
     access: "Fixed #10B981 Mint Emerald · Guest Unrated / @handle Rated",
     accentColor: "#10B981",
     themeLabel: "#10B981 Mint Emerald (Locked Arena Theme)",
-    schedule: "Thursday Rated Rounds · 17:00 UTC Expert (0+ ELO) / 20:00 UTC General",
+    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
     eloTracks: "2 Isolated Tracks: Combinatorics General ELO + Expert ELO (12 Tiers)",
     aiSecurityStack: "IntuitionForge AI, ProofGrader, SymPyVeritas, PlagioGuard",
     sdkSyncHooks: [
       "Discrete bijection & recurrence sanity verification on finite test bounds",
       "Strict anti-LLM phrasing checks eliminating standard textbook pigeonhole clones",
       "Supports constructive game strategy & algorithmic bound proofs in Expert Mode",
-      "Synchronizes Thursday General/Expert rating deltas across 14 Live Leaderboards",
+      "Synchronizes Mon–Thu rating deltas across the 20-ELO Live Leaderboards",
     ],
     keyCapabilities: [
       "12 progression tiers from Counting Initiate (0–499) to Combinatorial Singularity (3000+)",
@@ -1163,7 +1163,7 @@ const PORTALS_14 = [
     subsystems: [
       { name: "Invariant & Monovariant Track", scope: "Process & Game Analysis", detail: "Evaluates coloring arguments, parity invariants, and winning-strategy constructions in combinatorial grid and token games." },
       { name: "Extremal & Graph Synthesis", scope: "Turán, Ramsey & Matchings", detail: "Challenges advanced contenders on directed graphs, planar Euler bounds, Hall’s Marriage Theorem, and probabilistic existence." },
-      { name: "Enumerative Velocity Mode", scope: "20:00 UTC General Sprint", detail: "Tests inclusion-exclusion, Burnside lemma counts, and generating function coefficients via fast numeric Touch Numpad entry." },
+      { name: "Enumerative Velocity Mode", scope: "General Sprint (+30s / Overtime)", detail: "Tests inclusion-exclusion, Burnside lemma counts, and generating function coefficients via fast numeric Touch Numpad entry." },
     ],
     arenaKey: "comb",
     syllabusTopics: [
@@ -1182,34 +1182,34 @@ const PORTALS_14 = [
     categoryLabel: "Flagship Synthesis Arena",
     tag: "05 · Subsite #5",
     shortTitle: "Mixed Mathematical Olympiad",
-    roleSummary: "Friday + Sunday Mega Anchor · #F43F5E Nebula Rose · Primary All-Rounder & World Cup Core",
+    roleSummary: "Friday Flagship + Periodic Sunday Mega · #F43F5E Nebula Rose · All-Rounder & World Cup Core",
     displayUrl: "arithmo-edge.github.io/mixed-olympiad/",
     fullUrl: "https://arithmo-edge.github.io/mixed-olympiad/",
     titleHeader: "Subsite #5: Mixed Mathematical Olympiad Arena",
-    desc: "Dedicated Mixed Mathematical Olympiad arena operating on a fixed #F43F5E Nebula Rose dark theme. Primary anchor for the Overall All-Rounder Rating and Sunday Mega Arena.",
-    architectureIntro: "Mixed Mathematical Olympiad is the flagship polymathic proving ground of Arithmo-Edge. Designed to replicate full IMO, Putnam, and RMM paper conditions, problems fuse multiple disciplines (such as combining polynomial divisibility with combinatorial parity or geometric invariants). Performance here serves as the primary anchor for the Overall All-Rounder Rating, hosts the Sunday Mega Arena Contest, and determines seeding for the Top 128 Annual World Cup.",
+    desc: "Dedicated Mixed Mathematical Olympiad arena operating on a fixed #F43F5E Nebula Rose dark theme. Primary anchor for the Overall All-Rounder Rating and Periodic Sunday Mega.",
+    architectureIntro: "Mixed Mathematical Olympiad is the flagship polymathic proving ground of Arithmo-Edge. Designed to replicate full IMO, Putnam, and RMM paper conditions, problems fuse multiple disciplines (such as combining polynomial divisibility with combinatorial parity or geometric invariants). Performance here anchors the Overall All-Rounder Composite (with +35% Championship ELO bonus from Sunday Mega) and determines seeding for the World Cup (128 → Final 4).",
     access: "Fixed #F43F5E Nebula Rose · Primary All-Rounder & World Cup Anchor",
     accentColor: "#F43F5E",
     themeLabel: "#F43F5E Nebula Rose (Flagship Arena Theme)",
-    schedule: "Friday Double-Header + Sunday Mega Arena (100 min · Mandatory Module 7)",
-    eloTracks: "2 Isolated Tracks: Mixed General ELO + Mixed Expert ELO + All-Rounder Anchor",
+    schedule: "Guaranteed Friday Flagship + Periodic Sunday Mega (Custom Setter Rules)",
+    eloTracks: "2 Isolated Tracks: Mixed General + Mixed Expert + Championship / All-Rounder Anchor",
     aiSecurityStack: "TheoremFusion, Module 7 Proctoring, MBTS Clustering, QPRT-4 ChronoVault",
     sdkSyncHooks: [
-      "Primary anchor weight dispatch into Overall All-Rounder Composite calculations",
-      "Enforces Sunday Mega mandatory Module 7 webcam/audio integrity gates",
-      "Feeds Top 128 World Cup progressive 6-round half-elimination brackets",
+      "Primary anchor weight dispatch into Overall All-Rounder Composite (+35% Champ ELO)",
+      "Enforces Sunday Mega optional 3–6h room hacking & Module 7 integrity gates",
+      "Feeds World Cup progressive half-elimination (128 → 64 → 32 → 16 → 8 → Final 4)",
       "Supports multi-domain Golden Vault Segment 1–4 sets authored by Core HQ",
     ],
     keyCapabilities: [
       "12 elite titles from Olympiad Initiate (0–499) to Omni-Olympiad Singularity (3000+)",
       "Cross-domain synthesis problems uniting NT, Algebra, Geometry, and Combinatorics",
-      "Home of the Sunday Mega Arena (100 min · 10 Qs · Max 2 Subs/Q · T+3h Finalization)",
-      "Direct qualification pathway into the Top 128 Annual World Cup (👑 Golden Crown)",
+      "Inaugural Sunday Mega #01: The Infinite Gauntlet (60m AI speed-run) + Total + 1 4-Stage Audit",
+      "Direct qualification pathway into the World Cup (Top 128 medals + Top 8 digital certificates)",
     ],
     subsystems: [
       { name: "TheoremFusion Synthesis Pool", scope: "Multi-Domain Problems", detail: "Pairs two or more mathematical branches in single prompts (e.g., Vieta jumping on lattice configurations or graph spectra via linear algebra)." },
-      { name: "Sunday Mega Arena Host", scope: "Core HQ Authored · NO Rest Day", detail: "Flagship weekly Expert-only championship enforced by Module 7 proctoring, 2-hour Find the Flaw auditing, and 1-hour MBTS clustering." },
-      { name: "World Cup Qualification Feed", scope: "Top 128 Global Contenders", detail: "Tracks seasonal Mixed + Overall All-Rounder consistency to seed the 128 -> 64 -> 32 -> 16 -> 8 -> 4 -> Champion knockout cycle." },
+      { name: "Periodic Sunday Mega Host", scope: "Dynamic Setter Control · Total + 1", detail: "Runs periodic custom flagship championships starting with The Infinite Gauntlet, earning +35% Championship ELO bonus & stacking Top 3 medals (×N)." },
+      { name: "World Cup Qualification Feed", scope: "128 → 64 → 32 → 16 → 8 → Final 4", detail: "Tracks seasonal Mixed + Overall All-Rounder consistency; awards Top 128 medals & Top 8 printable digital certificates." },
     ],
     arenaKey: "mixed",
     syllabusTopics: [
@@ -1228,35 +1228,35 @@ const PORTALS_14 = [
     categoryLabel: "Live Tournament & Audit Runtime",
     tag: "06 · Subsite #6",
     shortTitle: "Contest Section Portal",
-    roleSummary: "7-Day Zero-Rest Engine, T-30s Contract, 1v1 Bullet Blitz & Find the Flaw",
+    roleSummary: "Flexible Weekly Calendar, 5-Min Contract, BdMO Warm-Up & 6h+6h Find the Flaw",
     displayUrl: "arithmo-edge.github.io/contests/",
     fullUrl: "https://arithmo-edge.github.io/contests/",
     titleHeader: "Subsite #6: Contest Section Portal",
-    desc: "Hosts live contests, 4-Segment contracts, T-30s Pre-Match Contract Page, Live Clarifications, 1v1 Bullet Blitz, Direct Friend Challenges, and Find the Flaw.",
-    architectureIntro: "While Subsites #1–#5 define each subject’s identity and curriculum, Subsite #6 operates the high-concurrency live tournament execution engine. It runs the 7-Day Zero-Rest Rotational Calendar, renders General Velocity Flow vs Expert 3-Column Workspaces, opens the T-30s Pre-Match Contract Page showing verified authorship (@handles), coordinates 1v1 Bullet Blitz matchmaking (±100 ELO with 24h 2-match anti-farming cap), and hosts post-contest Find the Flaw peer hacking.",
-    access: "Guests Unrated (0 ELO) + Find the Flaw · @handle Rated & 1v1",
+    desc: "Hosts live contests, 5-Minute Pre-Contest Contract, General (+30s/Overtime/3-Strike/T+3h), Expert (2–5 subs, 10–50 pts, +1m, Photo Pause, Last-6), and 6h Room Find the Flaw.",
+    architectureIntro: "While Subsites #1–#5 house 2–10p Arena Duels and Shadow Bots, Subsite #6 focuses strictly on Live & Upcoming Contests. It executes Mon–Thu Codeforces-Div rounds, Friday Flagship Mixed Olympiad, Saturday Rest Day & Special Window (e.g., Dec 21–22 BdMO Warm-Up), and Periodic Sunday Mega Contests, enforcing the 5-Minute Pre-Contest Contract, General/Expert mechanics, and 6h Room Find the Flaw + 6h grading = T+12h settlement.",
+    access: "Guests Unrated (0 ELO) + Find the Flaw · @handle Rated",
     accentColor: "#22D3EE",
     themeLabel: "#22D3EE Tournament Cyan",
-    schedule: "7-Day Zero-Rest Calendar · Daily 17:00 & 20:00 UTC + 24/7 1v1 Blitz",
-    eloTracks: "Updates 10 Core Arena ELOs + 1v1 Bullet Blitz + Virtual Gym #/Virtual",
-    aiSecurityStack: "ChronoVault, LogicMutator (30s Hot-Swap), PulseWatcher, MBTS",
+    schedule: "Mon–Thu Div · Fri Flagship · Sat Rest & Special Window · Periodic Sunday Mega",
+    eloTracks: "Updates 20-ELO Matrix + Championship ELO (+35%) + Virtual Gym #/Virtual",
+    aiSecurityStack: "ChronoVault, LogicMutator (30s Hot-Swap), Gemini + 42-Node AI, MBTS",
     sdkSyncHooks: [
       "Engages immediate Hard-Lock on Subsite #8 (Arithmo Personal AI) at T-0 launch",
-      "Dispatches IndexedDB local auto-save every keystroke to survive connection drops",
-      "Runs 30-second Emergency Reserve Pool hot-swaps via LogicMutator if leaks occur",
-      "Streams SHA-256 signed proof packets into 2-hour/6-hour Find the Flaw queues",
+      "Enforces 5-Min Pre-Contest Contract (latecomers read ≥1 full minute inside active clock)",
+      "Pauses Expert timer automatically during Photo Upload & checks Rolling Last-6 ink watermark",
+      "Runs 6h Room Find the Flaw (instant Gemini + 42-Node AI) + 6h grading = T+12h settlement",
     ],
     keyCapabilities: [
-      "Dual Contest UI: General Velocity Flow (Mobile Touch Numpad + Zen Mode) & Expert 3-Column Dashboard",
-      "T-30s Pre-Match Contract displaying Problemsetter, Auditor & Tester @handles",
-      "Find the Flaw post-contest hacking (+5 to +50 opponent hacks; +25 to +100 problem flaws)",
-      "1v1 Bullet Blitz (±100 ELO + Direct @handle Challenge + System Expectation Override) & Virtual Gym",
+      "General Mode: +10/+5 pts, Overtime Attempts (1 wrong / 2 skip), +30s increment, 3-Strike lock, T+3h settlement",
+      "Expert Mode: 2–5 subs + CF resubmission, 10–50 pts decay (100%/50%/1/3), +1m increment, 5-Strike, 5-Level Tie",
+      "Room-Based Find the Flaw: +5 to +20 pts valid hack (victim 0 pts); failed hack -5 pts → +5 pts victim",
+      "Dual-Track 12h Prime Sovereign Supreme Appeals + World Cup (128 → Final 4) + Virtual Gym",
     ],
     subsystems: [
-      { name: "T-30s Contract & Hot-Swap Guard", scope: "T-30s Lock · 30s Emergency Pool", detail: "Locks round metadata 30 seconds before launch with full author attribution and holds hot-swappable reserve problems on standby." },
-      { name: "Find the Flaw Peer Audit Arena", scope: "6h Daily / 2h Sunday Mega", detail: "Allows rated @handles and unrated Guests alike to expose logical gaps in opponent proofs or trigger 2-minute SymPy Global Rejudges." },
-      { name: "1v1 Bullet Blitz Matchmaker", scope: "±100 ELO · 2-Match/24h Pair Cap", detail: "Pairs 1v1 head-to-head sprints with direct @handle friend invites (30-min fallback) and +ΔR Underdog Protection against 2000+ Sentinels." },
-      { name: "Virtual Gym Ghost Mode", scope: "#/Virtual Historical Replay", detail: "Simulates historical contest runs under identical 100-minute clocks alongside original participants without altering official standings." },
+      { name: "5-Min Contract & Hot-Swap Guard", scope: "T-5m Close · 1-Min Active Read", detail: "Registration closes 5 mins prior; latecomers read the Contract Page ≥1 full minute inside their active clock alongside 30s reserve hot-swaps." },
+      { name: "Find the Flaw & 12h Supreme Appeals", scope: "6h Hacking + 6h Grading = T+12h", detail: "Room hacking runs 6h with instant Gemini + 42-Node AI verdicts (+5..+20 / -5→+5), followed by 6h grading and 12h Tier 4/5 Supreme Appeals." },
+      { name: "BdMO Special Warm-Up (Dec 21–22)", scope: "Primary 60m → HS 120m · Top 10", detail: "Hosts Primary (60m integer), Junior (75m 10/5), Secondary (100m 5/3+proof+2m), and Higher Secondary (120m hybrid+2m); Top 10 medals & certs." },
+      { name: "Virtual Gym Ghost Mode", scope: "#/Virtual Historical Replay", detail: "Simulates historical contest runs under official clocks alongside original participants without altering live standings." },
     ],
     relatedDocPage: { href: "contests.html", label: "Open Contest Engine & Find the Flaw Demo" },
   },
@@ -1266,35 +1266,35 @@ const PORTALS_14 = [
     categoryLabel: "Public Read-Shield Telemetry",
     tag: "07 · Subsite #7",
     shortTitle: "Standings Portal",
-    roleSummary: "100% Public Without Login · 14 Live Leaderboards, Friends, Sovereign Council & Patrons",
+    roleSummary: "100% Public Without Login · Complete 20-ELO System, Friends, Sovereign Council & Patrons",
     displayUrl: "arithmo-edge.github.io/standings/",
     fullUrl: "https://arithmo-edge.github.io/standings/",
     titleHeader: "Subsite #7: Standings Portal",
-    desc: "Public without login. Renders 14 Real-Time Leaderboards (1 HQ + 10 Arena General/Expert + 1 Academy + 1 Contributors + 1 All Rounders), Country/Org/Academy filters, ★ My Friends filter, 👑 Honorary Prime Sovereign council, and Wall of Patrons.",
-    architectureIntro: "Standings Portal is the public transparency engine of Arithmo-Edge—100% readable without creating an account. Using the Read-Shield Snapshot Pattern via Cloudflare Workers, it compiles 14 separate live leaderboards into static edge JSON snapshots that cut Firestore reads by 98%, while surfacing Country/Org/Academy breakdowns, the ★ My Friends watchlist, the 👑 Honorary Prime Sovereign council, and the immutable ☕ Wall of Patrons ledger.",
-    access: "100% Public Without Login · 14 Real-Time Leaderboards",
+    desc: "Public without login. Renders the complete 20-ELO System (10 Core Arena ELOs, 5 Averages, Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, Dual-Layer Academy ELO), Country/Org/Academy filters, ★ My Friends, Sovereign Council & Patrons.",
+    architectureIntro: "Standings Portal is the public transparency engine of Arithmo-Edge—100% readable without creating an account. Using the Read-Shield Snapshot Pattern via Cloudflare Workers, it compiles all 20 ELO leaderboards into static edge JSON snapshots that cut Firestore reads by 98%, while surfacing Country/Org/Academy breakdowns, ★ My Friends watchlists, the Sovereign Council, and the immutable Wall of Patrons.",
+    access: "100% Public Without Login · Full 20-ELO Real-Time Leaderboards",
     accentColor: "#22D3EE",
     themeLabel: "#22D3EE Telemetry Cyan",
     schedule: "Live Contest Tick + Read-Shield Edge Snapshot Refresh",
-    eloTracks: "1 HQ + 10 Core Arena + 1 Academy (Score & Prestige) + 1 Contributors + 1 All-Rounders",
+    eloTracks: "20-ELO Matrix: 10 Arena + 5 Avg + All-Rounder + Championship + Contrib + HQ + Dual Academy",
     aiSecurityStack: "Read-Shield Edge Snapshotter, MBTS Pending Lock, BanAudit Rollback Sync",
     sdkSyncHooks: [
       "Serves static Read-Shield JSON snapshots for 98% Firestore free-tier read reduction",
-      "Hides shadow-sandboxed 11-Flag Blackhole accounts cleanly from public top ranks",
-      "Synchronizes ★ My Friends starred @handles from Firebase user preferences",
-      "Reflects real-time Dual Academy Standings (Academy Score vs Academy Prestige)",
+      "Applies +35% Championship ELO & 50% Member Academy ELO bonuses into Overall All-Rounder",
+      "Tracks Rising Guild (≤5499), Premier League (≤8999) & Sovereign Citadel Academy tiers",
+      "Reflects gradual T+30m–T+3h General and T+12h Expert / 12h Supreme Appeal settlements",
     ],
     keyCapabilities: [
-      "14 Live Leaderboards: 10 Arena (5 Gen + 5 Exp), 1 HQ, 1 Academy, 1 Contributors, 1 All-Rounders",
-      "Instant Country, Organization, Academy, and ★ My Friends filter matrices",
+      "Complete 20-ELO System across General, Expert, Averages, Championship, Contribution, HQ & Academy",
+      "Instant Country, Organization, Academy Division & ★ My Friends filter matrices",
       "Dedicated 👑 Honorary Prime Sovereign Council (@handle | HQ ELO | Honorary Title)",
       "Permanent ☕ Wall of Patrons ledger proving Zero ELO Advantage for donors",
     ],
     subsystems: [
-      { name: "10 Arena + All-Rounder Boards", scope: "General vs Expert Split", detail: "Separates computation speed rankings from Olympiad proof rankings across all 5 arenas while computing the Mixed-anchored All-Rounder board." },
-      { name: "Dual Academy Rankings", scope: "Academy Score & Prestige", detail: "Ranks verified institutions fairly via Top 50% Roster Average (Academy Score) and Top 15 Members + Clash Crowns (Academy Prestige)." },
-      { name: "HQ & Contribution Boards", scope: "Strict Positional Chronology", detail: "Publishes Contribution ELO (Blogs +5, Guidebooks +2, Peer Reviews) alongside the monotonic HQ ELO Ladder governed by chronological seniority." },
-      { name: "MBTS Finalization Gate", scope: "T+1h Daily / T+3h Sunday", detail: "Displays provisional live ranks before automatically shifting to finalized ratings after Find the Flaw and MBTS behavioral clustering." },
+      { name: "10 Arena + 5 Avg + All-Rounder", scope: "20-ELO Telemetry Matrix", detail: "Tracks General & Expert splits, 5 arena averages, Overall All-Rounder composite (+35% Championship + 50% Member Academy), and Championship ELO." },
+      { name: "Dual-Layer Academy ELO", scope: "Group + Member Across 3 Divisions", detail: "Separates Group Academy ELO (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) and Member Academy ELO (50% All-Rounder, 10% Contrib)." },
+      { name: "HQ & Contribution Boards", scope: "Strict Positional Chronology", detail: "Publishes Contribution ELO (Blogs +5, Guidebooks +2, 10% Academy Member) alongside the monotonic HQ ELO Ladder." },
+      { name: "T+3h & T+12h Settlement Gate", scope: "Answer-Key & Supreme Appeals", detail: "Gradually updates General ELO across T+30m–T+3h and finalizes Expert stands at T+12h after 6h Room Hacking + 6h grading." },
     ],
     relatedDocPage: { href: "governance.html", label: "View HQ Ladder, Council & Wall of Patrons" },
   },
@@ -1352,7 +1352,7 @@ const PORTALS_14 = [
     accentColor: "#22D3EE",
     themeLabel: "#22D3EE Institutional Cyan",
     schedule: "Asynchronous Class Tasks + On-Demand Mock Contests + Inter-Academy Clashes",
-    eloTracks: "Indivisible Academy ELO (Score & Prestige) + Member Personal ELO Isolation",
+    eloTracks: "Dual-Layer Academy ELO (Group + Member) + Member Personal ELO Isolation",
     aiSecurityStack: "Arithmo Guild AI, AcademyKYB, BatchRadar, ResellerShield (5 Layers)",
     sdkSyncHooks: [
       "Switches workspace identity atomically between @handle and @handle-academy context",
@@ -1364,7 +1364,7 @@ const PORTALS_14 = [
       "4 Institutional Tiers: General ($29.99), Premium ($49.99), Supreme ($79.99), Enterprise ($149.99 1st mo)",
       "Fee-waived Admin governance (1–5 Admins; 1–10 Enterprise) + 1–15 Mentors + Enrolled Students",
       "Centralized Task Tab, Batch Radar Cohort Diagnostics & $2.99/24h Virtual Edu Lab (Free on Supreme+)",
-      "Dual Academy Standings (Academy Score Top 50% Avg vs Academy Prestige Top 15 + Clashes)",
+      "Dual-Layer Academy ELO (3 Upper-Capped Divisions: Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited + Fastest First-Solve Lockout Clashes)",
     ],
     subsystems: [
       { name: "Dual-Handle Workspace Router", scope: "@user vs @user-academy", detail: "Separates homework tasks, internal drills, and Edu Lab collaboration from official personal ELO ratings until official Inter-Academy Clashes." },
@@ -1480,8 +1480,8 @@ const PORTALS_14 = [
       "5-Minute Live Skill Audit arbitration & 11-Flag Blackhole final confirmation war-room",
     ],
     subsystems: [
-      { name: "5-Tier Monotonic HQ Ladder", scope: "Core Sentinel to Prime Sovereign", detail: "Maps clear authority levels (triage -> Forge auditing -> T-30s round operations -> forensic arbitration -> constitutional stewardship)." },
-      { name: "Strict Positional Chronology Guard", scope: "Anti-Cronyism Lock", detail: "Requires both target HQ ELO and Prime Sovereign endorsement; prevents junior members from leapfrogging senior officers purely on raw points." },
+      { name: "5-Tier Monotonic HQ Ladder", scope: "Core Sentinel to Prime Sovereign", detail: "Maps clear authority levels (triage -> Forge auditing -> 5-Min Contract ops -> Total+1 ratification & 12h Supreme Appeals -> Tier 5 Finality)." },
+      { name: "Strict Positional Chronology Guard", scope: "Anti-Cronyism Lock", detail: "Requires target HQ ELO + Prime Sovereign endorsement; holds negligent HQ officers accountable via HQ ELO deduction, Tier drop, or permanent expulsion." },
       { name: "Supreme Headquarters AI", scope: "750+ Arbiter & Sovereign Only", detail: "Synthesizes cross-round MBTS anomalies, reserves balance, and systemic QPRT-4 telemetry inside the command console." },
     ],
     relatedDocPage: { href: "governance.html", label: "Explore 5-Tier HQ Ladder & Induction Charter" },
@@ -1492,37 +1492,37 @@ const PORTALS_14 = [
     categoryLabel: "Global Archive & Editorial Vault",
     tag: "13 · Subsite #13 (14th Site)",
     shortTitle: "Arithmo Database",
-    roleSummary: "Launches Post #1–#12 · Historical Contests, IMO/Putnam/RMM/BMO/BdMO & AI Editorials",
+    roleSummary: "Launches Post #1–#12 · Historical + Internal Academy Contests, IMO/Putnam/RMM/BMO/BdMO & AI Editorials",
     displayUrl: "arithmo-edge.github.io/arithmo-database/",
     fullUrl: "https://arithmo-edge.github.io/arithmo-database/",
     titleHeader: "Subsite #13 (14th Website): Arithmo Database",
-    desc: "Launches after Subsites #1–#12. Houses all past Arithmo contests (categorized by the 5 Core Arenas), world Olympiad archives (IMO, Putnam, RMM, BMO, BdMO), and AI-Generated Step-by-Step Editorials for all database and unrated problemset items.",
-    architectureIntro: "Deployed intentionally as the 14th and final portal once Subsites #1–#12 reach full production, Arithmo Database serves as the permanent Olympiad knowledge library of the federation. It unlocks all hidden topic tags after live contests close, indexes decades of canonical IMO, Putnam, RMM, BMO, and BdMO problems alongside every past Arithmo round across the 5 Core Arenas, and pairs every archived item with AI-Generated Step-by-Step Editorials, Virtual Gym replay hooks, and Mistake Deck study filters.",
+    desc: "Launches after Subsites #1–#12. Houses all past Arithmo contests (categorized by the 5 Core Arenas) + internal Academy contests, world Olympiad archives (IMO, Putnam, RMM, BMO, BdMO), and AI-Generated Step-by-Step Editorials.",
+    architectureIntro: "Deployed intentionally as the 14th and final portal once Subsites #1–#12 reach full production, Arithmo Database serves as the permanent Olympiad knowledge library of the federation. It unlocks all hidden topic tags after live contests close, indexes concluded internal Academy contests alongside decades of canonical IMO, Putnam, RMM, BMO, and BdMO problems and past Arithmo rounds, and pairs every archived item with AI-Generated Step-by-Step Editorials, Virtual Gym replay hooks, and Mistake Deck study filters.",
     access: "Launches Post Subsites #1–#12 · Full Archive + AI Step-by-Step Editorials",
     accentColor: "#10B981",
     themeLabel: "#10B981 Archive Emerald",
-    schedule: "Phase II Rollout Post-#1–#12 · Continuous Post-Contest Indexing",
+    schedule: "V4.0 Grand Singularity Release · Continuous Post-Contest Indexing",
     eloTracks: "Unrated Practice & Virtual Gym #/Virtual Replay (Tags Unlocked)",
     aiSecurityStack: "ArchiveSynthesizer, WeaknessTargetedGen AI, SymPyVeritas, GuideCurator",
     sdkSyncHooks: [
       "Re-attaches stripped #topic tags cleanly once live contest windows close",
       "Serves Read-Shield precompiled static JSON indexes for instant multi-arena search",
       "Launches 1-click Virtual Gym (#/Virtual) ghost replays into Subsite #6",
-      "Feeds user Mistake Deck & WeaknessTargetedGen AI spaced-repetition drills",
+      "Ingests concluded internal Academy contests + feeds Mistake Deck drills",
     ],
     keyCapabilities: [
-      "Complete historical Arithmo round catalog partitioned cleanly across all 5 Core Arenas",
+      "Complete historical Arithmo round & internal Academy contest catalog across all 5 Arenas",
       "World Olympiad repositories covering IMO, Putnam, RMM, BMO, and BdMO archives",
       "AI-Generated Step-by-Step Editorials with verified lemma intuitions & alternate proofs",
       "Unlocked topic-tag search, difficulty filtering, offline PWA caching & Mistake Deck export",
     ],
     subsystems: [
-      { name: "5-Arena Historical Contest Vault", scope: "Post-Contest Tag Unlock", detail: "Indexes Monday–Sunday Arithmo rounds once finalized, unlocking sub-topic filters (#Inversion, #LTE, #Vieta-Jumping) for targeted practice." },
+      { name: "5-Arena Historical & Academy Vault", scope: "Post-Contest Tag Unlock", detail: "Indexes Mon–Thu Div, Friday Flagship, Saturday Championships, Periodic Sunday Mega, and concluded internal Academy rounds once finalized." },
       { name: "World Olympiad Compendium", scope: "IMO · Putnam · RMM · BMO · BdMO", detail: "Standardizes classic international and national Olympiad archives into searchable Schema v1.2 KaTeX records." },
       { name: "AI Step-by-Step Editorial Engine", scope: "Intuition -> Lemma -> Proof", detail: "Walks learners through motivation, dead-end warnings, and formal SymPy-checked steps on every unrated and archived problem." },
       { name: "Offline Mistake Deck Sync", scope: "IndexedDB + PWA Cache", detail: "Saves bookmarked Olympiad problems and step-by-step editorials locally for zero-connectivity study flights and commutes." },
     ],
-    relatedDocPage: { href: "roadmap.html", label: "Trace Subsite #13 V11.0 Rollout" },
+    relatedDocPage: { href: "roadmap.html", label: "Trace Subsite #13 V4.0 Rollout" },
   },
 ];
 
@@ -2537,7 +2537,7 @@ function initEloExplorer() {
       const perks = [];
       if (avg >= 1500) perks.push("Arithmo Forge Problemsetting Eligible (requires 6 clean matches)");
       if (avg >= 2000) perks.push("2000+ Expert Q&A & Grandmaster Peer Review Eligible (Expert Segments 1–2)");
-      if (avg < 1500) perks.push("Eligible for Daily Rated Arenas, 1v1 Bullet Blitz (±100 ELO), and Virtual Gym");
+      if (avg < 1500) perks.push("Eligible for Mon–Fri Rated Contests, 2–10p Arena Duels (1–120m), and Virtual Gym");
       unlocksOut.textContent = perks.join(" · ");
     }
     if (ladderBody) {
@@ -2583,7 +2583,7 @@ function initEloExplorer() {
   registerSync(update);
 }
 
-/* 14. Interactive 1v1 Bullet Blitz & 12-Bot Shadow Gauntlet (arenas-elo.html) */
+/* 14. Interactive 2–10p Arena Duels & 12-Bot Shadow Gauntlet (arenas-elo.html) */
 function initShadowBotGauntlet() {
   const root = document.getElementById("shadow-bot-gauntlet-root");
   if (!root || root.dataset.aeBound === "1") return;
@@ -2597,6 +2597,10 @@ function initShadowBotGauntlet() {
   const simFallbackBtn = root.querySelector("[data-sbg-sim-fallback]");
   const poolStatus = root.querySelector("[data-sbg-pool-status]");
   const poolElo = root.querySelector("[data-sbg-pool-elo]");
+  const durationBtns = root.querySelectorAll("[data-sbg-duration]");
+  const rankedPanel = root.querySelector('[data-sbg-panel="ranked"]');
+  const playerSelect = rankedPanel ? rankedPanel.querySelector("select") : null;
+  const mutualCheck = rankedPanel ? rankedPanel.querySelector('input[type="checkbox"]') : null;
 
   const rivalInput = document.getElementById("rival-handle-input");
   const rivalFallbackCheck = root.querySelector("[data-sbg-rival-fallback]");
@@ -2626,8 +2630,10 @@ function initShadowBotGauntlet() {
 
   let arenaKey = "nt";
   let contestMode = "shadow";
+  let duelMinutes = 15;
+  let playerSlots = Number(playerSelect?.value || 2);
   let poolState = "idle", poolTimer = 60, poolInterval = null;
-  let rivalState = "draft", rivalSeconds = 300, rivalInterval = null;
+  let rivalState = "draft", rivalSeconds = 900, rivalInterval = null;
 
   const stopIntervals = () => {
     if (poolInterval !== null) { window.clearInterval(poolInterval); poolInterval = null; }
@@ -2640,6 +2646,7 @@ function initShadowBotGauntlet() {
     const userElo = Number(userSlider?.value || 1650);
     const botElo = Number(botSlider?.value || 1700);
     const preferUnrated = Boolean(preferUnratedCheck?.checked);
+    const mutualRated = Boolean(mutualCheck?.checked);
     const rivalHandle = (rivalInput?.value || "@euler_seeker").trim() || "@euler_seeker";
     const isBelowUser = botElo < userElo;
     const effectiveRated = !isBelowUser && !preferUnrated;
@@ -2659,11 +2666,19 @@ function initShadowBotGauntlet() {
     });
     panels.forEach((p) => p.classList.toggle("hidden", p.getAttribute("data-sbg-panel") !== contestMode));
 
-    if (subsiteOut) subsiteOut.textContent = `${arena.subsite} · Ranked Global Pool`;
-    if (queueBtn) queueBtn.textContent = `Queue Ranked Duel (${userElo} ±100 ELO)`;
+    durationBtns.forEach((b) => {
+      const m = Number(b.getAttribute("data-sbg-duration"));
+      const act = m === duelMinutes;
+      b.className = `px-2.5 py-1 rounded-md border font-mono-tabular transition-colors ${
+        act ? "border-cyan-400 bg-cyan-400/15 text-white font-semibold" : "border-slate-800 bg-slate-950 text-slate-400 hover:text-white"
+      }`;
+    });
+
+    if (subsiteOut) subsiteOut.textContent = `${arena.subsite} · ${duelMinutes}m · ${playerSlots}-Player Arena Duel`;
+    if (queueBtn) queueBtn.textContent = `Open ${duelMinutes}m Duel (${playerSlots}p · ${mutualRated ? "Mutual Rated" : "Unrated Default"})`;
     if (simFallbackBtn) simFallbackBtn.classList.toggle("hidden", poolState !== "searching");
     if (poolStatus) {
-      poolStatus.textContent = poolState === "searching" ? `Searching ±100 ELO Pool (${poolTimer}s left)` : poolState === "stealth" ? "Matched: @tasnim_nt_04 (Stealth Mirror)" : "Standby · Ready to Queue";
+      poolStatus.textContent = poolState === "searching" ? `Searching ±100 ELO Pool (${poolTimer}s left)` : poolState === "stealth" ? "Matched: @tasnim_nt_04 (Stealth Mirror)" : `${duelMinutes}m · ${playerSlots}p · +5 to +50 pts/Q`;
     }
     if (poolElo) {
       poolElo.textContent = poolState === "stealth" ? `${userElo} ELO (Exact Live Mirror)` : `${Math.max(0, userElo - 100)} – ${userElo + 100} ELO`;
@@ -2672,11 +2687,11 @@ function initShadowBotGauntlet() {
     if (rivalFfBtn) rivalFfBtn.classList.toggle("hidden", rivalState !== "active");
     if (rivalStatus) {
       rivalStatus.textContent =
-        rivalState === "active" ? `LIVE INVITE (${Math.floor(rivalSeconds / 60)}:${pad2(rivalSeconds % 60)} remaining): awaiting ${rivalHandle}` :
-        rivalState === "expired" ? "Invite Expired at 5:00 — ZERO Quota Deduction!" :
+        rivalState === "active" ? `LIVE 15-MIN INVITE (${Math.floor(rivalSeconds / 60)}:${pad2(rivalSeconds % 60)} left): awaiting ${rivalHandle} (${duelMinutes}m · Unrated Default)` :
+        rivalState === "expired" ? "Invite Expired at 15:00 — ZERO Quota Loss!" :
         rivalState === "pool30" ? `Converted to Global Pool (${rivalSeconds}s to Stealth Bot Fallback)` :
-        rivalState === "stealth" ? "Stealth ELO-Mirror Bot Engaged (100% Rated · 0.75× K-Factor)" :
-        `Invite URL: ${arena.subsite}duel/pending-${rivalHandle.replace(/^@+/, "")}`;
+        rivalState === "stealth" ? "Stealth ELO-Mirror Bot Engaged (0.75× K-Factor)" :
+        `Invite URL (${duelMinutes}m · ${playerSlots}p): ${arena.subsite}duel/pending-${rivalHandle.replace(/^@+/, "")}`;
     }
 
     if (userVal) userVal.textContent = `${userElo} ELO`;
@@ -2714,6 +2729,9 @@ function initShadowBotGauntlet() {
 
   arenaBtns.forEach((b) => b.addEventListener("click", () => { arenaKey = b.getAttribute("data-sbg-arena") || "nt"; render(); }));
   modeBtns.forEach((b) => b.addEventListener("click", () => { contestMode = b.getAttribute("data-sbg-mode") || "shadow"; render(); }));
+  durationBtns.forEach((b) => b.addEventListener("click", () => { duelMinutes = Number(b.getAttribute("data-sbg-duration") || 15); render(); }));
+  playerSelect?.addEventListener("change", () => { playerSlots = Number(playerSelect.value || 2); render(); });
+  mutualCheck?.addEventListener("change", render);
 
   queueBtn?.addEventListener("click", () => {
     if (poolInterval !== null) window.clearInterval(poolInterval);
@@ -2733,7 +2751,7 @@ function initShadowBotGauntlet() {
 
   rivalMintBtn?.addEventListener("click", () => {
     if (rivalInterval !== null) window.clearInterval(rivalInterval);
-    rivalState = "active"; rivalSeconds = 300; render();
+    rivalState = "active"; rivalSeconds = 900; render();
     rivalInterval = window.setInterval(() => {
       if (rivalSeconds <= 1) {
         if (rivalState === "active") {
@@ -2788,10 +2806,10 @@ function initContestSimulators() {
   const bdmoBtns = document.querySelectorAll("[data-bdmo-cat]");
   if (bdmoBtns.length) {
     const BDMO_CATS = {
-      Primary: { span: "Grades 3–5 · National Foundation Track", focus: "Parity, modular clock puzzles, combinatorial counting & clean divisibility proofs.", mode: "Default Expert-Only Rated (Zero ELO-Segment Fragmentation)", dur: "90 Minutes · Max 2 Subs/Q · T+2h Audit" },
-      Junior: { span: "Grades 6–8 · Olympiad Emerging Track", focus: "Angle chasing, Diophantine factorizations, functional substitutions & Pigeonhole bounds.", mode: "Default Expert-Only Rated (Categorized by Academic Division)", dur: "100 Minutes · Max 2 Subs/Q · T+2h Audit" },
-      Secondary: { span: "Grades 9–10 · National Camp Track", focus: "LTE, cyclic radical axes, Cauchy-Schwarz inequalities & extremal invariant constructions.", mode: "Default Expert-Only Rated + 2000+ Peer Review Eligible", dur: "120 Minutes · Max 2 Subs/Q · T+3h Audit" },
-      "Higher Secondary": { span: "Grades 11–12 · IMO Selection Warm-Up Track", focus: "Projective harmonic bundles, Vieta jumping, polynomial roots of unity & graph Turán bounds.", mode: "Default Expert-Only Rated · Golden Vault + Authored Audit", dur: "150 Minutes · Max 2 Subs/Q · T+3h Audit" },
+      Primary: { span: "Grades 3–5 · Dec 21–22, 2026 · Pure Integer Track", focus: "Parity, modular clock puzzles, combinatorial counting & clean pure-integer computations.", mode: "Top 10 Profile Medals + Printable Digital Certificates", dur: "60 Minutes · Pure Integer Mode" },
+      Junior: { span: "Grades 6–8 · Dec 21–22, 2026 · Dual-Mode Track", focus: "Angle chasing, Diophantine factorizations, functional substitutions & Pigeonhole bounds.", mode: "Top 10 Profile Medals + Printable Digital Certificates", dur: "75 Minutes · Dual-Mode (10/5 pts)" },
+      Secondary: { span: "Grades 9–10 · Dec 21–22, 2026 · Hybrid Checkpoints + Proof", focus: "LTE, cyclic radical axes, Cauchy-Schwarz inequalities & extremal invariant constructions.", mode: "Top 10 Profile Medals + Printable Digital Certificates", dur: "100 Minutes · Checkpoints (5/3 pts) + Proof + 2m Upload Grace" },
+      "Higher Secondary": { span: "Grades 11–12 · Dec 21–22, 2026 · Hybrid Checkpoints + Proof", focus: "Projective harmonic bundles, Vieta jumping, roots of unity & graph Turán bounds.", mode: "Top 10 Profile Medals + Printable Digital Certificates", dur: "120 Minutes · Checkpoints (5/3 pts) + Proof + 2m Upload Grace" },
     };
     const titleOut = document.querySelector("[data-bdmo-title]");
     const spanOut = document.querySelector("[data-bdmo-span]");
@@ -2878,7 +2896,7 @@ function initContestSimulators() {
             numpadStatus.textContent = "Verified AC · Instant deterministic answer match!";
           } else {
             numpadStatus.className = "text-xs text-amber-300 text-center";
-            numpadStatus.textContent = "Incorrect integer · Routed to Second-Chance Overtime Loop";
+            numpadStatus.textContent = "Incorrect on 1st chance · Time Penalty + 1 Overtime Attempt (2 total), +30s increment active";
           }
         }
       } else {
@@ -2902,16 +2920,16 @@ function initContestSimulators() {
         const strong = document.createElement("strong");
         if (verdict === "valid-gap") {
           box.className = "p-4 rounded-xl bg-emerald-500/10 border border-emerald-400/40 text-sm text-emerald-200";
-          strong.textContent = "Opponent Proof Flaw Verified (+5 to +50 pts): ";
-          box.append(strong, document.createTextNode("Division by (a − b) fails when p | (a − b). Opponent submission loses credit for unhandled boundary case; auditor earns bonus ELO points."));
+          strong.textContent = "Opponent Proof Flaw Verified (+5 to +20 pts): ";
+          box.append(strong, document.createTextNode("Division by (a − b) fails when p | (a − b). Victim receives 0 pts for the problem (no extra penalty) and the challenger earns +5 to +20 pts via instant Gemini + 42-Node AI verdict."));
         } else if (verdict === "problem-flaw") {
           box.className = "p-4 rounded-xl bg-cyan-400/10 border border-cyan-400/40 text-sm text-cyan-200";
-          strong.textContent = "Official Problem Flaw Confirmed (+25 to +100 pts): ";
-          box.append(strong, document.createTextNode("Counterexample p = 2, a = 3, b = 1 satisfies 2 | (9 − 1). Triggers automatic 2-minute SymPy Global Rejudge across all standings."));
+          strong.textContent = "2-Button Server / Rubric Appeal + SymPy Global Rejudge: ";
+          box.append(strong, document.createTextNode("Counterexample p = 2, a = 3, b = 1 triggers automated SymPy Global Rejudge and can escalate through the 12h Dual-Track Supreme Appeal docket certified by Tier 4/5 HQ officers."));
         } else {
           box.className = "p-4 rounded-xl bg-rose-500/10 border border-rose-400/40 text-sm text-rose-200";
-          strong.textContent = "Unsuccessful Hack (−10 pts): ";
-          box.append(strong, document.createTextNode("Claimed step follows directly from Fermat’s Little Theorem when p ∤ a. Anti-spam −10 point deduction applied."));
+          strong.textContent = "Failed Hack Transfer (-5 pts Hacker → +5 pts Victim): ";
+          box.append(strong, document.createTextNode("Prime factorization p | (a − b)(a + b) holds by Euclid’s Lemma. -5 pts deducts from the challenger and transfers as +5 pts directly to the defended victim."));
         }
         flawResult.appendChild(box);
       });
@@ -3101,7 +3119,7 @@ function initSecuritySim() {
   if (lockBtns.length) {
     const VECTORS = {
       newtab: { label: "Open New Tab", severity: "Flag +1 · Auto-Log", event: "Window blur + window.open / hotkey intercept detected inside Full-Screen Lockdown", consequence: "Tab spawn blocked; repeat breach triggers auto-submit of active proof buffer.", escalation: "Immediate Violation Warning + MBTS Flag #1 Logged" },
-      appswitch: { label: "Switch Tab / External App", severity: "Auto-Submit Threshold", event: "visibilitychange / focus-loss duration > 1.2s during active rated contest", consequence: "Cumulative switches auto-terminate round session & submit current snapshot.", escalation: "Immediate Integrity Flag Escalation to ChronoVault" },
+      appswitch: { label: "Switch Tab / External App", severity: "3-Strike Gen · 5-Strike Exp", event: "visibilitychange / focus-loss duration > 1.2s during active rated contest", consequence: "General enforces 3-Strike lock (Warning -> -2 pts -> forced submission & round end); Expert enforces 5-Strike lock while Photo Upload Pause safely suspends the timer during script uploads.", escalation: "Strike 1: Warning · Strike 2: -2 pts (Gen) · Strike 3/5: Auto-Submit" },
       split: { label: "Split-Screen / Resize", severity: "Canvas Obscured", event: "Viewport geometry drop below full-screen aspect threshold (split-screen resize)", consequence: "Problem text obscures cleanly until full-screen lock is restored or match terminates.", escalation: "Canvas Paused + Mandatory Full-Screen Re-Lock Prompt" },
       clipboard: { label: "External Copy-Paste", severity: "Paste Blocked", event: "Non-session clipboard paste / copy-exfil attempt on problem statement", consequence: "External LaTeX paste blocked; problem statements cannot be copied to external LLMs.", escalation: "Clipboard Sanitized + Entropy Flag Recorded" },
       devtools: { label: "DevTools Inspect", severity: "Immediate DQ", event: "F12 / Ctrl+Shift+I / viewport debugger timing anomaly triggered", consequence: "Instant session lock, rating nullification (-5 ELO), and 11-Flag Blackhole strike.", escalation: "Immediate Disqualification Protocol (Flagged Round)" },
@@ -3242,7 +3260,7 @@ function initAcademyCalculator() {
         if (titleOut) titleOut.textContent = mode === "personal" ? "Personal Individual Rated Scope" : "Academy Institutional Isolated Scope";
         if (descOut) {
           descOut.textContent = mode === "personal"
-            ? "Routes Global Contests, 1v1 Bullet Blitz, Personal Arithmo Wallet, and Public Standings Ranks directly to personal identity."
+            ? "Routes Global Contests, 2–10p Arena Duels, Personal Arithmo Wallet, and Public Standings Ranks directly to personal identity."
             : "Routes Task homework assignments, Batch Radar quizzes, Guild AI chats, and Internal Academy Drills without altering personal ELO.";
         }
       });
@@ -3297,7 +3315,7 @@ function initWalletSim() {
     const stopGrace = () => { if (graceTimer !== null) { window.clearInterval(graceTimer); graceTimer = null; } };
     registerCleanup(stopGrace);
 
-    const getItem = () => CHECKOUT_ITEMS.find((i) => i.id === (selectEl?.value || "pro-monthly")) || CHECKOUT_ITEMS[1];
+    const getItem = () => CHECKOUT_ITEMS.find((i) => i.id === (selectEl?.value || "pro-plan")) || CHECKOUT_ITEMS[1];
 
     const renderWs = () => {
       const item = getItem();
@@ -3496,9 +3514,9 @@ function initHqLadder() {
   const TIERS = {
     sentinel: { title: "Core Sentinel", elo: "100+ HQ ELO", grant: "Free Plus ($2.99/mo value)", scope: "Live problemset QA & queue triage", perks: "Free Plus Subscription Perks ($2.99/mo value) + Full Rated Public Competing (Conflict-Free Rounds Only)", duties: "Entry Headquarters stewardship, problem testing verification, and live round queue triage." },
     architect: { title: "Problem Architect", elo: "300+ HQ ELO", grant: "Free Pro ($5.99/mo value)", scope: "Forge problem audit & SymPy validation", perks: "Free Pro Subscription Perks ($5.99/mo value) + Full Rated Public Competing (Conflict-Free Rounds Only)", duties: "Audits Forge submissions, enforces >75% AoPS similarity blocks, and validates SymPyVeritas checks." },
-    coordinator: { title: "Round Coordinator", elo: "500+ HQ ELO", grant: "Free Pro+ Priority Suite", scope: "Live contest ops & reserve hot-swap", perks: "Free Pro+ Perks + Priority Coordination Tools + Rated Public Competing (Conflict-Free Rounds Only)", duties: "Operates T-30s Pre-Match Contract Page, handles live clarifications, and authorizes 30s reserve hot-swaps." },
-    arbiter: { title: "Chief Arbiter", elo: "750+ HQ ELO", grant: "Free Singularity ($12.99/mo) + HQ AI", scope: "4-Step Forensic Appeals & Supreme HQ AI", perks: "Free Singularity Subscription Perks ($12.99/mo value) + Headquarters AI Access + Rated Public Competing", duties: "Chairs 4-Step Forensic Appeals, conducts 5-min Live Skill Audits, and queries Supreme Headquarters AI." },
-    sovereign: { title: "Prime Sovereign", elo: "1000+ HQ ELO (Top 3 · Flag-Immune)", grant: "100% Unlimited All Plans & Packs + HQ AI", scope: "Constitutional quorum & induction certification", perks: "100% UNLIMITED Free Access to ALL Paid & Pay-As-You-Go Features + Supreme Headquarters AI", duties: "Final constitutional governance, Prime Sovereign Certificate endorsements, and Strict Positional Chronology oversight." },
+    coordinator: { title: "Round Coordinator", elo: "500+ HQ ELO", grant: "Free Pro+ Priority Suite", scope: "Live contest ops & reserve hot-swap", perks: "Free Pro+ Perks + Priority Coordination Tools + Rated Public Competing (Conflict-Free Rounds Only)", duties: "Operates the 5-Minute Pre-Contest Contract Page, handles live clarifications, and authorizes 30s reserve hot-swaps." },
+    arbiter: { title: "Chief Arbiter", elo: "750+ HQ ELO", grant: "Free Singularity ($12.99/mo) + HQ AI", scope: "Total + 1 Ratification & Supreme HQ AI", perks: "Free Singularity Subscription Perks ($12.99/mo value) + Headquarters AI Access + Rated Public Competing", duties: "Ratifies Stage 3 Total + 1 Sunday Mega vaults, chairs 12h Dual-Track Appeals (1-officer signoff; appealable to Tier 5), and queries Supreme Headquarters AI." },
+    sovereign: { title: "Prime Sovereign", elo: "1000+ HQ ELO (Top 3 · Flag-Immune)", grant: "100% Unlimited All Plans & Packs + HQ AI", scope: "Supreme Appeal Finality & HQ Accountability", perks: "100% UNLIMITED Free Access to ALL Paid & Pay-As-You-Go Features + Supreme Headquarters AI", duties: "Final tier on 12h Supreme Appeals (Tier 5 rulings are final; Tiers 1–4 appealable here), audits negligent HQ officers (HQ ELO loss, Tier drop, expulsion), and endorses Sovereign Certificates." },
   };
 
   btns.forEach((btn) => {
@@ -3571,8 +3589,8 @@ function initGovernanceExtras() {
     const SCENARIOS = {
       "unrelated-mega": { round: "Sunday Mega Arena #48 (Golden Vault Curated)", involve: "No authoring, auditing, or test-solving touchpoint", ok: true, reason: "Conflict-free round: Under HQ Competitor Privilege, the HQ officer enters with full public rated ELO rights and QPRT-4 lockdown identical to any normal contestant." },
       "authored-warmup": { round: "BdMO Warm-Up Championship — Higher Secondary", involve: "Authored Question #3 via Arithmo Forge", ok: false, reason: "Automatic Contest Lockout triggered: Authoring any problem in the round seals rated registration and shifts the HQ member into Observer / Clarification Desk mode." },
-      "tested-tuesday": { round: "Tuesday Algebra Expert Round (17:00 UTC)", involve: "Test-solved problem set at T-48h for SymPy difficulty calibration", ok: false, reason: "Automatic Contest Lockout triggered: Pre-contest test-solvers possess prior problem knowledge and are blocked from rated entry for that specific round." },
-      "peer-audit": { round: "Thursday Combinatorics General + Expert", involve: "Audited Friday Mixed instead; zero access to Thursday vault", ok: true, reason: "Conflict-free round: Cloudflare Worker vault permissions isolate per-round access tokens, preserving full rated competing eligibility on Thursday." },
+      "tested-tuesday": { round: "Mon–Thu Algebra Codeforces-Div Expert Round (#02)", involve: "Stage 2 Human Audit / SymPy test-solve on Total + 1 vault", ok: false, reason: "Automatic Contest Lockout triggered: Pre-contest testers & Stage 2/3 auditors hold prior knowledge and are blocked from rated entry for that specific round." },
+      "peer-audit": { round: "Mon–Thu Combinatorics General + Expert", involve: "Audited Friday Mixed Flagship (#05) instead; zero access to Mon–Thu vault", ok: true, reason: "Conflict-free round: Cloudflare Worker vault permissions isolate per-round access tokens, preserving full rated competing eligibility on Mon–Thu rounds." },
     };
     const rEl = document.querySelector("[data-conflict-round]");
     const iEl = document.querySelector("[data-conflict-involve]");
@@ -3681,7 +3699,7 @@ function initPioneers() {
   const patronBtns = document.querySelectorAll("[data-pion-patron]");
   if (patronBtns.length) {
     const PATRONS = {
-      "coffee-5": { label: "$5 · Edge Compute Coffee", detail: "Covers ~400 stateless SymPy proof evaluations and helps keep Daily Mon–Sat rated rounds 100% Free Forever." },
+      "coffee-5": { label: "$5 · Edge Compute Coffee", detail: "Covers ~400 stateless SymPy proof evaluations and helps keep Mon–Fri rated rounds & Saturday Championships 100% Free Forever." },
       "domain-20": { label: "$20 · Custom .com & DNS Guardian", detail: "Funds domain renewal and Cloudflare Edge security certificate overhead ahead of our custom .com launch in 2 months." },
       "fellowship-50": { label: "$50 · Olympiad Student Archive Sponsor", detail: "Supports multi-month printable guidebook distribution and Subsite #13 historical Olympiad indexing for students worldwide." },
     };
@@ -3896,7 +3914,7 @@ function initRoadmap() {
       "Spin-Off 03": { num: "Spin-Off 03", name: "Global Quant & Tech Talent Recruitment Network", vertical: "Verified High-ELO Hiring Bridge", trigger: "Critical mass of verified 2000+ Sentinels & 2500+ Archons globally", rev: "Employer talent discovery subscriptions & opt-in recruiting placements", syn: "Connects quant funds, AI labs, and engineering teams directly with proven solvers.", cls: "border-emerald-400/35" },
       "Spin-Off 04": { num: "Spin-Off 04", name: "Gamified Adaptive K–12 Learning App", vertical: "Mobile-First Mathematical Intuition", trigger: "Cross-pollination of General Velocity Touch UI & Socratic Flash agents", rev: "Family subscriptions & localized school district STEM partnerships", syn: "Channels early youth learners naturally into the main competitive arenas.", cls: "border-amber-400/35" },
       "Spin-Off 05": { num: "Spin-Off 05", name: "Global Institutional LMS & Accredited Digital University", vertical: "Academy Arena White-Label Network", trigger: "1,000+ onboarded KYB schools and coaching academies worldwide", rev: "Institutional multi-tier SaaS ($19.99–$79.99 base + per-seat) + QR ELO transcripts", syn: "Scales Subsite #9 Batch Radar, Dual-Handle accounts, and 5-Layer Anti-Reselling globally.", cls: "border-rose-400/35" },
-      "Spin-Off 06": { num: "Spin-Off 06", name: "Competitive Math E-Sports & Live Broadcasting", vertical: "Top 128 World Cup & Bullet Blitz Media", trigger: "Annual World Cup crown viewer milestones across regional hubs", rev: "Global broadcast sponsorships, tournament merchandising & collegiate league rights", syn: "Turns Subsite #5 Mixed Olympiad & 1v1 Bullet Blitz into a spectator intellectual sport.", cls: "border-cyan-400/35" },
+      "Spin-Off 06": { num: "Spin-Off 06", name: "Competitive Math E-Sports & Live Broadcasting", vertical: "World Cup (128 → Final 4) & Arena Duels Media", trigger: "Annual World Cup crown viewer milestones across regional hubs", rev: "Global broadcast sponsorships, tournament merchandising & collegiate league rights", syn: "Turns Subsite #5 Mixed Olympiad & 2–10p Arena Duels into a spectator intellectual sport.", cls: "border-cyan-400/35" },
       "Spin-Off 07": { num: "Spin-Off 07", name: "Decentralized Research & Academic Publishing Network", vertical: "Arithmo Socials + Guidebooks", trigger: "Peer-reviewed 2000+ Sentinel/Archon monographs across Blog-to-Lab", rev: "Print-on-demand Olympiad compendiums & open institutional journal indexing", syn: "Bridges Subsite #11 KaTeX community blogs directly into Subsite #13 Arithmo Database.", cls: "border-violet-400/35" },
       "Spin-Off 08": { num: "Spin-Off 08", name: "Cognitive Analytics & Neuro-Learning Health-Tech API", vertical: "V10.3 Spaced Repetition Telemetry", trigger: "Multi-year endurance curves across timed Olympiad & Smart Mistake Deck training", rev: "EdTech cognitive pacing API & research partnerships on mathematical mastery retention", syn: "Transforms Smart Mistake Deck cadence insights into adaptive learning diagnostics.", cls: "border-emerald-400/35" },
     };

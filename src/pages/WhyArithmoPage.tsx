@@ -50,21 +50,21 @@ const COMPARISON_MATRIX: ComparisonRow[] = [
   },
   {
     id: 'duels-bots',
-    dimension: '02 · 1v1 Live Bullet Duels & Shadow Bot Gauntlet',
+    dimension: '02 · 2–10p Arena Duels (1–120m) & Shadow Bot Gauntlet',
     category: 'elo',
     legacy: 'Async forum replies waiting hours or days for peer feedback',
-    arithmo: '60s Pool Ranked Duels, 5-min Rival URLs & 12 Shadow Bots (Spark–Apex BOT)',
+    arithmo: '1–120m Rooms (2–10p, +5..+50 pts), 15-min Rival URLs & 12 Shadow Bots',
     edgeReason:
-      'Zero waiting lobby: if no human matches within 60s, Stealth ELO-Mirror bots engage at 100% Rated (0.75× K-factor), or calibrate against any ELO 0–3200+.',
+      'Configurable 1–120m duels (Unrated default + mutual-consent Rated) pull from an infinite unseen/AI stream with zero negative marks, 15-min zero-quota-loss Rival URLs, and Stealth ELO-Mirror backfill.',
   },
   {
     id: 'find-flaw',
     dimension: '03 · Post-Contest Find the Flaw Proof Auditing',
     category: 'proofs',
     legacy: 'Unverified solutions accumulate upvotes without adversarial stress testing',
-    arithmo: '6h Mega / 2h Daily Find the Flaw hacking + 2-min SymPy Global Rejudge',
+    arithmo: '6h Room Find the Flaw + 6h Grading (T+12h) & 12h Supreme Appeals',
     edgeReason:
-      'Codeforces-style post-contest hacking validates logical boundary cases, directed angles, and injectivity proofs with transparent ELO redistribution.',
+      'Codeforces-style post-contest hacking validates logical boundary cases with instant Gemini + 42-Node AI verdicts (+5 to +20 pts / -5→+5 pts) plus Tier 5 Prime Sovereign Supreme Appeals.',
   },
   {
     id: 'proof-grading',
@@ -152,12 +152,12 @@ const STAKEHOLDERS: StakeholderSpec[] = [
     kicker: 'Meritocratic Growth · 100% Free Forever Competing',
     headline: 'Turn Isolated PDF Grinding into Electrifying Live ELO Mastery',
     summary:
-      'Whether preparing for BdMO, BMO, RMM, or IMO, students jump straight from 60-second guest calibration into Monday–Saturday Daily Arenas, Shadow Bot sparring, and Sunday Mega qualifiers toward the Top 128 Annual World Cup.',
+      'Whether preparing for BdMO, BMO, RMM, or IMO, students jump straight from 60-second guest calibration into Mon–Thu Codeforces-Div isolated rounds, Friday Mixed Olympiad Flagships, Shadow Bot sparring, and Periodic Sunday Mega qualifiers toward the Top 128 World Cup (128 → Final 4).',
     highlights: [
-      'Measurable skill telemetry across 5 Core Arenas & 60 progression titles',
-      'Zero-wait Ranked Duels (60s pool + Stealth Mirror) & 12 named Shadow Bots',
+      'Measurable telemetry across the 20-ELO System (10 Core Arena ELOs through Dual-Layer Academy ELO)',
+      '2–10p Arena Duels (1–120m, 15-min Rival URLs) & 12 named Shadow Bots',
       'V10.3 AI Smart Mistake Deck turning every contest miss into 7-day flashcards',
-      'Free Printable KaTeX Guidebooks + First 50 @handles claim 3 mos FREE Singularity',
+      'Early-Bird First 500 Wave: compete in ≥2 Rated contests (≥2 solves each) for Cohort Badges & Singularity/Pro grants',
     ],
     ctaLabel: 'Explore 5 Arenas & 60 ELO Tiers',
     ctaHref: 'arenas-elo.html',
@@ -470,7 +470,7 @@ export const WhyArithmoPage: React.FC = () => {
           <SectionHeader
             kicker="03 · Uniqueness Pillar #1 · Subsites #1–#5"
             title="Real-Time ELO Progression &amp; 12-Persona Shadow Bot Gauntlet"
-            subtitle="Students stick with Olympiad math when every solved lemma advances transparent General, Expert, and average-based Rank Tiers—paired with zero-wait 1v1 matchmaking and calibrated sparring bots."
+            subtitle="Students stick with Olympiad math when every solved lemma advances transparent General, Expert, and average-based Rank Tiers—paired with configurable 2–10p Arena Duels and calibrated sparring bots."
             action={
               <a href="arenas-elo.html" className="btn-cyber px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Simulate 60 Ranks &amp; Bot Slider →
@@ -485,18 +485,20 @@ export const WhyArithmoPage: React.FC = () => {
               <SpotlightCard className="rounded-2xl p-6 space-y-3 border-cyan-400/30">
                 <div className="flex items-center gap-2 text-xs font-mono-tabular text-cyan-300">
                   <Swords className="w-4 h-4" />
-                  <span>5 Core Arenas · 60 Rank Tiers · Zero-Wait 1v1</span>
+                  <span>5 Core Arenas · 20-ELO System · 2–10p Duels</span>
                 </div>
                 <h3 className="font-display text-xl font-bold text-white">Isolated General + Expert ELO Engine</h3>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Each of the 5 Core Arenas (<span className="text-white font-medium">Number Theory, Algebra, Geometry, Combinatorics &amp; Permutation, Mixed Mathematical Olympiad</span>) maintains separate General (velocity) &amp; Expert (proof) tracks, combining via{' '}
                   <code className="font-mono-tabular text-cyan-300">(General + Expert) / 2</code> for 12 titles per arena (60 total).
                 </p>
-                <div className="grid grid-cols-3 sm:grid-cols-5 gap-1.5 pt-2 text-[11px] font-mono-tabular text-center">
-                  {Object.values(ARENA_CATALOG).map((arena) => (
+                <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-mono-tabular text-center">
+                  {Object.values(ARENA_CATALOG).map((arena, idx) => (
                     <div
                       key={arena.key}
-                      className="rounded-lg border border-slate-800 bg-slate-950/80 py-2 px-1"
+                      className={`rounded-lg border border-slate-800 bg-slate-950/80 py-2.5 px-3 min-w-0${
+                        idx === 4 ? ' col-span-2' : ''
+                      }`}
                       style={{color: arena.color}}
                     >
                       {arena.key.toUpperCase()}
@@ -506,12 +508,12 @@ export const WhyArithmoPage: React.FC = () => {
               </SpotlightCard>
 
               <SpotlightCard className="rounded-2xl p-6 space-y-2 border-violet-400/30">
-                <div className="text-xs font-mono-tabular text-violet-300">1v1 Arena Contest Tab Architecture</div>
+                <div className="text-xs font-mono-tabular text-violet-300">Arena Duels Tab Architecture (2–10 Players)</div>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  <strong className="text-white">Ranked Arena Duel</strong> searches ±100 ELO for 60s before engaging a{' '}
-                  <strong className="text-cyan-300">100% Rated Stealth ELO-Mirror Bot</strong> (0.75× K-factor).{' '}
-                  <strong className="text-white">Direct Rival Challenge</strong> mints 5-min invite URLs with zero quota
-                  deduction on expiry.
+                  <strong className="text-white">Arena Duels</strong> run across 1, 5, 15, 30, 60, or 120 minutes with
+                  infinite unseen/AI problems (+5 to +50 pts, zero negative marks, 3-level tie-breaker; Unrated default
+                  or mutual Rated). <strong className="text-white">Direct Rival Challenge</strong> mints 15-min invite
+                  URLs with zero quota deduction on expiry, backed by <strong className="text-cyan-300">Stealth ELO-Mirror Bots</strong>.
                 </p>
               </SpotlightCard>
 
@@ -524,7 +526,7 @@ export const WhyArithmoPage: React.FC = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/40 to-transparent" />
                 <div className="absolute bottom-3.5 left-4 right-4 text-xs font-mono-tabular text-cyan-300">
-                  Zero-Wait Lobby · 60s Stealth ELO Mirror + 12 Shadow Bots
+                  1–120m Multiplayer Duels (2–10p) + Stealth ELO Mirror + 12 Shadow Bots
                 </div>
               </div>
             </div>
@@ -540,7 +542,7 @@ export const WhyArithmoPage: React.FC = () => {
                 <span className="font-mono-tabular text-xs text-slate-400">Spark → 2885 · Vanguard → 3000+ · Apex BOT</span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {SHADOW_BOT_PERSONAS.map((bot) => {
                   const active = bot.name === activeBot.name;
                   return (
@@ -553,16 +555,16 @@ export const WhyArithmoPage: React.FC = () => {
                       data-bot-style={bot.style}
                       data-bot-accent={bot.accentColor}
                       onClick={() => setSelectedBotName(bot.name)}
-                      className={`rounded-xl border px-3 py-2.5 text-left transition-colors ${
+                      className={`rounded-xl border px-4 py-3 min-w-0 text-left transition-colors ${
                         active
                           ? 'border-cyan-400 bg-slate-800 text-white'
                           : 'border-slate-800 bg-slate-950/75 text-slate-400 hover:text-white hover:border-slate-600'
                       }`}
                     >
-                      <div className="font-display text-xs font-bold truncate" style={active ? {color: bot.accentColor} : undefined}>
+                      <div className="font-display text-xs sm:text-sm font-bold truncate" style={active ? {color: bot.accentColor} : undefined}>
                         {bot.name}
                       </div>
-                      <div className="font-mono-tabular text-[10px]">
+                      <div className="font-mono-tabular text-[11px] mt-0.5">
                         {bot.minElo >= 3000 ? '3000+' : `${bot.minElo}–${bot.maxElo}`}
                       </div>
                     </button>
@@ -611,25 +613,25 @@ export const WhyArithmoPage: React.FC = () => {
             <div className="grid md:grid-cols-2 gap-6">
               <SpotlightCard className="rounded-2xl p-5 space-y-2 border-cyan-400/30">
                 <Trophy className="w-5 h-5 text-cyan-300" />
-                <h3 className="font-display text-base font-bold text-white">7-Day Calendar &amp; Sunday Mega</h3>
+                <h3 className="font-display text-base font-bold text-white">Weekly Schedule &amp; Sunday Mega #01</h3>
                 <p className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
-                  Daily rotated Mon–Sat rounds culminate in Sunday Mega Arena (100 min, 10 Qs, Max 2 subs/Q, T+3h finalization).
+                  Mon–Thu Codeforces-Div rounds, Friday Mixed Flagship, Saturday Special Window &amp; Periodic Sunday Mega (dynamic setter rules + #01: Infinite Gauntlet 60m + Total + 1 Audit).
                 </p>
               </SpotlightCard>
 
               <SpotlightCard className="rounded-2xl p-5 space-y-2 border-violet-400/30">
                 <Scale className="w-5 h-5 text-violet-300" />
-                <h3 className="font-display text-base font-bold text-white">Proof Grading + 2000+ Peer Audit</h3>
+                <h3 className="font-display text-base font-bold text-white">6h Find the Flaw &amp; T+12h Audits</h3>
                 <p className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
-                  0–7 Olympiad proof rubric graded via ProofGrader AI, SymPy, 2000+ Sentinel reviewers, and post-contest Find the Flaw.
+                  5-Min Pre-Contest Contract, 2–5 subs w/ attempt decay, 6h Room Hacking (Gemini + 42-Node AI) + 6h grading = T+12h + 12h Prime Sovereign Supreme Appeals.
                 </p>
               </SpotlightCard>
 
               <SpotlightCard className="rounded-2xl p-5 space-y-2 border-amber-400/30">
                 <Sparkles className="w-5 h-5 text-amber-300" />
-                <h3 className="font-display text-base font-bold text-white">BdMO Special Warm-Up</h3>
+                <h3 className="font-display text-base font-bold text-white">BdMO Special Warm-Up (Dec 21–22)</h3>
                 <p className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
-                  Human-authored Default Expert-Only Rated Warm-Up Championship divided cleanly by Primary, Junior, Secondary &amp; Higher Secondary.
+                  Dec 21–22, 2026: Primary (60m int), Junior (75m dual 10/5), Secondary (100m) &amp; HS (120m) hybrid checkpoints + proof + 2m grace; Top 10 medals &amp; certs.
                 </p>
               </SpotlightCard>
 
@@ -661,13 +663,12 @@ export const WhyArithmoPage: React.FC = () => {
                   Full Deductive Rigor with Post-Contest Find the Flaw Audits
                 </h3>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Expert rounds combine in-browser GeoGebra diagramming, Drag-and-Drop KaTeX lemmas, 2000+ ELO blind
-                  grading, and 2-minute global SymPy rejudging whenever an official counterexample is surfaced.
+                  Expert rounds combine in-browser GeoGebra diagramming, Drag-and-Drop KaTeX lemmas, +1m submission increments,
+                  automatic Photo Upload clock pause, and instant Gemini + 42-Node AI Find the Flaw verdicts (+5 to +20 pts / -5→+5 pts).
                 </p>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  With submissions capped strictly at 2 attempts per Expert problem and indexed locally inside IndexedDB
-                  draft vaults, contestants draft full multi-stage derivations cleanly without fear of network drops or
-                  last-second guess-spamging.
+                  With configurable 2 to 5 submissions per Expert problem (100% → 50% → 1/3 decay) plus Codeforces-style
+                  resubmission and IndexedDB draft vaults, contestants refine full proofs cleanly without blind guess-spamming.
                 </p>
               </div>
             </div>
@@ -956,14 +957,14 @@ export const WhyArithmoPage: React.FC = () => {
 
               <div className="lg:col-span-5 grid gap-3 text-xs">
                 <div className="rounded-xl border border-amber-400/35 bg-amber-400/10 p-4">
-                  <div className="font-mono-tabular text-amber-300 font-bold">First 50 Verified @handles</div>
+                  <div className="font-mono-tabular text-amber-300 font-bold">First 50 of 500 Early-Bird Wave</div>
                   <div className="font-display text-base font-bold text-white mt-0.5">3 Months FREE Singularity</div>
-                  <p className="ae-prose text-justify text-slate-300 mt-1">Unlimited AI Premium hybrid, Private Rooms &amp; 150/mo Shadow Bots.</p>
+                  <p className="ae-prose text-justify text-slate-300 mt-1">Must compete in ≥2 Rated contests (≥2 solves each) to unlock Unlimited AI &amp; Founding Badge.</p>
                 </div>
                 <div className="rounded-xl border border-violet-400/35 bg-violet-400/10 p-4">
-                  <div className="font-mono-tabular text-violet-300 font-bold">Next 100 Verified @handles</div>
+                  <div className="font-mono-tabular text-violet-300 font-bold">Next 100 of 500 Early-Bird Wave</div>
                   <div className="font-display text-base font-bold text-white mt-0.5">3 Months FREE Pro</div>
-                  <p className="ae-prose text-justify text-slate-300 mt-1">150 monthly AI queries + Smart Mistake Deck + 50/mo Unbounded Bots.</p>
+                  <p className="ae-prose text-justify text-slate-300 mt-1">Requires ≥2 Rated contests (≥2 solves each) for 150 monthly AI queries, Mistake Deck &amp; 50/mo Bots.</p>
                 </div>
                 <div className="rounded-xl border border-cyan-400/35 bg-cyan-400/10 p-4">
                   <div className="font-mono-tabular text-cyan-300 font-bold">No-Login Guest Sandbox</div>

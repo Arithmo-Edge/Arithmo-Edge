@@ -72,12 +72,12 @@ const ACADEMY_FAQS = [
     a: 'Submit institutional credentials via the instant Pop-Up KYB verification modal during onboarding. Once manual registry checks approve your school or math club among the first 5 Founding Academies, a 25% discount applies automatically across your first 3 monthly invoices.',
   },
   {
-    q: 'Does a student’s classroom Task homework affect their personal global ELO?',
-    a: 'Never. Dual-Handle Context Routing (@student vs @student-academyname) isolates classroom assignments, internal drills, and Virtual Edu Labs from personal arena ratings—updating Academy standings only during approved Inter-Academy Clashes.',
+    q: 'How does Dual-Layer Academy ELO (20th ELO Track) work across the 3 Divisions?',
+    a: 'Dual-Handle Context Routing (@student vs @student-academyname) keeps classroom homework isolated from personal arena ratings while tracking Group Academy ELO across 3 upper-capped divisions (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) via Saturday Fastest First-Solve Lockout clashes—and Member Academy ELO, which feeds 50% into Overall All-Rounder ELO and 10% into Contribution ELO.',
   },
   {
     q: 'Who earns Contribution ELO from the Exclusive Academy Guidebook?',
-    a: 'All Exclusive Academy Guidebooks are HQ-authored deep Olympiad masterworks ($14.99/mo; 100% Free on Supreme & Enterprise). Whenever an enrolled Member or Mentor has a theorem curated and verified by Arithmo GuideCurator AI + HQ, it publishes globally and grants +2 Contribution ELO to their personal @handle (academies hold no Contribution ELO).',
+    a: 'All Exclusive Academy Guidebooks are HQ-authored deep Olympiad masterworks ($14.99/mo; 100% Free on Supreme & Enterprise). Enrolled students and mentors earn Member Academy ELO (with 10% flowing into Contribution ELO and +2 per HQ-verified Guidebook theorem), and concluded internal academy contests publish cleanly into Arithmo Database (#13).',
   },
 ];
 
@@ -139,9 +139,10 @@ export const AcademiesPage: React.FC = () => {
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-base sm:text-lg text-slate-300 leading-relaxed prose-measure">
                   Built for Olympiad training centers, high schools, university math guilds, and national coaching
-                  programs. Scale rosters from 100 to 2,000+ students, waive 1–10 Admin seat dues, deploy{' '}
-                  <span className="text-white font-semibold">Batch Radar &amp; Arithmo Guild AI</span>, and compete in
-                  rated <span className="text-white font-semibold">Inter-Academy Clashes</span>.
+                  programs. Scale rosters from 100 to 2,000+ students, deploy{' '}
+                  <span className="text-white font-semibold">Batch Radar &amp; Arithmo Guild AI</span>, and power our
+                  20th ELO track: <span className="text-cyan-300 font-semibold">Dual-Layer Academy ELO</span> across 3
+                  upper-capped divisions &amp; Saturday Fastest First-Solve Lockout clashes.
                 </p>
               </HeroReveal>
             </div>
@@ -548,8 +549,8 @@ export const AcademiesPage: React.FC = () => {
                 </div>
                 <p data-acad-ctx-desc="" className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
                   {contextMode === 'personal'
-                    ? 'Scores update 10 Core Arena ELOs, 1v1 Bullet Blitz rankings, Personal AI quotas, and individual World Cup standings.'
-                    : 'Scores update Academy Task Tab mastery, Batch Radar mentor heatmaps, Virtual Edu Lab sessions, and official Inter-Academy Clashes.'}
+                    ? 'Scores update 10 Core Arena ELOs, 2–10p Arena Duels (1–120m), Personal AI quotas, Overall All-Rounder, and individual World Cup standings.'
+                    : 'Scores update Dual-Layer Academy ELO (Group + Member ELO), Task Tab mastery, Batch Radar heatmaps, Saturday Fastest First-Solve Lockout Clashes, and internal contests archived in Arithmo Database (#13).'}
                 </p>
               </div>
 
@@ -621,30 +622,36 @@ export const AcademiesPage: React.FC = () => {
             kicker="06 · SaaS Seat Integrity"
             title="5-Layer Institutional Anti-Reselling Shield"
           />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm leading-relaxed">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2">
               <div className="text-cyan-300 font-semibold">01 · KYB Entity Bind</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 Seats bind strictly to verified school/academy domains and registration IDs.
               </p>
             </SpotlightCard>
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2">
               <div className="text-violet-300 font-semibold">02 · Member Churn Throttle</div>
-              <p className="ae-prose text-justify text-slate-400">Blocks rapid swap/resell rotation of enrolled student handles mid-month.</p>
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
+                Blocks rapid swap/resell rotation of enrolled student handles mid-month.
+              </p>
             </SpotlightCard>
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2">
               <div className="text-emerald-300 font-semibold">03 · Geo-IP Coherence</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 Flags disparate commercial resale subnets masquerading as one local campus.
               </p>
             </SpotlightCard>
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2">
               <div className="text-amber-300 font-semibold">04 · Guild Token Watermark</div>
-              <p className="ae-prose text-justify text-slate-400">Audits anomalous 24/7 API bot harvesting against Guild AI quotas.</p>
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
+                Audits anomalous 24/7 API bot harvesting against Guild AI quotas.
+              </p>
             </SpotlightCard>
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 md:col-span-2">
               <div className="text-rose-300 font-semibold">05 · Contractual Revocation</div>
-              <p className="ae-prose text-justify text-slate-400">Immediate suspension of third-party gray-market seat brokers.</p>
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
+                Immediate suspension of third-party gray-market seat brokers.
+              </p>
             </SpotlightCard>
           </div>
           <div className="mt-6 rounded-2xl border border-rose-400/25 overflow-hidden grid lg:grid-cols-12 items-stretch glass-panel">
@@ -673,12 +680,12 @@ export const AcademiesPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 7: Add-Ons, Dual Standings & HQ-Authored Academy Guidebook */}
+      {/* Section 7: Add-Ons, 20th ELO Track Dual-Layer Academy ELO & Guidebook */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60">
         <ScrollReveal>
           <SectionHeader
-            kicker="07 · Institutional Add-Ons, Standings & Guidebook"
-            title="Paid Add-Ons (Free on Supreme+) & Dual Academy Standings"
+            kicker="07 · 20th ELO Track: Dual-Layer Academy ELO & 3 Divisions"
+            title="Paid Add-Ons (Free on Supreme+), Dual-Layer Academy ELO & Lockout Clashes"
           />
           <div className="ae-deep-grid grid lg:grid-cols-12 gap-8">
             <div className="lg:col-span-6 glass-panel rounded-2xl p-6 sm:p-8 space-y-4">
@@ -688,15 +695,15 @@ export const AcademiesPage: React.FC = () => {
               <h3 className="font-display text-2xl font-bold text-white">Institutional Add-On Modules</h3>
               <div className="space-y-2.5 text-xs sm:text-sm">
                 <div className="flex flex-wrap sm:flex-nowrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-slate-800 pb-2">
-                  <span className="text-white min-w-0">Inter-Academy Clash Ticket</span>
+                  <span className="text-white min-w-0">Inter-Academy Clash Ticket (Saturday Window)</span>
                   <span className="font-mono-tabular text-cyan-300 whitespace-nowrap shrink-0">$4.99 / clash</span>
                 </div>
                 <div className="flex flex-wrap sm:flex-nowrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-slate-800 pb-2">
-                  <span className="text-white min-w-0">HQ-Authored Academy Guidebook ($14.99/mo · +2 Personal ELO)</span>
+                  <span className="text-white min-w-0">HQ-Authored Academy Guidebook (+10% Member Contrib)</span>
                   <span className="font-mono-tabular text-cyan-300 whitespace-nowrap shrink-0">$14.99 / mo</span>
                 </div>
                 <div className="flex flex-wrap sm:flex-nowrap items-baseline justify-between gap-x-3 gap-y-1 border-b border-slate-800 pb-2">
-                  <span className="text-white min-w-0">Virtual Edu Lab (Collaborative Board)</span>
+                  <span className="text-white min-w-0">Internal Academy Contest &rarr; Arithmo Database (#13)</span>
                   <span className="font-mono-tabular text-cyan-300 whitespace-nowrap shrink-0">$2.99 / 24h</span>
                 </div>
                 <div className="flex flex-wrap sm:flex-nowrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -709,23 +716,32 @@ export const AcademiesPage: React.FC = () => {
             </div>
 
             <div className="lg:col-span-6 glass-panel rounded-2xl p-6 sm:p-8 space-y-4 border-violet-400/30">
-              <div className="text-xs font-mono-tabular text-violet-300">arithmo-edge.github.io/standings/</div>
-              <h3 className="font-display text-2xl font-bold text-white">Dual Academy Standings System</h3>
+              <div className="text-xs font-mono-tabular text-violet-300">
+                arithmo-edge.github.io/standings/ &bull; 20th ELO Track
+              </div>
+              <h3 className="font-display text-2xl font-bold text-white">
+                Dual-Layer Academy ELO &amp; 3 Upper-Capped Divisions
+              </h3>
               <p className="ae-prose text-sm text-slate-300 leading-relaxed">
-                Small elite Olympiad boutiques and giant urban schools compete fairly across two parallel institutional
-                rankings:
+                Small boutique clubs and national academies compete fairly across 3 upper-capped divisions (
+                <span className="text-cyan-300 font-medium">Rising Guild &le;5499</span>,{' '}
+                <span className="text-violet-300 font-medium">Premier League &le;8999</span>,{' '}
+                <span className="text-amber-300 font-medium">Sovereign Citadel Unlimited</span>) via Saturday{' '}
+                <strong>Fastest First-Solve Lockout</strong> group clashes.
               </p>
               <div className="grid sm:grid-cols-2 gap-3 pt-2">
                 <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4">
-                  <div className="text-cyan-300 font-semibold text-sm">Academy Score</div>
+                  <div className="text-cyan-300 font-semibold text-sm">Group Academy ELO</div>
                   <p className="ae-prose text-justify text-xs text-slate-400 mt-1">
-                    Computed from the Top 50% Roster Average ELO—rewarding deep cohort-wide mastery.
+                    Updated by Saturday Fastest First-Solve Lockout clashes &amp; cohort averages inside Rising Guild,
+                    Premier League, and Sovereign Citadel divisions.
                   </p>
                 </div>
                 <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4">
-                  <div className="text-amber-300 font-semibold text-sm">Academy Prestige</div>
+                  <div className="text-amber-300 font-semibold text-sm">Member Academy ELO</div>
                   <p className="ae-prose text-justify text-xs text-slate-400 mt-1">
-                    Sum of Top 15 Members&apos; ELO + Inter-Academy Clash crowns—spotlighting peak Olympiad talent.
+                    Individual academy rating where <strong>50%</strong> feeds Overall All-Rounder ELO &amp;{' '}
+                    <strong>10%</strong> feeds Contribution ELO; internal rounds archive in Database (#13).
                   </p>
                 </div>
               </div>
@@ -738,7 +754,7 @@ export const AcademiesPage: React.FC = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/35 to-transparent" />
                 <div className="absolute bottom-2.5 left-4 right-4 text-xs font-mono-tabular text-violet-300">
-                  Exclusive Academy Guidebook · +2 Personal Contribution ELO
+                  Dual-Layer Academy ELO &bull; 50% All-Rounder &bull; 10% Contribution
                 </div>
               </div>
             </div>

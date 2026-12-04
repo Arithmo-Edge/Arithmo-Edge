@@ -31,9 +31,9 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
   ELO: {
     id: 'ELO',
     term: 'ELO Rating System',
-    category: 'Meritocratic Skill Telemetry · 0–3200+',
+    category: '20-ELO Meritocratic Telemetry · 0–3200+',
     definition:
-      'A dynamic competitive skill rating updated after official contests and 1v1 duels based on opponent strength. Arithmo-Edge tracks 10 isolated Core Arena ELOs across 5 mathematical disciplines.',
+      'A dynamic competitive skill rating updated after official contests and 2–10p Arena Duels. Arithmo-Edge operates a 20-ELO System: 10 isolated Core Arena ELOs, 5 Arena Averages, Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and Dual-Layer Academy ELO.',
     accentColor: '#00F0FF',
   },
   'QPRT-4': {
@@ -41,7 +41,7 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'QPRT-4 (Quad-Phase Resilience Theory)',
     category: '4-Layer Contest Integrity Architecture',
     definition:
-      'Four-phase defense stack protecting live competitions: full-screen & tab lockdown, ChronoVault local keystroke recovery, LogicMutator 30s reserve hot-swaps, and post-contest rejudge audits.',
+      'Four-phase defense stack protecting live competitions: 3-Strike (General) / 5-Strike (Expert) full-screen & tab lockdown, ChronoVault recovery, LogicMutator 30s reserve hot-swaps, and post-contest rejudge audits.',
     accentColor: '#22D3EE',
   },
   'Zero Pay-to-Win': {
@@ -55,9 +55,9 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
   'Find the Flaw': {
     id: 'Find the Flaw',
     term: 'Find the Flaw Peer Auditing',
-    category: 'Post-Contest Adversarial Hacking Window',
+    category: '6h Room Hacking + 6h Grading = T+12h Settlement',
     definition:
-      'Codeforces-style 6-hour (Daily) or 2-hour (Sunday Mega) post-contest audit where solvers challenge opponent proofs for logic gaps or trigger 2-minute SymPy global rejudges.',
+      'Room-based 6-hour Find the Flaw (T+0 to T+6h) with instant Gemini + 42-Node AI verdicts followed by 6h server grading (T+12h), plus an optional 3–6h toggle on Sunday Mega. Valid hack earns +5 to +20 pts (victim gets 0 pts); failed hack transfers 5 pts from hacker to victim.',
     accentColor: '#F59E0B',
   },
   'Module 7': {
@@ -65,23 +65,23 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'Module 7 Biometric Proctoring',
     category: 'Client-Side Browser Integrity · Zero Raw Video',
     definition:
-      'Browser-native Adaptive Gaze Guard and 3-Axis Audio Trap active during Sunday Mega Arena (optional Mon–Sat). Runs locally in your browser without storing raw video on servers.',
+      'Browser-native Adaptive Gaze Guard and 3-Axis Audio Trap active during Periodic Sunday Mega & World Cup rounds (optional on Mon–Thu / Fri rounds). Runs locally without storing raw video on servers.',
     accentColor: '#8B5CF6',
   },
   'General ELO': {
     id: 'General ELO',
     term: 'General ELO (Arithmetic Velocity Track)',
-    category: '20:00 UTC Daily Track · Speed & Precision',
+    category: 'Mon–Thu / Fri Flagship · Overtime + +30s Increment',
     definition:
-      'Isolated rating measuring rapid computation and numerical accuracy across single-problem sprints using Touch Numpad entry and the Second-Chance Overtime Loop.',
+      'Isolated rating (+10 numeric / +5 MCQ) featuring 1 Overtime Attempt on wrong or 2 on skip, +30s chess-style increment, 3-Strike tab lock, and a T+0–T+3h Answer-Key Appeal window.',
     accentColor: '#00F0FF',
   },
   'Expert ELO': {
     id: 'Expert ELO',
     term: 'Expert ELO (Olympiad Proof Track)',
-    category: '17:00 UTC Daily Track · Segments 1–4',
+    category: '5-Min Contract · 2–5 Subs/Q · T+12h Settlement',
     definition:
-      'Isolated rating evaluating formal deductive LaTeX and GeoGebra proofs graded by ProofGrader AI, Python/SymPy sandboxes, and 2000+ ELO Sentinel Peer Review.',
+      'Isolated proof rating featuring the 5-Min Contract (1-min active-clock read for latecomers), 2–5 subs w/ Codeforces resubmission, 10–50 pt decay (100%/50%/1/3), +1m increment, Photo Upload clock pause, and Rolling Last-6 watermark.',
     accentColor: '#8B5CF6',
   },
   'Strict No-Mixed ELO Policy': {
@@ -97,15 +97,15 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'Shadow Bot Gauntlet (0–3200+)',
     category: '12 Calibrated Olympiad Bot Personas',
     definition:
-      'On-demand 1v1 training against 12 Olympiad bot tiers from Spark to Apex. Targets set below your live ELO are forced Unrated to guarantee zero rating farming.',
+      'On-demand sparring inside Subsites #1–#5 against 12 Olympiad bot tiers from Spark to Apex alongside configurable 2–10p Arena Duels. Targets below your live ELO are forced Unrated.',
     accentColor: '#F59E0B',
   },
   'Stealth ELO-Mirror': {
     id: 'Stealth ELO-Mirror',
     term: 'Stealth ELO-Mirror Bot',
-    category: '60s Queue Backfill · Eliminates Dead Lobbies',
+    category: 'Configurable 1–120m Queue Backfill',
     definition:
-      'When no human opponent within ±100 ELO joins a Ranked Duel inside 60 seconds, a mirror bot calibrated to your exact live rating steps in seamlessly at 100% Rated.',
+      'When no human accepts a mutually Rated Arena Duel queue, a calibrated Stealth ELO-Mirror bot can step in seamlessly so players never stall in empty lobbies.',
     accentColor: '#00F0FF',
   },
   'K-Factor': {
@@ -137,7 +137,7 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'Read-Shield Edge Snapshot Pattern',
     category: 'Cloudflare Workers Static Caching · -98% Reads',
     definition:
-      'Compiles all 14 live leaderboards into static edge JSON snapshots served via Cloudflare Workers, cutting Firestore database reads by 98% under Sunday Mega spikes.',
+      'Compiles all 20 ELO leaderboards into static edge JSON snapshots served via Cloudflare Workers, cutting Firestore database reads by 98% under Friday Flagship and Sunday Mega traffic spikes.',
     accentColor: '#22D3EE',
   },
   TagArchitect: {
@@ -167,17 +167,17 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
   'Overall All-Rounder': {
     id: 'Overall All-Rounder',
     term: 'Overall All-Rounder Composite Rating',
-    category: 'Top 128 Annual World Cup Seeding',
+    category: 'World Cup Seeding · +35% Champ & +50% Academy',
     definition:
-      'Cross-discipline composite uniting performance across all 5 Core Arenas (anchored on Subsite #5 Mixed Olympiad & Sunday Mega) to qualify solvers for the Top 128 World Cup.',
+      'Cross-discipline composite uniting all 5 Core Arenas (anchored on Mixed Olympiad), boosted by a 35% Championship ELO bonus and 50% Member Academy ELO for World Cup 128 → Final 4 seeding.',
     accentColor: '#F43F5E',
   },
   MBTS: {
     id: 'MBTS',
     term: 'MBTS (Behavioral Telemetry Clustering)',
-    category: 'Post-Contest Anti-Collusion Audit',
+    category: 'Post-Contest Settlement Audit',
     definition:
-      'Evaluates keystroke cadence, pause intervals, and proof-step entropy during T+1h (Daily) and T+3h (Sunday Mega) finalization windows to isolate coordinated cheating rings.',
+      'Evaluates keystroke cadence, pause intervals, and proof-step entropy ahead of T+3h (General) and T+12h (Expert) finalization windows to isolate coordinated cheating rings.',
     accentColor: '#F43F5E',
   },
 };

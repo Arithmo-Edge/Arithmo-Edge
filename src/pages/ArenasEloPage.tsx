@@ -19,20 +19,20 @@ const ARENA_KEYS: ArenaKey[] = ['nt', 'alg', 'geo', 'comb', 'mixed'];
 
 const ARENA_FAQS = [
   {
-    q: 'Can I launch 1v1 Bullet Blitz or Shadow Bot Gauntlets from the Contest Portal?',
-    a: 'No. By strict domain separation, all 1v1 duels, Direct Rival Challenges, and Shadow Bot Gauntlets reside strictly inside the 5 Core Arenas (Subsites #1–#5). The Contest Portal (Subsite #6) hosts Live and Upcoming Scheduled Contests only.',
+    q: 'Can I launch 2–10p Arena Duels or Shadow Bot Gauntlets from the Contest Portal?',
+    a: 'No. By strict domain separation, all Ranked Arena Duels, Direct Rival Challenges, and Shadow Bot Gauntlets reside strictly inside the 5 Core Arenas (Subsites #1–#5). The Contest Portal (Subsite #6) hosts Scheduled, Warm-Up, and Periodic Sunday Mega Contests only.',
   },
   {
-    q: 'How does the 60-second Ranked Arena Duel Stealth Bot work without inflating ELO?',
-    a: 'If no human within ±100 ELO accepts within 60 seconds, a Stealth ELO-Mirror Bot silently steps in matching your exact live ELO under a realistic human-like @handle. The duel remains 100% Rated, while a 0.75× K-factor guard throttles farmable variance.',
+    q: 'How do configurable 2–10 player Ranked Arena Duels work?',
+    a: 'Select 1, 5, 15, 30, 60, or 120-minute clocks across 2 to 10 players solving an infinite unseen/AI problem stream (+5 to +50 pts, zero negative marks, 3-level tie-breaker). Duels default to Unrated unless mutual consent activates Rated ELO calculation, and if no humans match within 60s a Stealth ELO-Mirror Bot steps in (0.75× K-factor).',
   },
   {
     q: 'Why is Shadow Bot Gauntlet forced Unrated when set below my Live ELO?',
     a: 'To guarantee zero rating farming against weak sparring bots. Any custom slider target strictly below your Live ELO is mandatory Unrated; targets at or above your Live ELO default to 100% Rated unless you opt into Unrated training.',
   },
   {
-    q: 'What happens if my Direct Rival Challenge URL expires after 5 minutes?',
-    a: 'Expired rival links return ZERO quota or pack token deduction automatically. Optionally, you may opt in to convert unaccepted 5-minute invitations into the Global Pool with a 30-second Stealth Bot fallback.',
+    q: 'What happens if my Direct Rival Challenge URL expires after 15 minutes?',
+    a: 'Expired 15-minute rival invite links return ZERO quota or pack token deduction automatically. Optionally, you may convert unaccepted invitations into the Global Pool with Stealth Bot backfill.',
   },
 ];
 
@@ -67,30 +67,30 @@ export const ArenasEloPage: React.FC = () => {
             <div className="lg:col-span-7 space-y-5 flex flex-col justify-center">
               <HeroReveal delay={0.02}>
                 <div className="text-xs text-violet-300 font-medium">
-                  01 · Subsites #1–#5 · Strict No-Mixed ELO Policy · 10 Core Arena ELOs
+                  01 · Subsites #1–#5 · Strict No-Mixed ELO Policy · 20-ELO Federation
                 </div>
               </HeroReveal>
               <HeroReveal delay={0.08}>
                 <h1 className="hero-title-fluid font-display font-bold text-white">
-                  5 Core Arenas, 60 Tiers &amp; Shadow Bot Gauntlet
+                  5 Core Arenas, 20-ELO System &amp; Shadow Bot Gauntlet
                 </h1>
               </HeroReveal>
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-base sm:text-lg text-slate-300 leading-relaxed prose-measure">
-                  Arithmo-Edge prohibits single-bucket rating inflation through its{' '}
-                  <TechTooltip term="Strict No-Mixed ELO Policy">Strict No-Mixed ELO Policy</TechTooltip>: every
-                  competitor maintains <span className="text-white font-semibold">10 isolated Core Arena ELOs</span>{' '}
-                  (separate <TechTooltip term="General ELO">General</TechTooltip> &amp;{' '}
-                  <TechTooltip term="Expert ELO">Expert</TechTooltip> <TechTooltip term="ELO">ELO</TechTooltip>{' '}
-                  ratings across all 5 arenas) alongside direct in-arena{' '}
-                  <TechTooltip term="Shadow Bot Gauntlet">1v1 &amp; Shadow Bot Gauntlet</TechTooltip> matchmaking,
-                  protected by <TechTooltip term="QPRT-4">QPRT-4</TechTooltip> anti-cheat telemetry.
+                  Arithmo-Edge prevents single-bucket inflation through its{' '}
+                  <TechTooltip term="Strict No-Mixed ELO Policy">20-ELO System</TechTooltip>: every contender tracks{' '}
+                  <span className="text-white font-semibold">10 isolated Core Arena ELOs</span> (
+                  <TechTooltip term="General ELO">General</TechTooltip> &amp;{' '}
+                  <TechTooltip term="Expert ELO">Expert</TechTooltip> across 5 arenas), 5 Arena Averages, Overall
+                  All-Rounder, Championship ELO, Contribution ELO, HQ ELO, plus our 20th track:{' '}
+                  <span className="text-cyan-300 font-semibold">Dual-Layer Academy ELO</span> alongside{' '}
+                  <TechTooltip term="Shadow Bot Gauntlet">2–10p Duels &amp; Bot Gauntlets</TechTooltip>.
                 </p>
               </HeroReveal>
               <HeroReveal delay={0.2}>
                 <div className="flex flex-wrap gap-3 pt-1">
                   <a href="#shadow-bot-gauntlet" className="btn-cyber px-5 py-3 text-sm whitespace-nowrap">
-                    Launch 3-Button Bot &amp; 1v1 Tab
+                    Launch 3-Button Bot &amp; Duel Tab
                   </a>
                   <a href="#elo-simulator" className="btn-glass px-5 py-3 text-sm whitespace-nowrap">
                     Open 60-Tier Badge Simulator
@@ -103,16 +103,16 @@ export const ArenasEloPage: React.FC = () => {
                 <div className="h-full min-h-[280px] rounded-2xl border border-slate-800 overflow-hidden relative media-frame group">
                   <ResilientImage
                     src={MEDIA.arenasHero}
-                    alt="Head-to-head Olympiad arena duel visualization"
+                    alt="Head-to-head and multi-player Olympiad arena duel visualization"
                     loading="eager"
                     accentColor="#8B5CF6"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/45 to-transparent" />
                   <div className="absolute bottom-0 inset-x-0 p-6">
-                    <div className="text-xs text-rose-300 font-mono-tabular">Subsites #1–#5 Own 1v1 &amp; Bot Zones</div>
+                    <div className="text-xs text-rose-300 font-mono-tabular">Subsites #1–#5 Own 2–10p Duel &amp; Bot Zones</div>
                     <p className="ae-prose text-justify text-sm text-slate-200 mt-1.5 leading-relaxed">
-                      10 Core Arena ELOs track competitive skill; Contribution ELO and HQ ELO govern publishing and
-                      moderation separately.
+                      10 Core Arena ELOs + 5 Averages pair with Overall All-Rounder (+35% Championship &amp; +50%
+                      Member Academy ELO), Contribution (+10% Academy), HQ ELO, and Dual-Layer Academy ELO.
                     </p>
                   </div>
                 </div>
@@ -156,8 +156,8 @@ export const ArenasEloPage: React.FC = () => {
         <ScrollReveal>
           <SectionHeader
             kicker="02 · Domain Separation Boundary"
-            title="1v1 & Bot Zones Live Inside the 5 Arenas · Contest Portal Hosts Contests Only"
-            subtitle="Eliminating UI clutter by isolating real-time sparring from multi-segment scheduled tournaments."
+            title="2–10p Duels & Bot Zones Live Inside Arenas · Contest Portal Hosts Tournaments Only"
+            subtitle="Eliminating UI clutter by isolating 1–120m real-time sparring from multi-segment scheduled tournaments."
           />
           <div className="grid md:grid-cols-2 gap-6">
             <SpotlightCard className="rounded-2xl p-6 space-y-3 border-cyan-400/35">
@@ -168,9 +168,10 @@ export const ArenasEloPage: React.FC = () => {
               <h3 className="font-display text-xl font-bold text-white">3-Button Arena Contest &amp; Bot Play Tab</h3>
               <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
                 Every arena embeds the 3-Button <code className="font-mono-tabular text-cyan-300">Contest</code> Tab
-                exclusively for <strong>Ranked Arena Duels</strong> (60s pool &rarr; Stealth Bot),{' '}
-                <strong>Direct Rival Challenges</strong> (5-min URL), and the <strong>Shadow Bot Gauntlet</strong>{' '}
-                (0–3200+ custom slider across 12 Bot Personas).
+                exclusively for <strong>2–10p Arena Duels</strong> (1, 5, 15, 30, 60, or 120m infinite stream +5 to +50
+                pts, 0 neg marks, 3-level tie-breaker; Unrated default + mutual-consent Rated),{' '}
+                <strong>Direct Rival Challenges</strong> (15-min URL, 0 quota loss), and the{' '}
+                <strong>Shadow Bot Gauntlet</strong> (0–3200+ slider across 12 Personas).
               </p>
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-6 space-y-3 border-amber-400/35">
@@ -180,9 +181,9 @@ export const ArenasEloPage: React.FC = () => {
               </div>
               <h3 className="font-display text-xl font-bold text-white">Live &amp; Upcoming Scheduled Contests Only</h3>
               <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
-                The dedicated <a href="contests.html" className="text-amber-300 underline">Contest Portal</a> showcases
-                only Daily Scheduled Rounds, Sunday Mega Arena, Custom Human-Authored Warm-Up Championships (like BdMO),
-                and Top 128 World Cup brackets—zero 1v1 spam.
+                The dedicated <a href="contests.html" className="text-amber-300 underline">Contest Portal</a> hosts
+                Mon–Thu Codeforces-Div rounds (#01–#04), Friday Flagship Mixed Olympiad (#05), Saturday Special Windows
+                (Dec 21–22 BdMO &amp; Academy Clashes), Periodic Sunday Mega, and World Cup brackets.
               </p>
             </SpotlightCard>
           </div>
@@ -190,7 +191,7 @@ export const ArenasEloPage: React.FC = () => {
             <div className="lg:col-span-4 aspect-[16/10] lg:aspect-auto min-h-[210px] relative media-frame">
               <ResilientImage
                 src={MEDIA.arenasMatchmaking}
-                alt="1v1 chess-clock Olympiad matchmaking across isolated arenas"
+                alt="2 to 10 player Olympiad arena matchmaking across isolated arenas"
                 loading="lazy"
                 accentColor="#8B5CF6"
               />
@@ -199,19 +200,17 @@ export const ArenasEloPage: React.FC = () => {
             <div className="lg:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5">
               <div className="text-xs font-mono-tabular text-violet-300">Clean Domain Partitioning · Subsites #1–#5 vs #6</div>
               <h3 className="font-display text-lg sm:text-xl font-bold text-white leading-snug">
-                Architectural Separation Between Fast 1v1 Matchmaking &amp; Scheduled Tournaments
+                Architectural Separation Between Multi-Player Arena Duels &amp; Scheduled Tournaments
               </h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Separating rapid 1v1 matchmaking and Bot Gauntlets inside Subsites #1–#5 ensures scheduled Mon–Sat Daily
-                Contests, BdMO Warm-Ups, and Sunday Mega rounds on Subsite #6 remain uncluttered and distraction-free.
+                Isolating 2–10p matchmaking and Bot Gauntlets inside Subsites #1–#5 keeps Mon–Thu Codeforces-Div rounds,
+                Friday Flagship Mixed (#05), Saturday Championships (Dec 21–22 BdMO), and Periodic Sunday Mega rounds on
+                Subsite #6 uncluttered.
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
-                Inside each specialized arena, players switch effortlessly between ±100 ELO Ranked Pools (with 60-second{' '}
-                <TechTooltip term="Stealth ELO-Mirror">Stealth ELO-Mirror</TechTooltip> backfill at{' '}
-                <TechTooltip term="K-Factor">0.75× K-factor</TechTooltip>), self-expiring 5-minute Direct Rival URLs
-                that refund quotas cleanly on expiry, and custom-tuned 0–3200+{' '}
-                <TechTooltip term="Shadow Bot Gauntlet">Shadow Bot Gauntlets</TechTooltip> without polluting official
-                tournament schedules or global <TechTooltip term="Find the Flaw">Find the Flaw</TechTooltip> queues.
+                Inside each arena, players configure 1–120m clocks pulling from an infinite unseen/AI stream (+5 to +50
+                pts, zero negative marks, 3-level tie-breaker), mint zero-quota-loss 15-minute Direct Rival URLs
+                (Unrated default with mutual-consent Rated option), or calibrate on 12 Shadow Bots.
               </p>
             </div>
           </div>
@@ -227,19 +226,19 @@ export const ArenasEloPage: React.FC = () => {
           <SectionHeader
             kicker="03 · Interactive Matchmaking & 12-Bot Persona Engine"
             title="Test the 3-Button Arena Contest Tab Live"
-            subtitle="Switch between Ranked Arena Duel, Direct Rival Challenge, and the 0–3200+ Shadow Bot Gauntlet slider mapped to all 12 canonical personas."
+            subtitle="Switch between 2–10p Ranked Arena Duels (1–120m), Direct Rival Challenges (15-min URL), and the 0–3200+ Shadow Bot Gauntlet slider mapped to all 12 canonical personas."
           />
           <ShadowBotGauntletWidget />
           <div className="mt-6">
             <CyberMediaFrame
               src={MEDIA.arenasContestTab}
-              alt="3-Button Arena Contest Tab hosting Ranked Duels, Direct Rivals, and Shadow Bot Gauntlet"
+              alt="3-Button Arena Contest Tab hosting 2–10p Duels, Direct Rivals, and Shadow Bot Gauntlet"
               kicker="Live In-Arena Control Deck"
               title="Three Distinct Matchmaking Engines Inside Subsites #1–#5"
-              summary="Instant 60-second Stealth Bot backfill, zero-deduction 5-minute Rival links, and full 0–3200+ Shadow Bot Gauntlets co-exist inside one unified control deck across Number Theory, Algebra, Geometry, Combinatorics, and Mixed Olympiad."
+              summary="Configurable 1–120m multiplayer rooms (2–10 players, +5 to +50 pts infinite stream), zero-deduction 15-minute Rival links, and 0–3200+ Shadow Bot Gauntlets co-exist inside one control deck."
               details={[
-                'Every ranked 1v1 session dispatches real-time rating deltas into Arithmo-Core-SDK (engine.js) while enforcing the 24-hour 2-match pairwise cap and +ΔR System Expectation Override against 2000+ Sentinels.',
-                'Direct Rival URLs support optional 30-second conversion into the global matchmaking pool if unaccepted, ensuring competitors never lose daily quotas or token allocations on unanswered challenges.',
+                'Rated duels dispatch verified rating deltas into Arithmo-Core-SDK (engine.js) while enforcing mutual Rated consent, the 24-hour 2-match pairwise cap, and +ΔR System Expectation Override against 2000+ Sentinels.',
+                'Direct Rival URLs hold active for 15 minutes with zero quota deduction upon expiry, with optional fallback conversion into the global matchmaking pool.',
               ]}
               accentColor="#00F0FF"
             />
@@ -647,8 +646,8 @@ export const ArenasEloPage: React.FC = () => {
               title="Complete Isolation Prevents Rating Inflation Across Branches"
               summary="Mastery in Geometry never inflates Number Theory matchmaking, while Overall All-Rounder rewards balanced excellence culminating in the Top 128 World Cup."
               details={[
-                'Across the 5 Core Arenas, each subsite computes both a General ELO ledger and an Expert ELO ledger—generating 10 Core Arena ELOs per competitor—which resolve into 12 named titles per discipline from Initiate (0–499) through Singularity (3000+).',
-                'Subsite #7 Standings publishes all 10 Core Arena leaderboards side by side with Contribution ELO, HQ ELO, Academy Standings, and All-Rounders so schools and olympiad scouts evaluate genuine breadth.',
+                'Across the 5 Core Arenas, each subsite computes both General ELO and Expert ELO plus an Arithmetic Average—combining with Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and the 20th track (Dual-Layer Academy ELO) to form our complete 20-ELO System.',
+                'Subsite #7 Standings publishes all 20 ELO tracks side by side with 3-Division Academy tables (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) so schools and scouts evaluate complete mastery.',
               ]}
               accentColor="#F43F5E"
             />
@@ -656,7 +655,7 @@ export const ArenasEloPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 9: 1v1 Underdog Rules & Arenas FAQ */}
+      {/* Section 9: Multi-Player Fair-Play Rules & Arenas FAQ */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <ScrollReveal>
           <SectionHeader
@@ -671,7 +670,7 @@ export const ArenasEloPage: React.FC = () => {
                   <h3 className="font-display text-lg font-bold text-white">24h 2-Match Pairwise Cap</h3>
                   <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
                     Any two <code className="font-mono-tabular text-amber-300">@handles</code> can play at most 2 rated
-                    1v1 matches in a rolling 24-hour window, neutralizing <TechTooltip term="ELO">ELO</TechTooltip>{' '}
+                    arena duel matches in a rolling 24-hour window, neutralizing <TechTooltip term="ELO">ELO</TechTooltip>{' '}
                     win-trading rings under <TechTooltip term="QPRT-4">QPRT-4</TechTooltip> and{' '}
                     <TechTooltip term="MBTS">MBTS</TechTooltip> behavioral monitoring.
                   </p>
@@ -698,21 +697,20 @@ export const ArenasEloPage: React.FC = () => {
                 </div>
                 <div className="sm:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5">
                   <div className="text-xs font-mono-tabular text-rose-300">
-                    Overall All-Rounder Composite Rating &amp; World Cup Seeding
+                    20-ELO Integration &bull; Overall All-Rounder &amp; World Cup
                   </div>
                   <h3 className="font-display text-lg font-bold text-white leading-snug">
-                    Anchored on Subsite #5 (Mixed Olympiad)
+                    +35% Championship &bull; +50% Member Academy Bonus
                   </h3>
                   <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
-                    Published publicly on Subsite #7 Standings (<code className="font-mono-tabular">All Rounders</code>),
-                    the <TechTooltip term="Overall All-Rounder">Overall All-Rounder</TechTooltip> composite aggregates all
-                    5 arenas with primary weight on Mixed Olympiad &amp; Sunday Mega results to qualify top solvers for
-                    the Top 128 Annual World Cup.
+                    Published publicly on Subsite #7 Standings, <TechTooltip term="Overall All-Rounder">Overall All-Rounder ELO</TechTooltip>{' '}
+                    aggregates all 5 arenas with a <strong>+35% bonus from Championship ELO</strong> (Sunday Mega) and a{' '}
+                    <strong>+50% contribution from Member Academy ELO</strong> (plus 10% into Contribution ELO).
                   </p>
                   <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
-                    From Round of 128 through the Grand Final Champion crowned with the Golden Crown, only verified
-                    meritocratic play advances—Contribution ELO and HQ governance tiers remain permanently separated from
-                    competitive seeding.
+                    Top 128 contenders advance into the Annual World Cup (128 &rarr; 64 &rarr; 32 &rarr; 16 &rarr; 8
+                    &rarr; Final 4) with Top 128 profile medals and Top 8 printable digital certificates—while HQ ELO
+                    remains strictly separated from competitive seeding.
                   </p>
                 </div>
               </SpotlightCard>

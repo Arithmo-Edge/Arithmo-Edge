@@ -36,9 +36,10 @@ const LOCKDOWN_VECTORS: Record<
   appswitch: {
     label: 'Switch Tab / External App',
     event: 'visibilitychange / focus-loss duration > 1.2s during active rated contest',
-    escalation: 'Immediate Integrity Flag Escalation to ChronoVault',
-    consequence: 'Cumulative switches auto-terminate round session & submit current snapshot.',
-    severity: 'Auto-Submit Threshold',
+    escalation: 'Strike 1: Warning · Strike 2: -2 pts (Gen) · Strike 3/5: Auto-Submit',
+    consequence:
+      'General enforces 3-Strike lock (Warning -> -2 pts -> forced submission & round end); Expert enforces 5-Strike lock while Photo Upload Pause safely suspends the timer during script uploads.',
+    severity: '3-Strike Gen · 5-Strike Exp',
   },
   split: {
     label: 'Split-Screen / Resize',
@@ -272,10 +273,11 @@ export const SecurityQprt4Page: React.FC = () => {
                 </div>
                 <div className="rounded-xl border border-violet-400/25 bg-slate-950/70 p-5 space-y-2">
                   <div className="text-xs font-mono-tabular text-violet-300">Biometric Integrity</div>
-                  <div className="font-display text-lg font-bold text-white">Optional Module 7</div>
+                  <div className="font-display text-lg font-bold text-white">Optional vs. Mandatory Module 7</div>
                   <p className="ae-prose text-xs text-slate-400">
-                    <strong>Optional Module 7</strong> (<code className="text-violet-300">4.5s</code> Gaze + 3-Axis
-                    Audio) user-selectable Mon–Sat, mandatory Sunday Mega.
+                    <strong>Module 7</strong> (<code className="text-violet-300">4.5s</code> Gaze + 3-Axis Audio +
+                    Rolling Last-6 ink <code className="text-violet-300">@handle</code> check) is optional Mon–Fri and
+                    mandatory on Periodic Sunday Mega &amp; World Cup.
                   </p>
                 </div>
               </div>
@@ -286,12 +288,13 @@ export const SecurityQprt4Page: React.FC = () => {
               >
                 <div className="rounded-xl border border-amber-400/25 bg-slate-950/70 p-5 space-y-2">
                   <div className="text-xs font-mono-tabular text-amber-300">Find the Flaw + Rejudge</div>
-                  <div className="font-display text-xl font-bold text-white">2-Min SymPy Global Rejudge</div>
+                  <div className="font-display text-xl font-bold text-white">T+3h Gen / T+12h Exp + Rejudge</div>
                   <p className="ae-prose text-xs text-slate-400">
-                    <code className="text-slate-200">Find the Flaw</code> (<code className="text-amber-300">6h</code>{' '}
-                    daily / <code className="text-amber-300">2h</code> Sunday Mega) +{' '}
-                    <span className="text-white font-semibold">2-minute</span> SymPy Global Rejudge across all
-                    scores.
+                    General settles via <code className="text-amber-300">3h</code> Answer-Key Appeals; Expert runs{' '}
+                    <code className="text-amber-300">6h</code> room Find the Flaw (instant Gemini + 42-Node AI) +{' '}
+                    <code className="text-amber-300">6h</code> grading (<code className="text-amber-300">T+12h</code>),
+                    followed by <span className="text-white font-semibold">12h</span> Supreme Appeals &amp;{' '}
+                    <span className="text-white font-semibold">SymPy</span> Rejudge.
                   </p>
                 </div>
                 <div className="rounded-xl border border-amber-400/25 bg-slate-950/70 p-5 space-y-2">
@@ -393,12 +396,12 @@ export const SecurityQprt4Page: React.FC = () => {
               <div className="lg:col-span-5 rounded-xl border border-rose-400/30 bg-rose-500/10 p-5 space-y-3">
                 <div className="flex items-center gap-2 text-xs font-mono-tabular text-rose-300">
                   <AlertOctagon className="w-4 h-4 shrink-0" />
-                  <span data-lock-strike="">Live Escalation Telemetry (Simulated Strike {strikeCount}/3)</span>
+                  <span data-lock-strike="">Live Escalation Telemetry (Simulated Strike {strikeCount}/3 Gen &bull; 5 Exp)</span>
                 </div>
                 <div data-lock-escalation="" className="font-display text-lg font-bold text-white">{activeVector.escalation}</div>
                 <div className="text-xs text-slate-300 leading-relaxed">
-                  At 3/3 Containment Breaches (or single DevTools inspection), the active session is auto-submitted and
-                  routed directly into the 11-Flag Blackhole Escalation Ladder.
+                  General Mode: Strike 1 Warning &rarr; Strike 2 (-2 pts) &rarr; Strike 3 forced auto-submit &amp;
+                  end. Expert Mode grants 5-Strike tolerance plus automatic Clock Pause during photo upload.
                 </div>
                 <div className="rounded-lg overflow-hidden border border-slate-800 aspect-[16/10] max-h-[140px] w-full relative media-frame">
                   <ResilientImage
@@ -425,8 +428,8 @@ export const SecurityQprt4Page: React.FC = () => {
                   Optional vs. Mandatory Module 7
                 </h2>
                 <p className="ae-prose text-sm text-slate-300">
-                  Students maintain full agency on Mon–Sat daily rounds while safeguarding prestige on Sunday Mega &amp;
-                  World Cup finals.
+                  Students maintain full agency on Mon–Thu Div &amp; Friday Flagship rounds while safeguarding prestige
+                  on Periodic Sunday Mega &amp; World Cup finals.
                 </p>
                 <label htmlFor="module7-round-type" className="block text-xs font-mono-tabular text-slate-400 pt-2">
                   Select Contest Tier
@@ -437,23 +440,24 @@ export const SecurityQprt4Page: React.FC = () => {
                   onChange={(e) => setModule7Mode(e.target.value as Module7Round)}
                   className="w-full rounded-xl bg-slate-950 border border-slate-700 px-4 py-3 text-sm text-white"
                 >
-                  <option value="daily">Daily Rated Contests (Mon–Sat)</option>
-                  <option value="mega">Sunday Mega Arena &amp; Top 128 World Cup</option>
+                  <option value="daily">Mon–Thu Div &amp; Fri Flagship Rated Contests</option>
+                  <option value="mega">Periodic Sunday Mega &amp; Top 128 World Cup</option>
                 </select>
               </div>
               <div className="lg:col-span-7 rounded-xl border border-cyan-400/35 bg-slate-950/80 p-6 space-y-3">
                 <div className="text-xs font-mono-tabular text-cyan-300 uppercase">Enforcement Policy</div>
                 <p data-m7-mega="" className={`ae-prose text-sm sm:text-base text-white leading-relaxed${module7Mode === 'mega' ? '' : ' hidden'}`}>
-                  <span className="text-amber-300 font-semibold">Mandatory Verification:</span> Sunday Mega Arena
+                  <span className="text-amber-300 font-semibold">Mandatory Verification:</span> Periodic Sunday Mega
                   Contests and the Top 128 Annual World Cup require explicit opt-in verification via Module 7 (
-                  <span className="font-mono-tabular">4.5s</span> Gaze Guard + 3-Axis Audio Trap). Local telemetry runs
+                  <span className="font-mono-tabular">4.5s</span> Gaze Guard + 3-Axis Audio Trap + Adaptive Rolling
+                  Last-6 ink <code className="font-mono-tabular">@handle</code> watermark check). Local telemetry runs
                   in-browser—no raw camera video ever hits servers.
                 </p>
                 <p data-m7-daily="" className={`ae-prose text-sm sm:text-base text-white leading-relaxed${module7Mode === 'daily' ? '' : ' hidden'}`}>
-                  <span className="text-emerald-400 font-semibold">Optional Client Choice:</span> During Monday–Saturday
-                  daily rounds and practice sessions, Module 7 webcam gaze / 3-axis microphone proctoring is{' '}
-                  <strong>100% optional</strong>. Solvers can toggle it on solely for Verified HonestyScore
-                  calibration.
+                  <span className="text-emerald-400 font-semibold">Optional Client Choice:</span> During Mon–Thu
+                  Codeforces-Div rounds, Friday Mixed Flagship, and practice sessions, Module 7 webcam gaze / 3-axis
+                  microphone proctoring is <strong>100% optional</strong>. Solvers can toggle it on solely for
+                  HonestyScore calibration.
                 </p>
                 <div className="rounded-xl overflow-hidden border border-slate-800 aspect-[16/10] max-h-[155px] w-full relative media-frame">
                   <ResilientImage
@@ -486,8 +490,9 @@ export const SecurityQprt4Page: React.FC = () => {
                 human prodigies.
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                All post-contest MBTS telemetry concludes within the T+2h (Daily) or T+3h (Sunday Mega) finalization
-                horizon alongside ChronoVault snapshots before official ratings commit across Subsites #1–#5.
+                Post-contest verification concludes across the General <code className="font-mono-tabular">T+3h</code>{' '}
+                Answer-Key Appeal window (T+30m–T+3h rollout) and Expert <code className="font-mono-tabular">T+12h</code>{' '}
+                horizon (6h Find the Flaw + 6h grading), followed by 12h Prime Sovereign Supreme Appeals.
               </p>
               <div className="grid sm:grid-cols-3 gap-3 text-xs pt-2">
                 <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4">
@@ -681,22 +686,22 @@ export const SecurityQprt4Page: React.FC = () => {
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-5 space-y-2">
               <div className="font-mono-tabular text-xs text-amber-300">Step 04</div>
-              <h3 className="font-display font-bold text-white">Full Exoneration &amp; Restore</h3>
+              <h3 className="font-display font-bold text-white">12h Supreme Appeals &amp; Restore</h3>
               <p className="ae-prose text-xs text-slate-300">
-                Successful defense purges flags immediately, restores ELO, and issues a verified human-prodigy clearance
-                badge.
+                Dual-track 12h appeals certified by HQ (2 officers Tiers 1–3, 1 for Tiers 4–5); Tier 5 Prime Sovereign
+                is final, while negligent officers face HQ ELO loss, Tier drop, or permanent expulsion.
               </p>
             </SpotlightCard>
           </div>
           <CyberMediaFrame
             src={MEDIA.secAppeal}
-            alt="4-Step Forensic Appeal workflow and 5-minute Live Video Skill Audit"
-            kicker="Due Process & Zero-False-Positive Audit"
-            title="Encrypted SHA-256 Appeals & 5-Min Live Skill Verification"
-            summary="Every appellant inspects full ChronoVault proof logs and presents an unseen whiteboard lemma live before a 750+ Chief Arbiter for instant exoneration."
+            alt="4-Step Forensic Appeal workflow, 12h Supreme Appeals, and 5-minute Live Video Skill Audit"
+            kicker="Due Process & Officer Accountability"
+            title="SHA-256 Appeals, 12h Supreme Review & Officer Sanctions"
+            summary="Every appellant inspects ChronoVault logs and Dual-Track Hack + 2-Button Server/Rubric dockets; Tier 5 Prime Sovereign decisions are final, while Tiers 1–4 remain appealable."
             details={[
-              'Built around EU DSA due-process transparency, appellants receive signed IndexedDB proof timelines and MBTS flag summaries prior to scheduling their live walkthrough.',
-              'If a prodigy solves and defends an equivalent unseen problem coherently during the 5-minute video check, all strikes clear permanently with full rating restoration and verified human prodigy clearance.',
+              'HQ certification enforces 2 officers for Tiers 1–3 and 1 officer for Tiers 4–5—and negligent HQ officers lose HQ ELO, drop Tier, or face permanent expulsion.',
+              'If a prodigy defends an equivalent unseen problem during the 5-minute live check, all strikes clear permanently with full rating restoration.',
             ]}
             accentColor="#10B981"
             reverse
@@ -768,7 +773,7 @@ export const SecurityQprt4Page: React.FC = () => {
             </div>
             <div className="rounded-xl border border-slate-800 bg-slate-950/60 p-4 sm:col-span-2">
               <span className="text-cyan-300 font-semibold">14. Fair Rejudge &amp; Sealed Quorum Protection:</span>{' '}
-              2-min SymPy Global Rejudges protect contenders on flawed problems while suspended &lt;3 quorum sets remain
+              SymPy Global Rejudges protect contenders on flawed problems while suspended &lt;3 quorum sets remain
               permanently sealed.
             </div>
           </div>

@@ -290,7 +290,7 @@ export const ArchitecturePage: React.FC = () => {
               </div>
               <h3 className="font-display text-lg font-bold text-white">Instant Contest &amp; Bot Dispatch</h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Cloudflare Workers handle live queue matching (60s Ranked Pool, 5m Rival Links), Read-Only Golden Vault
+                Cloudflare Workers handle live queue matching (1–120m Arena Duels, 15m Rival Links), Read-Only Golden Vault
                 fetching, and Gemini/Qwen-Math API routing without spinning cold CI runners.
               </p>
             </SpotlightCard>
@@ -302,7 +302,7 @@ export const ArchitecturePage: React.FC = () => {
               </div>
               <h3 className="font-display text-lg font-bold text-white">Atomic Firestore Transactions</h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Closed-loop Wallet balances, 60-second order grace holds, Gmail SSO sessions, and live 14-board rating
+                Closed-loop Wallet balances, 60-second order grace holds, Gmail SSO sessions, and live 20-ELO rating
                 deltas execute inside strict Firestore security rules.
               </p>
             </SpotlightCard>
@@ -346,8 +346,8 @@ export const ArchitecturePage: React.FC = () => {
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
                 All private GitHub Personal Access Tokens and Gemini / Qwen-Math credentials stay strictly sealed inside
-                Cloudflare Worker secrets, enforcing T-30s problem reveals, Subsite #8 contest Hard-Locks, and instant
-                T+1h/T+3h standing snapshots at zero CI wait overhead.
+                Cloudflare Worker secrets, enforcing 5-Minute Pre-Contest Contract locks, Subsite #8 contest Hard-Locks,
+                and instant T+3h General / T+12h Expert + 12h Supreme Appeal snapshots at zero CI wait overhead.
               </p>
             </div>
           </div>
@@ -420,11 +420,11 @@ export const ArchitecturePage: React.FC = () => {
               <div className="text-xs font-mono-tabular text-cyan-300">Hot Storage Layer · Real-Time State</div>
               <h3 className="font-display text-xl font-bold text-white">Unified Cloud Firestore</h3>
               <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
-                Handles sub-second live match scores, 14 real-time leaderboards, active{' '}
-                <code className="font-mono-tabular text-cyan-300">1v1 Bullet Blitz</code> rooms,{' '}
+                Handles sub-second live match scores, 20-ELO leaderboards, active{' '}
+                <code className="font-mono-tabular text-cyan-300">2–10p Arena Duel</code> rooms (1–120m),{' '}
                 <code className="font-mono-tabular text-cyan-300">Arithmo Wallet</code> ledger transactions,{' '}
                 <code className="font-mono-tabular text-cyan-300">donors</code> Patron Wall webhooks, and live
-                clarifications during active 100-minute contests.
+                clarifications during active rated contests.
               </p>
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-6 sm:p-8 space-y-3">
@@ -449,7 +449,7 @@ export const ArchitecturePage: React.FC = () => {
               title="Sub-Millisecond Hot Reads Meets Immutable Cold Archival"
               summary="All PII leaves the analytics path before nightly shards compact into GitHub cold storage, keeping Firestore billing lean at any student volume."
               details={[
-                'Only active contests, open 1v1 lobbies, 60-second order grace holds, and current ELO standings remain in hot Cloud Firestore, preventing unbounded collection bloat as seasonal volume scales across global Olympiads.',
+                'Only active contests, open 2–10p Arena Duel lobbies, 60-second order grace holds, and current ELO standings remain in hot Cloud Firestore, preventing unbounded collection bloat as seasonal volume scales across global Olympiads.',
                 'Even if a competitor deletes their @handle, the permanent tombstone locks the username while anonymized historical problem-solving traces remain safely inside the Zero-PII cold JSONL lake for AI calibration.',
               ]}
               accentColor="#10B981"

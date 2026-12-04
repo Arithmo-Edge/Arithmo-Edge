@@ -271,38 +271,38 @@ export const SocialsForgePage: React.FC = () => {
             title="Arithmo Forge & 5-Pillar Legal Problem Engine"
             subtitle="Unlocked strictly at 1500+ Arena ELO with 6 consecutive clean matches:"
           />
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5 border-cyan-400/30">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm leading-relaxed">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 border-cyan-400/30">
               <div className="text-cyan-300 font-semibold">Pillar 01 · Similarity Block</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 PlagioGuard enforces strict &gt;75% AoPS &amp; historical archive similarity rejection.
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5 border-violet-400/30">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 border-violet-400/30">
               <div className="text-violet-300 font-semibold">Pillar 02 · Red-Team Attack</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 AdversarialRedTeam AI hammers drafts for boundary counterexamples (n=0, p=2).
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5 border-emerald-400/30">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 border-emerald-400/30">
               <div className="text-emerald-300 font-semibold">Pillar 03 · SymPy Veritas</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 Deterministic symbolic execution confirms official solutions and alternate paths.
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5 border-amber-400/30">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 border-amber-400/30">
               <div className="text-amber-300 font-semibold">Pillar 04 · ELO Calibration</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 DifficultyCalibrator aligns point curves across General &amp; Expert divisions.
               </p>
             </SpotlightCard>
 
-            <SpotlightCard className="rounded-2xl p-4 space-y-1.5 border-rose-400/30">
+            <SpotlightCard className="rounded-2xl p-6 min-w-0 space-y-2 border-rose-400/30 md:col-span-2">
               <div className="text-rose-300 font-semibold">Pillar 05 · Authorship Transfer</div>
-              <p className="ae-prose text-justify text-slate-400">
+              <p className="ae-prose text-justify text-slate-400 leading-relaxed">
                 Legal originality attestation + Problem Architect audit before contest deployment.
               </p>
             </SpotlightCard>
@@ -321,7 +321,7 @@ export const SocialsForgePage: React.FC = () => {
               <div className="text-xs font-mono-tabular text-cyan-300">1500+ ELO Problemsetting Workbench</div>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Every human-authored Olympiad draft runs PlagioGuard similarity defense, AdversarialRedTeam stress tests,
-                and SymPyVeritas symbolic confirmation prior to T-30s contract publication.
+                and SymPyVeritas symbolic confirmation prior to 5-Minute Pre-Contest Contract publication (including Sunday Mega Total + 1 Stage 1–3 ratification).
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Approved Forge sets trigger mandatory HQ Competitor Privilege recusals for their authors and test-solvers
@@ -444,7 +444,7 @@ export const SocialsForgePage: React.FC = () => {
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Both editions render crisp printable KaTeX reference chapters so regional Olympiad camps and self-study
-                learners study curated lemmas offline ahead of Daily and Sunday Mega rounds.
+                learners study curated lemmas offline ahead of Mon–Fri Flagships and Periodic Sunday Mega rounds.
               </p>
             </div>
           </div>
@@ -484,7 +484,7 @@ export const SocialsForgePage: React.FC = () => {
             summary="Encrypted SHA-256 ChronoVault dockets remain accessible for 7-day forensic appeal scheduling while direct @handle DMs pause automatically during live rated rounds."
             details={[
               'Appeals run directly alongside ChronoVault SHA-256 hashes and IndexedDB draft logs so legitimately fast human prodigies present an unseen whiteboard defense cleanly before a Chief Arbiter.',
-              'DM hard-locks synchronize through engine.js edge state the moment T-0 launches across any official Daily, BdMO Warm-Up, or Sunday Mega session.',
+              'DM hard-locks synchronize through engine.js edge state the moment T-0 launches across any official Mon–Fri, BdMO Warm-Up, or Periodic Sunday Mega session.',
             ]}
             accentColor="#F43F5E"
             className="mt-6"

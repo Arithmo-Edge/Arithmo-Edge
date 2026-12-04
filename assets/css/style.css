@@ -70,7 +70,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--ae-nav-height) + 18px);
+  scroll-padding-top: max(96px, calc(var(--ae-nav-height) + 20px));
   background-color: var(--bg-void);
   color: var(--text-primary);
   font-family: var(--font-body);
@@ -158,8 +158,11 @@ main {
 }
 
 section[id],
-[id] {
-  scroll-margin-top: calc(var(--ae-nav-height) + 18px);
+[id],
+h1[id],
+h2[id],
+h3[id] {
+  scroll-margin-top: max(96px, calc(var(--ae-nav-height) + 20px));
 }
 
 .hero-title-fluid {
@@ -1022,6 +1025,13 @@ main [class*="col-span-"] {
   min-width: 0;
 }
 
+main .spotlight-card,
+main .glass-panel p,
+main .grid > div[class*="rounded-xl"],
+main .grid > div[class*="rounded-2xl"] {
+  line-height: 1.6;
+}
+
 main code,
 [data-pe-url],
 [data-vault-path],
@@ -1032,7 +1042,7 @@ main code,
 }
 
 .lg\:sticky[class*="lg:top-24"] {
-  top: calc(var(--ae-nav-height) + 14px);
+  top: max(96px, calc(var(--ae-nav-height) + 16px));
 }
 
 .flex-wrap > .shrink-0:has([data-matrix-cat], [data-credits-tab], [data-sov-filter], [data-pe-filter], [role="tab"], a.btn-cyber, a.btn-glass) {
@@ -1562,7 +1572,7 @@ div:has(> [data-sbg-arena]) {
     display: none !important;
   }
   .ae-kpi-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
   }
   .ae-deep-grid {
     grid-template-columns: minmax(0, 1fr) !important;

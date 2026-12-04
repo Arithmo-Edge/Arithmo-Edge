@@ -44,7 +44,7 @@ flowchart TB
 
     CORE["0. Core Portal\narithmo-edge.github.io/Arithmo-Edge/"]
 
-    subgraph ARENAS["5 Core Arenas: 1v1 Duels &amp; 12-Persona Shadow Bot Gauntlet Live Here"]
+    subgraph ARENAS["5 Core Arenas: 2–10p Arena Duels & 12-Persona Shadow Bot Gauntlet Live Here"]
         NT["1. Number Theory\n(#00F0FF Cyan)"]
         ALG["2. Algebra\n(#8B5CF6 Violet)"]
         GEO["3. Geometry + GeoGebra\n(#F59E0B Amber)"]
@@ -53,9 +53,9 @@ flowchart TB
     end
 
     subgraph CONTESTS["Live &amp; Upcoming Contests Only + Security"]
-        CONT["6. Contest Portal\n(7-Day Calendar, BdMO Warm-Ups &amp; Find the Flaw)"]
-        QPRT["QPRT-4 Security Layer\n(App/Tab Lockdown, ChronoVault &amp; Optional Module 7)"]
-        STAND["7. Standings Portal\n(14 Real-Time Leaderboards)"]
+        CONT["6. Contest Portal\n(Mon–Fri / Sat Special / Periodic Sunday Mega &amp; Find the Flaw)"]
+        QPRT["QPRT-4 Security Layer\n(3/5-Strike Lockdown, ChronoVault &amp; Optional Module 7)"]
+        STAND["7. Standings Portal\n(20-ELO Real-Time Leaderboards)"]
     end
 
     subgraph AI_INST["AI Engines, Academies, Forge, Governance &amp; Archive"]
@@ -103,19 +103,19 @@ flowchart TB
 <br />
 
 - **0. Core Portal (`arithmo-edge.github.io/Arithmo-Edge/`):** Gmail SSO onboarding, `@handle` registration (7-day 1-time free rename; `$2.99` once/year thereafter; permanent `@handle` tombstone upon deletion), Free Printable Guidebook, Internal `Arithmo Wallet` checkout, and Co-Founder Patronage hub.
-- **1. Number Theory Arena (`arithmo-edge.github.io/number-theory/`):** Fixed `#00F0FF` Electric Cyan arena; Monday rated rounds; 12 titles (*Foundry Initiate* → *Arithmetic Singularity*); hosts `1v1` &amp; Shadow Bot Play Zone.
-- **2. Algebra Arena (`arithmo-edge.github.io/algebra/`):** Fixed `#8B5CF6` Vibrant Violet arena; Tuesday rated rounds; 12 titles (*Variable Initiate* → *Algebraic Singularity*); hosts `1v1` &amp; Shadow Bot Play Zone.
-- **3. Geometry Arena (`arithmo-edge.github.io/geometry/`):** Fixed `#F59E0B` Laser Amber arena; Wednesday rated rounds; built-in GeoGebra studio; 12 titles (*Euclidean Initiate* → *Geometric Singularity*); hosts `1v1` &amp; Shadow Bot Play Zone.
-- **4. Combinatorics &amp; Permutation Arena (`arithmo-edge.github.io/combinatorics/`):** Fixed `#10B981` Mint Emerald arena; Thursday rated rounds; 12 titles (*Counting Initiate* → *Combinatorial Singularity*); hosts `1v1` &amp; Shadow Bot Play Zone.
-- **5. Mixed Mathematical Olympiad Arena (`arithmo-edge.github.io/mixed-olympiad/`):** Fixed `#F43F5E` Crimson Rose arena; Friday rounds + Sunday Mega anchor; 12 titles (*Olympiad Initiate* → *Omni-Olympiad Singularity*); hosts `1v1` &amp; Shadow Bot Play Zone.
-- **6. Contest Portal (`arithmo-edge.github.io/contests/`):** **Live &amp; Upcoming Contests only.** Runs Daily Rotational Calendar, Sunday Mega Arena (`100 min`, `10 Qs`, max `2` subs/Q, `T+3h` finalization), Custom Warm-Up Rounds (`BdMO`), `T-30s` Pre-Match Contracts, `< 3` quorum safeguard, and `Find the Flaw` auditing.
-- **7. Standings Portal (`arithmo-edge.github.io/standings/`):** Public guest-friendly standings serving 14 real-time leaderboards shielded by 98% Cloudflare Read-Shield snapshots.
+- **1. Number Theory Arena (`arithmo-edge.github.io/number-theory/`):** Fixed `#00F0FF` Electric Cyan arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Foundry Initiate* → *Arithmetic Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **2. Algebra Arena (`arithmo-edge.github.io/algebra/`):** Fixed `#8B5CF6` Vibrant Violet arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Variable Initiate* → *Algebraic Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **3. Geometry Arena (`arithmo-edge.github.io/geometry/`):** Fixed `#F59E0B` Laser Amber arena; Mon–Thu Codeforces-Div rated rounds; built-in GeoGebra studio; 12 titles (*Euclidean Initiate* → *Geometric Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **4. Combinatorics &amp; Permutation Arena (`arithmo-edge.github.io/combinatorics/`):** Fixed `#10B981` Mint Emerald arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Counting Initiate* → *Combinatorial Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **5. Mixed Mathematical Olympiad Arena (`arithmo-edge.github.io/mixed-olympiad/`):** Fixed `#F43F5E` Crimson Rose arena; guaranteed Friday Flagship Mixed Olympiad + Periodic Sunday Mega anchor; 12 titles (*Olympiad Initiate* → *Omni-Olympiad Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **6. Contest Portal (`arithmo-edge.github.io/contests/`):** **Live &amp; Upcoming Contests only.** Runs the Flexible Weekly Calendar (Mon–Thu Codeforces-Div isolated rounds, Friday Flagship Mixed Olympiad, Saturday Rest Day &amp; Special Window, Periodic Sunday Mega starting with *The Infinite Gauntlet* + `Total + 1` 4-Stage Audit + `35%` Championship ELO bonus), Custom Warm-Up Rounds (`BdMO Dec 21–22`), `5-Minute` Pre-Contest Contracts, General (`Overtime 1/2`, `+30s`, `3-Strike`, `T+3h`), Expert (`2–5` subs, `10–50 pts`, `+1m`, Photo Pause, Last-6 Watermark, `5-Strike`, `5-Level Tie`), `< 3` quorum safeguard, and `6h` Room-Based `Find the Flaw` + `6h` grading (`T+12h`) + `12h` Prime Sovereign Supreme Appeals.
+- **7. Standings Portal (`arithmo-edge.github.io/standings/`):** Public guest-friendly standings serving the **20-ELO System** (`10` Core Arena ELOs + `5` Averages + `Overall All-Rounder` + `Championship ELO` + `Contribution ELO` + `HQ ELO` + `Dual-Layer Academy ELO`) shielded by 98% Cloudflare Read-Shield snapshots.
 - **8. Arithmo Personal AI (`arithmo-edge.github.io/arithmo-ai/`):** Powered by In-Chat Dual-Model Selector (`1×` General Gemini vs. `2×` Premium Hybrid Qwen-Math-72B + SymPy) governed by dynamic semantic `TokenMeter`.
-- **9. Arithmo Academy Arena (`arithmo-edge.github.io/academy/`):** 4 institutional tiers (`General`, `Premium`, `Supreme`, `Enterprise`), Pop-Up KYB verification, `Arithmo Guild AI`, `Task` homework tab, Dual-Handle routing, Exclusive HQ-authored `Academy Guidebook` (`+2 Contribution ELO`), and 5-Layer Anti-Reselling.
+- **9. Arithmo Academy Arena (`arithmo-edge.github.io/academy/`):** 4 institutional tiers (`General`, `Premium`, `Supreme`, `Enterprise`), Pop-Up KYB verification, `Arithmo Guild AI`, `Task` homework tab, Dual-Handle routing, **Dual-Layer Academy ELO** (`Group` across *Rising Guild ≤5499*, *Premier League ≤8999*, *Sovereign Citadel Unlimited* + `Member`, `50%` → All-Rounder, `10%` → Contribution), Saturday **Fastest First-Solve Lockout** clashes, internal DB `#13` archive feed, HQ-authored `Academy Guidebook`, and 5-Layer Anti-Reselling.
 - **10. Arithmo Forge (`arithmo-edge.github.io/arithmo-forge/`):** `1500+` ELO problem studio enforcing the 5-Pillar Legal Engine (`>75%` AoPS originality check + `SymPyVeritas` audit).
 - **11. Arithmo Socials (`arithmo-edge.github.io/socials/`):** KaTeX technical blogs (`Blog-to-Lab +5 ELO`), `2000+` Grandmaster Q&amp;A mentorship, and 4-Step Forensic Appeal Portal.
-- **12. Headquarters Core (`arithmo-edge.github.io/hq-core/`):** 5-Tier Monotonic HQ ELO Ladder (`Core Sentinel 100+` → `Prime Sovereign 1000+` Top 3), Strict Positional Chronology, `HQ Competitor Privilege`, and Supreme `Headquarters AI`.
-- **13. Arithmo Database (`arithmo-edge.github.io/arithmo-database/`):** 14th federated portal unlocking at **V4.0 Grand Singularity (`Dec 31, 2026 — 12:00 Midnight`)**, housing all past Arithmo contests across 5 Core Arenas + international/national archives (`IMO, Putnam, RMM, BMO, BdMO`) + AI-generated step-by-step editorials.
+- **12. Headquarters Core (`arithmo-edge.github.io/hq-core/`):** 5-Tier Monotonic HQ ELO Ladder (`Core Sentinel 100+` → `Prime Sovereign 1000+` Top 3), Strict Positional Chronology, `HQ Competitor Privilege`, `12h` Dual-Track Supreme Appeals + HQ officer accountability, and Supreme `Headquarters AI`.
+- **13. Arithmo Database (`arithmo-edge.github.io/arithmo-database/`):** 14th federated portal unlocking at **V4.0 Grand Singularity (`Dec 31, 2026 — 12:00 Midnight`)**, housing all past Arithmo contests across 5 Core Arenas + internal Academy contests + international/national archives (`IMO, Putnam, RMM, BMO, BdMO`) + AI-generated step-by-step editorials.
 
 <pre>
 FEDERATED ORGANIZATION &amp; 13-PAGE SHOWCASE DIRECTORY TREE
@@ -126,26 +126,26 @@ Arithmo-Edge (GitHub Organization · Transitioning to Custom .com 2 Months Post-
 │   ├── index.html                 # 01. Home Command Deck
 │   ├── why-arithmo.html           # 02. Why Arithmo-Edge? (Codeforces vs. AoPS Manifesto)
 │   ├── architecture.html          # 03. 14-Site Architecture
-│   ├── arenas-elo.html            # 04. 5 Arenas &amp; 60 ELO Tiers (+ 1v1 &amp; Shadow Bot Gauntlet)
-│   ├── contests.html              # 05. Contest Engine, BdMO Warm-Ups &amp; Find the Flaw
+│   ├── arenas-elo.html            # 04. 5 Arenas, 60 Tiers &amp; 20-ELO (+ 2–10p Duels &amp; Bot Gauntlet)
+│   ├── contests.html              # 05. Contest Engine, BdMO Warm-Ups, 6h+6h Audits &amp; Supreme Appeals
 │   ├── ai-core.html               # 06. 42-Engine AI Core (Dual-Model + TokenMeter)
 │   ├── security-qprt4.html        # 07. QPRT-4 App/Tab Lockdown &amp; Legal Shield
-│   ├── academies.html             # 08. Academy Arena (4 Institutional Tiers &amp; KYB)
+│   ├── academies.html             # 08. Academy Arena (Dual-Layer ELO, 3 Divisions &amp; KYB)
 │   ├── pricing.html               # 09. Pricing, 5 Bot Packs &amp; 60s Arithmo Wallet Checkout
 │   ├── socials-forge.html         # 10. Socials, Forge &amp; Guidebooks
-│   ├── governance.html            # 11. Headquarters Core &amp; Patrons
+│   ├── governance.html            # 11. Headquarters Core, 12h Supreme Appeals &amp; Patrons
 │   ├── roadmap.html               # 12. 25-Day Decimal Rollout Roadmap (V1.0–V4.0)
 │   ├── pioneers.html              # 13. Pioneer Contributors, 40/20/40 Charter &amp; 5x4 Vault
 │   └── src/                       # React + Tailwind CSS + KaTeX + 7 CSS3 Breakpoints
 ├── JSON-Converter/                # Private 5x4 Golden Question Bank Vault (Schema v1.2)
 ├── Arithmo-Edge/                  # 00. Core Portal (SSO, @handle, Wallet, Guidebook)
-├── number-theory/                 # 01. Number Theory Arena (#00F0FF + 1v1 + Shadow Bots)
-├── algebra/                       # 02. Algebra Arena (#8B5CF6 + 1v1 + Shadow Bots)
-├── geometry/                      # 03. Geometry Arena (#F59E0B + GeoGebra + 1v1 + Bots)
-├── combinatorics/                 # 04. Combinatorics Arena (#10B981 + 1v1 + Shadow Bots)
-├── mixed-olympiad/                # 05. Mixed Olympiad Arena (#F43F5E + 1v1 + Shadow Bots)
+├── number-theory/                 # 01. Number Theory Arena (#00F0FF + 2–10p Duels + Shadow Bots)
+├── algebra/                       # 02. Algebra Arena (#8B5CF6 + 2–10p Duels + Shadow Bots)
+├── geometry/                      # 03. Geometry Arena (#F59E0B + GeoGebra + 2–10p Duels + Bots)
+├── combinatorics/                 # 04. Combinatorics Arena (#10B981 + 2–10p Duels + Shadow Bots)
+├── mixed-olympiad/                # 05. Mixed Olympiad Arena (#F43F5E + 2–10p Duels + Shadow Bots)
 ├── contests/                      # 06. Contest Portal (Live &amp; Upcoming Contests Only)
-├── standings/                     # 07. Standings Portal (14 Read-Shield Leaderboards)
+├── standings/                     # 07. Standings Portal (20-ELO Read-Shield Leaderboards)
 ├── arithmo-ai/                    # 08. Arithmo Personal AI (Dual-Model + TokenMeter)
 ├── academy/                       # 09. Arithmo Academy Arena (KYB + Guild AI + Task Tab)
 ├── arithmo-forge/                 # 10. Arithmo Forge (1500+ ELO + SymPyVeritas)
@@ -157,15 +157,15 @@ Arithmo-Edge (GitHub Organization · Transitioning to Custom .com 2 Months Post-
 </details>
 
 <details>
-<summary><strong>2. 5 Core Arenas, 1v1 Matchmaking &amp; 12-Persona Shadow Bot Gauntlet</strong></summary>
+<summary><strong>2. 5 Core Arenas, 2–10p Arena Duels &amp; 12-Persona Shadow Bot Gauntlet</strong></summary>
 <br />
 
-**Strict Domain Boundary:** Every **`1v1` Duel and Shadow Bot Play Zone lives strictly inside the 5 Core Arenas (`Subsites #1–#5`)**. `Subsite #6 (Contest Portal)` exclusively hosts **Live &amp; Upcoming Contests**.
+**Strict Domain Boundary:** Every **`2–10p` Arena Duel and Shadow Bot Play Zone lives strictly inside the 5 Core Arenas (`Subsites #1–#5`)**. `Subsite #6 (Contest Portal)` exclusively hosts **Live &amp; Upcoming Contests**.
 
 Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct competitive modes**:
 
-1. **Ranked Arena Duel:** Initiates a **`60-second` global pool search (`±100 ELO`)**. If no human opponent joins by `T = 60s`, it silently transitions into a **Stealth ELO-Mirror Bot** displaying a realistic fake `@handle` and matching the user's exact live ELO—remaining **100% Rated** with a **`0.75×` K-factor anti-inflation guard**.
-2. **Direct Rival Challenge:** Generates a private `@handle` duel URL valid for **`5 minutes`**. Unaccepted URLs self-expire cleanly at `5:00` with **ZERO daily or pack quota deduction**. If enabled by the challenger, expired invites convert into the Global Pool with a **`30-second` Stealth Bot fallback**.
+1. **Arena Duels (`1, 5, 15, 30, 60, or 120 min` · `2–10` Players):** Configurable rooms drawing an infinite unseen/AI problem stream (`+5 to +50 pts`, zero negative marks, 3-level tie-breaker). **Unrated by default** with mutual-consent **Rated** toggle and **`0.75×` K-factor** stealth backfill guard (`±100 ELO`).
+2. **Direct Rival Challenge:** Generates a private `@handle` duel URL valid for **`15 minutes`**. Unaccepted URLs self-expire cleanly at `15:00` with **ZERO daily or pack quota deduction**, defaulting to **Unrated** with mutual-consent **Rated** option.
 3. **Shadow Bot Gauntlet (`0–3200+` Exact-ELO Slider):** Dynamically resolves to **12 Predefined Bot Personas** spanning every skill tier. Default target is **`User Live ELO + 50`** (`Rated`). Choosing a custom ELO **`< User ELO`** enforces mandatory **`Unrated`** sparring (anti-farming guard); choosing **`≥ User ELO`** defaults to **`Rated`** (with user option for **`Unrated`** sparring).
 
 <pre>
@@ -198,7 +198,7 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 <summary><strong>3. Custom Warm-Up Contests (BdMO), &lt;3 Quorum Safeguard &amp; 3-Mode Credits</strong></summary>
 <br />
 
-- **Custom-Scheduled Human-Authored Special &amp; Warm-Up Contests:** Held on custom calendar windows ahead of major real-world Olympiads—starting with the **Bangladesh Mathematical Olympiad (`BdMO`) Warm-Up Championship (`Dec 22 – Dec 24, 2026`)** ahead of the **Dec 25, 2026 BdMO**. Operates in **Default `Expert-Only` Rated Mode** segmented by authentic Olympiad categories (**`Primary, Junior, Secondary, Higher Secondary`**) rather than synthetic ELO brackets.
+- **Custom-Scheduled Human-Authored Special &amp; Warm-Up Contests:** Held during our **Saturday Special Window** and custom holiday slots ahead of major real-world Olympiads—starting with the **Bangladesh Mathematical Olympiad (`BdMO`) Warm-Up Championship (`Dec 21 – Dec 22, 2026`)**: **`Primary`** (`60m` pure integer), **`Junior`** (`75m` dual `10/5 pts`), **`Secondary`** (`100m` hybrid checkpoints `5/3 pts` + proof + `2m` upload grace), and **`Higher Secondary`** (`120m` hybrid checkpoints `5/3 pts` + proof + `2m` upload grace). **Top 10** in every division earn profile medals &amp; printable digital certificates.
 - **Minimum 3-Competitor Quorum (`&lt; 3` Competitors = Suspended Round):** If fewer than `3` verified competitors register by round start, the round cleanly suspends with **zero ELO or daily streak penalty** for registered participants. Suspended question sets are **NEVER leaked to `Arithmo Database` (`Subsite #13`) or `Virtual Gym`**, remaining cryptographically sealed for future official rounds.
 - **3-Mode Dynamic Contest Dashboard Footer Credits:**
   1. **Human-Authored / Warm-Up Rounds:** Displays granular attribution across `Written by "----"`, `Tested by "-----"`, `Audit by "-----"`, and `Finalized by "--------------"` (full names or verified `@handles`).
@@ -211,7 +211,7 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 <summary><strong>4. QPRT-4 Live App/Tab Lockdown, Zero-Copy Genome &amp; 1-Minute Wallet Checkout</strong></summary>
 <br />
 
-- **Mandatory Live Rated Contest Full-Screen &amp; App/Tab Lockdown:** During every live rated contest and `1v1` duel, browser confinement actively blocks new tabs, tab/app switching, split-screen resizing, clipboard copy-paste, and DevTools inspection—immediately triggering **`Arithmo Alert AI` Soft-Pinch** escalation, anti-cheat flag increments (`11-Flag Progressive Ladder`), and automated submission/disqualification upon repeated breaches. Daily contests retain optional **Module 7** (`4.5s` MediaPipe Gaze Guard + `3-Axis` Audio Trap) toggles with zero raw video uploaded to servers, backed by **`30s` reserve problem hot-swaps**, **ChronoVault** ISP blackout recovery, and **GridShield** global clock pauses.
+- **Mandatory Live Rated Contest Full-Screen &amp; App/Tab Lockdown:** During every live rated contest and `2–10p` Arena Duel, browser confinement blocks new tabs, tab/app switching, split-screen resizing, clipboard copy-paste, and DevTools inspection: **General Mode `3-Strike` Security** (`Strike 1` Warning, `Strike 2` `-2 pts`, `Strike 3` forced submission &amp; end) and **Expert Mode `5-Strike` Security** (with automatic **Photo Upload clock pause** and **Adaptive Rolling Last-6** ink `@handle` watermark checks), backed by **`30s` reserve problem hot-swaps**, **ChronoVault** ISP blackout recovery, and **GridShield** global clock pauses. Optional **Module 7** (`4.5s` MediaPipe Gaze Guard + `3-Axis` Audio Trap) runs client-side with zero raw video uploaded.
 - **Zero-Copy Mathematical Genome Distillation:** Distills abstract theorem structures, difficulty gradients, and lemma dependency DAGs—never verbatim copyrighted text—across **`BdMO, IMO, APMO, Putnam, RMM, BMO`** and national Olympiad repositories, powering training calibration while remaining suppressed during live rounds.
 - **100% `Arithmo Wallet`-Only Checkout &amp; 60-Second Order Cancellation Grace Window:** External payment rails (**Lemon Squeezy** global cards + **bKash / Nagad** local mobile banking) are used **strictly to top up `Arithmo Wallet`** (`+10%` top-up bonus; non-withdrawable closed-loop credit). Purchasing any subscription or pack opens the **Internal Arithmo Checkout Page** (displaying an `Insufficient Balance` prompt if funds are short). Clicking **`Confirm Final Order`** triggers an interactive **1-minute (`60-second`) Order Cancellation Grace Countdown**—allowing risk-free cancellation prior to atomic Wallet deduction and backend entitlement provisioning.
 
@@ -226,41 +226,42 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 - While recorded legally as a `60% / 40%` voting structure, economic stewardship operates strictly as **`40% Personal (Rayaan) + 20% System Operations &amp; Upgrade Reserve (held under Rayaan's Executive Mandate) + 40% Personal (Jalees)`**.
 - Together they author the confidential **Co-Founders' `5 × 4` Golden Vault (`Schema v1.2`)** via `github.com/Arithmo-Edge/JSON-Converter` (`5` Arenas × `4` Difficulty Segments × `10` original problems per set), delivered read-only through Cloudflare Worker proxies and hidden automatically during live contests.
 
-#### Genesis Early-Bird Perks &amp; Growth Triggers
-- **First `50` Verified `@handles`:** **3 Months FREE `Singularity`** (`$12.99/mo` value).
-- **Next `100` Verified `@handles`:** **3 Months FREE `Pro`** (`$5.99/mo` value).
-- **First `5` KYB-Approved Founding Academies:** **`25%` OFF for 3 Months**.
-- **Referral Milestone (`Invite 3 Friends`):** **`+$2.00` Closed-Loop `Arithmo Wallet` Credit** upon Gmail SSO verification and first rated contest or duel completion.
+#### First 500 Early-Bird Perks &amp; Growth Triggers
+*(Activation rule: users must participate in **&ge;2 Rated contests with &ge;2 successful solves in each**)*
+- **First `50` Qualified `@handles` (of `500` Wave):** **3 Months FREE `Singularity`** (`$12.99/mo` value).
+- **Next `100` Qualified `@handles` (of `500` Wave):** **3 Months FREE `Pro`** (`$5.99/mo` value).
+- **Remaining up to `#500` &amp; First `5` KYB Founding Academies:** Early Pioneer perks/badges (`#151–#500`) &amp; **`25%` OFF for 3 Months** for Founding Academies.
+- **Referral Milestone (`Invite 3 Friends`):** **`+$2.00` Closed-Loop `Arithmo Wallet` Credit** once invited friends verify Gmail SSO and meet the **&ge;2 Rated contests (&ge;2 solves each)** activity gate.
 
 <pre>
-25-DAY DECIMAL RELEASE ROLLOUT TIMELINE (DEC 7 – DEC 31, 2026 MIDNIGHT)
+25-DAY DECIMAL RELEASE ROLLOUT TIMELINE (DEC 6 – DEC 31, 2026 MIDNIGHT)
 ─────────────────────────────────────────────────────────────────────────────────────────────
-Phase 0 · Dec 7 – Dec 15, 2026  : Core Build Sprint &amp; Internal Audit
+Phase 0 · Dec 6 – Dec 15, 2026  : 10-Day Core Build Sprint &amp; Internal Audit
   - Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers (Zero GitHub Actions),
     5 Core Arenas, Contest Engine, and Co-Founders' 5x4 Golden Question Bank Vault (Rayaan &amp; Jalees)
 
 Series 1 · Dec 16 – Dec 19, 2026 : Genesis Core, 5 Arenas &amp; Shadow Bot Gauntlet
-  - V1.0 (Dec 16): Genesis Public Launch — Core Portal + 5 Core Arenas, guest access, @handle sign-up &amp; Early-Bird
-  - V1.1 (Dec 17): 1v1 Matchmaking inside 5 Arenas' Contest Tab (60s pool + 5-min Rival URL w/ 30s bot fallback)
-  - V1.2 (Dec 18): Shadow Bot Gauntlet (Spark -&gt; Vanguard 2885 -&gt; Apex BOT 3000+) &amp; Public Standings (#7)
+  - V1.0 (Dec 16): Genesis Public Launch — Core Portal + 5 Core Arenas, guest access, @handle sign-up &amp; 500 Early-Bird
+  - V1.1 (Dec 17): 2–10p Arena Duels (1, 5, 15, 30, 60, 120 min; 15-min Rival URL; Unrated default + mutual Rated)
+  - V1.2 (Dec 18): Shadow Bot Gauntlet (Spark -&gt; Vanguard 2885 -&gt; Apex BOT 3000+) &amp; Public Standings (#7 · 20-ELO)
   - V1.3 (Dec 19): Free Printable Guidebook (KaTeX) &amp; cross-site global notification bell
 
-Series 2 · Dec 20 – Dec 24, 2026 : Live Contests, BdMO Warm-Ups, Find the Flaw &amp; Socials
-  - V2.0 (Dec 20): Contest Portal (#6) — 7-day calendar, T-30s Contract, Lockdown &amp; &lt;3 Quorum Safeguard
-  - V2.1 (Dec 21): General Velocity (Overtime Loop + Touch Numpad) &amp; 3-Col Toph-Style Expert Dashboard
-  - V2.2 (Dec 22–24): Human-Authored BdMO Special Warm-Up (Primary/Junior/Secondary/HS), 2000+ Peer Review,
-                     Drag-and-Drop LaTeX + GeoGebra, and Find the Flaw post-contest auditing
-  - V2.3 (Dec 24): Arithmo Socials (#11: Blog-to-Lab +5 ELO, 2000+ Q&amp;A, Forensic Appeals) + HQ Core (#12)
+Series 2 · Dec 20 – Dec 24, 2026 : Live Contests, BdMO Warm-Ups, 6h+6h Audits &amp; Supreme Appeals
+  - V2.0 (Dec 20): Contest Portal (#6) — Mon–Thu Div / Fri Flagship / Sat Special / Periodic Sunday Mega, 5-Min Contract &amp; &lt;3 Quorum
+  - V2.1 (Dec 21): General (Overtime 1/2 + +30s + 3-Strike + T+3h) &amp; Expert (2–5 subs, 10–50 pts, +1m, Photo Pause, Last-6, 5-Level Tie)
+  - V2.1–2.2 (Dec 21–22): BdMO Special Warm-Up (Primary 60m, Junior 75m 10/5, Sec 100m &amp; HS 120m 5/3+proof+2m; Top 10) +
+                     6h Room Find the Flaw (+5..+20 / -5-&gt;+5) + 6h server grading = T+12h settlement
+  - V2.3 (Dec 24): Arithmo Socials (#11) + HQ Core (#12) 12h Dual-Track Prime Sovereign Supreme Appeals &amp; officer accountability
 
 Series 3 · Dec 26 – Dec 30, 2026 : Arithmo AI, Academy Arena, Forge &amp; Wallet Checkout
   - V3.0 (Dec 26): Arithmo Personal AI (#8) Dual-Model Selector + TokenMeter + QPRT-4 Alert AI Soft-Pinch
-  - V3.1 (Dec 27): Arithmo Academy Arena (#9) — 4 tiers, Guild AI, KYB pop-up, Task tab &amp; Academy Guidebook (+2)
+  - V3.1 (Dec 27): Arithmo Academy Arena (#9) — 20th Dual-Layer Academy ELO, 3 Divisions, Fastest First-Solve Lockout &amp; DB #13 feed
   - V3.2 (Dec 29): Arithmo Forge (#10, 1500+ ELO) + Plus/Pro/Singularity + 8 Core &amp; 5 Bot Packs + 60s Wallet Checkout
   - V3.3 (Dec 30): Offline-First Installable PWA (Service Workers + IndexedDB) + AI Smart Mistake Deck (7-day)
 
 Series 4 · Dec 31, 2026 12:00 AM : V4.0 Grand Singularity &amp; Arithmo Database Launch
-  - Countdown hits 00:00:00:00 -&gt; Unlocks 14th Portal: Arithmo Database (#13: Past contests + IMO, Putnam,
-    RMM, BMO, BdMO archives + AI Editorials), Sunday Mega Arena Contest &amp; Top 128 Annual World Cup (👑)
+  - Countdown hits 00:00:00:00 -&gt; Unlocks 14th Portal: Arithmo Database (#13: Past + Academy + IMO/Putnam/RMM/BMO/BdMO),
+    Periodic Sunday Mega (#01 Infinite Gauntlet, Total+1 4-Stage Audit, 35% Champ ELO) &amp; World Cup (128 -&gt; Final 4)
   - Custom .com Domain Rollout: Transitions to dedicated .com domain 2 months post-launch
 </pre>
 
@@ -292,7 +293,7 @@ Structured with clean API boundaries from Day 1, Olympiad Edge scales across an 
 3. **Global Quant &amp; Tech Talent Recruitment Network:** Direct placement bridge (`$20k–$50k` fees) connecting 2400–3000+ Archon/Singularity solvers to quant and research firms.
 4. **Automated Formal Math &amp; Code Verification Engine:** `AxiomCheck` + `SymPy` theorem &amp; algorithm verification API.
 5. **Global Institutional LMS &amp; Accredited Digital University:** White-label Academy Arena networks with QR-verified ELO transcripts.
-6. **Competitive Math E-Sports &amp; Live Broadcasting:** Sponsored `1v1` Bullet Blitz &amp; Top 128 Annual World Cup media rights.
+6. **Competitive Math E-Sports &amp; Live Broadcasting:** Sponsored `2–10p` Arena Duels &amp; World Cup (`128 → 64 → 32 → 16 → 8 → Final 4`) media rights.
 7. **Decentralized Research &amp; Academic Publishing Network:** `Arithmo Socials` pre-prints &amp; Guidebook monographs.
 8. **Cognitive Analytics &amp; Neuro-Learning Health-Tech API:** `V10.3` Smart Mistake Deck spaced-repetition diagnostics.
 

@@ -100,7 +100,7 @@ const SOFT_PINCH_PAYLOADS: Record<
     desc: 'Prompts quiet workspace verification ahead of Sunday Mega mandatory Module 7 enforcement.',
     json: '{"signal_id":"SP-418","cipher":"AES-256-GCM","source":"Module7_AudioTrap","voices_detected":2,"flag_level":"ADVISORY_SOFT_PINCH"}',
     message:
-      'Arithmo Personal AI Advisory: "Room Notice: Ambient secondary speech was detected by the 3-Axis Audio Trap. Remember Sunday Mega Arena requires a silent solo environment."',
+      'Arithmo Personal AI Advisory: "Room Notice: Ambient secondary speech was detected by the 3-Axis Audio Trap. Remember Periodic Sunday Mega & World Cup rounds require a silent solo environment."',
     tagClass: 'text-emerald-300',
   },
 };
@@ -185,42 +185,42 @@ export const AiCorePage: React.FC = () => {
                 </p>
               </HeroReveal>
               <HeroReveal delay={0.2}>
-                <div className="ae-kpi-grid grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-2">
-                  <div className="rounded-xl border border-violet-400/30 bg-slate-950/75 p-3 text-center">
+                <div className="ae-kpi-grid grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                  <div className="rounded-xl border border-violet-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-violet-300">
                       <CountUpStat value={2} delayMs={0} durationMs={700} />
                     </div>
-                    <div className="text-[11px] text-slate-400">Personal &amp; Guild</div>
+                    <div className="text-xs text-slate-400 mt-1">Personal &amp; Guild</div>
                   </div>
-                  <div className="rounded-xl border border-sky-400/30 bg-slate-950/75 p-3 text-center">
+                  <div className="rounded-xl border border-sky-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-sky-300">
                       <CountUpStat value={2} delayMs={160} durationMs={700} />
                     </div>
-                    <div className="text-[11px] text-slate-400">Foundation</div>
+                    <div className="text-xs text-slate-400 mt-1">Foundation</div>
                   </div>
-                  <div className="rounded-xl border border-cyan-400/30 bg-slate-950/75 p-3 text-center">
+                  <div className="rounded-xl border border-cyan-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-cyan-300">
                       <CountUpStat value={24} delayMs={320} durationMs={900} />
                     </div>
-                    <div className="text-[11px] text-slate-400">QPRT-4 Guardians</div>
+                    <div className="text-xs text-slate-400 mt-1">QPRT-4 Guardians</div>
                   </div>
-                  <div className="rounded-xl border border-emerald-400/30 bg-slate-950/75 p-3 text-center">
+                  <div className="rounded-xl border border-emerald-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-emerald-300">
                       <CountUpStat value={12} delayMs={480} durationMs={850} />
                     </div>
-                    <div className="text-[11px] text-slate-400">Forge &amp; Anti-LLM</div>
+                    <div className="text-xs text-slate-400 mt-1">Forge &amp; Anti-LLM</div>
                   </div>
-                  <div className="rounded-xl border border-amber-400/30 bg-slate-950/75 p-3 text-center">
+                  <div className="rounded-xl border border-amber-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-amber-300">
                       <CountUpStat value={1} delayMs={640} durationMs={650} />
                     </div>
-                    <div className="text-[11px] text-slate-400">Alert AI</div>
+                    <div className="text-xs text-slate-400 mt-1">Alert AI</div>
                   </div>
-                  <div className="rounded-xl border border-rose-400/30 bg-slate-950/75 p-3 text-center">
+                  <div className="rounded-xl border border-rose-400/30 bg-slate-950/75 p-6 min-w-0 text-center leading-relaxed">
                     <div className="font-mono-tabular text-xl font-bold text-rose-300">
                       <CountUpStat value={1} delayMs={800} durationMs={650} />
                     </div>
-                    <div className="text-[11px] text-slate-400">Headquarters AI</div>
+                    <div className="text-xs text-slate-400 mt-1">Headquarters AI</div>
                   </div>
                 </div>
               </HeroReveal>
@@ -522,7 +522,7 @@ export const AiCorePage: React.FC = () => {
                 </div>
                 <p className="ae-prose text-justify text-xs text-slate-300 leading-relaxed">
                   Advisory Soft-Pinch notices coach healthy contest habits without disclosing exact detection heuristics
-                  or penalizing rating trajectories prematurely ahead of mandatory Sunday Mega Module 7 sessions.
+                  or penalizing rating trajectories prematurely ahead of mandatory Periodic Sunday Mega Module 7 sessions.
                 </p>
               </div>
             </div>
@@ -649,8 +649,8 @@ export const AiCorePage: React.FC = () => {
                 The millisecond a participant enters any live rated round, QPRT-4 Guardians sever access to{' '}
                 <span className="text-white font-semibold">Arithmo Personal AI</span> (Subsite #8) and{' '}
                 <span className="text-white font-semibold">Arithmo Guild AI</span> (Subsite #9). Post-contest{' '}
-                <span className="text-white font-semibold">Find the Flaw</span> audits trigger{' '}
-                <span className="text-white font-semibold">2-min</span> SymPy Global Rejudges.
+                <span className="text-white font-semibold">Find the Flaw</span> room audits run 6h with instant{' '}
+                <span className="text-white font-semibold">Gemini + 42-Node AI</span> verdicts before 6h server grading (T+12h).
               </p>
             </SpotlightCard>
             <SpotlightCard className="rounded-2xl p-6 sm:p-8 space-y-3 border-emerald-400/30">

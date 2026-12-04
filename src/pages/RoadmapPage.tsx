@@ -50,10 +50,10 @@ const V10_MILESTONES: FlagshipMilestone[] = [
     version: 'V10.1',
     title: 'Top 128 Annual World Cup (Rotating Golden Crown)',
     summary:
-      'Invites the top 128 global competitors by Overall All-Rounder ELO into a 6-round Progressive Half-Elimination Bracket (128 → 64 → 32 → 16 → 8 → 4 → Champion).',
+      'Invites the top 128 global competitors by Overall All-Rounder ELO (+35% Championship & +50% Member Academy bonus) into a progressive halving bracket (128 → 64 → 32 → 16 → 8 → Final 4 → Champion).',
     specs: [
       'Round-by-round high-stakes Olympiad duel bracket streamed cleanly via Arithmo Standings',
-      'Permanent rotating Golden Crown honor on the defending Champion’s global @handle',
+      'Top 128 earn official profile medals; Top 8 receive official printable digital certificates + rotating Golden Crown',
       'Zero entry fee — 100% merit-seeded from public Free Forever rated arenas',
     ],
     accentClass: 'text-amber-300',
@@ -66,7 +66,7 @@ const V10_MILESTONES: FlagshipMilestone[] = [
       'Upgrades every GitHub Pages micro-frontend into an installable Offline-First Progressive Web App backed by Service Workers & IndexedDB.',
     specs: [
       'Survives mid-contest ISP blackouts cleanly via local QPRT-4 ChronoVault state serialization',
-      'Automatic T-15 minute countdown push alerts before Daily Rated & Sunday Mega bells',
+      'Automatic T-15 minute countdown push alerts before Mon–Fri Flagships & Periodic Sunday Mega bells',
       'Mobile-tuned Touch Numpad in General Mode & responsive KaTeX Workspace across 7 breakpoints',
     ],
     accentClass: 'text-emerald-300',
@@ -151,10 +151,10 @@ const SPIN_OFF_COMPANIES: SpinOffCompany[] = [
   {
     num: 'Spin-Off 06',
     name: 'Competitive Math E-Sports & Live Broadcasting',
-    vertical: 'Top 128 World Cup & Bullet Blitz Media',
+    vertical: 'Top 128 World Cup & Arena Duels Media',
     trigger: 'Annual World Cup crown viewer milestones across regional hubs',
     revenueModel: 'Global broadcast sponsorships, tournament merchandising & collegiate league rights',
-    synergy: 'Turns Subsite #5 Mixed Olympiad & 1v1 Bullet Blitz into a spectator intellectual sport.',
+    synergy: 'Turns Subsite #5 Mixed Olympiad & 2–10p Arena Duels (1–120m) into a spectator intellectual sport.',
     borderClass: 'border-cyan-400/35',
     textClass: 'text-cyan-300',
   },
@@ -195,7 +195,7 @@ const ROADMAP_FAQS = [
   },
   {
     q: 'How do the 8 spin-off companies relate to free competitor access?',
-    a: 'Competitive access across the 5 Core Arenas, Daily contests, Sunday Mega, and World Cup qualifiers stays 100% Free Forever. Enterprise spin-offs monetize institutional LMS tooling, zero-cheat proctoring SaaS, verified recruitment, and ethical research datasets.',
+    a: 'Competitive access across the 5 Core Arenas, Mon–Thu Div rounds, Friday Mixed Flagship, Periodic Sunday Mega, and World Cup qualifiers stays 100% Free Forever. Enterprise spin-offs monetize institutional LMS tooling, zero-cheat proctoring SaaS, verified recruitment, and ethical research datasets.',
   },
 ];
 
@@ -944,7 +944,7 @@ export const RoadmapPage: React.FC = () => {
             summary="Every existing federated arithmo-edge.github.io portal stays permanently online as the flagship custom .com production domain rolls out within two months."
             details={[
               'All 14 subsite URLs, Firebase Auth sessions, and ELO ledgers synchronize continuously through Arithmo-Core-SDK (engine.js) so competitors experience zero broken bookmarks across the domain upgrade.',
-              'Early-bird incentives—First 50 handles receiving 3 months Singularity, Next 100 receiving Pro, and the First 5 Founding Academies locking 25% OFF—carry forward seamlessly across the cutover.',
+              'Early-bird incentives across the First 500 Wave (≥2 Rated contests with ≥2 solves each)—First 50 Singularity, Next 100 Pro, Founding Badge, and the First 5 Founding Academies (25% OFF)—carry forward seamlessly across the cutover.',
             ]}
             accentColor="#00F0FF"
             reverse

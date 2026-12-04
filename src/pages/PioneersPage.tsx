@@ -37,7 +37,7 @@ const PATRON_IMPACT_OPTIONS = [
     id: 'coffee-5',
     amount: 5,
     label: '$5 · Edge Compute Coffee',
-    detail: 'Covers ~400 stateless SymPy proof evaluations and helps keep Daily Mon–Sat rated rounds 100% Free Forever.',
+    detail: 'Covers ~400 stateless SymPy proof evaluations and helps keep Mon–Fri rated rounds & Saturday Championships 100% Free Forever.',
   },
   {
     id: 'domain-20',
@@ -198,7 +198,7 @@ export const PioneersPage: React.FC = () => {
                 </p>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Those earliest browser BigInt factorization tools established the core zero-server-burn philosophy
-                  that today keeps Daily Mon–Sat rated arenas, Sunday Mega, and World Cup qualifiers 100% Free Forever.
+                  that today keeps Mon–Thu isolated rounds, Friday Mixed Olympiad, Saturday Special Window Championships, and Periodic Sunday Mega qualifiers 100% Free Forever.
                 </p>
               </div>
             </div>
@@ -401,14 +401,14 @@ export const PioneersPage: React.FC = () => {
 
               {/* Full 40% / 20% / 40% Allocation Bar */}
               <div className="space-y-2">
-                <div className="grid grid-cols-10 gap-1.5 text-[11px] font-mono-tabular text-slate-300 text-center">
-                  <div className="col-span-4 rounded-lg border border-cyan-400/40 bg-cyan-400/15 py-2 px-2 text-cyan-200 font-semibold truncate">
+                <div className="grid grid-cols-1 sm:grid-cols-10 gap-2 text-[11px] font-mono-tabular text-slate-300 text-center">
+                  <div className="sm:col-span-4 rounded-lg border border-cyan-400/40 bg-cyan-400/15 py-2.5 px-3 text-cyan-200 font-semibold min-w-0">
                     40% Personal · Rayaan
                   </div>
-                  <div className="col-span-2 rounded-lg border border-amber-400/40 bg-amber-400/15 py-2 px-2 text-amber-200 font-semibold truncate">
+                  <div className="sm:col-span-2 rounded-lg border border-amber-400/40 bg-amber-400/15 py-2.5 px-3 text-amber-200 font-semibold min-w-0">
                     20% System &amp; Upgrade Reserve
                   </div>
-                  <div className="col-span-4 rounded-lg border border-violet-400/40 bg-violet-400/15 py-2 px-2 text-violet-200 font-semibold truncate">
+                  <div className="sm:col-span-4 rounded-lg border border-violet-400/40 bg-violet-400/15 py-2.5 px-3 text-violet-200 font-semibold min-w-0">
                     40% Personal · Jalees
                   </div>
                 </div>

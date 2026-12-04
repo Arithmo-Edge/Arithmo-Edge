@@ -63,9 +63,10 @@ export const PricingPage: React.FC = () => {
               </HeroReveal>
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-justify text-base sm:text-lg text-slate-300 leading-relaxed prose-measure">
-                  Every daily contest, Sunday Mega Arena, 1v1 Bullet Blitz, Virtual Gym ghost run, and Top 128 World
-                  Cup qualification is <span className="text-white font-semibold">100% Free Forever</span>. All paid
-                  subscriptions, Shadow Bot Gauntlet packs, and Token bundles clear exclusively via closed-loop{' '}
+                  Every Mon–Thu Codeforces-Div round, Friday Flagship Mixed Olympiad, Periodic Sunday Mega, 2–10p Arena
+                  Duel, Virtual Gym ghost run, and Top 128 World Cup qualification is{' '}
+                  <span className="text-white font-semibold">100% Free Forever</span>. All paid subscriptions, Shadow Bot
+                  Gauntlet packs, and Token bundles clear exclusively via closed-loop{' '}
                   <span className="text-cyan-300 font-semibold">Arithmo Wallet Credits</span> protected by a live
                   1-minute cancellation grace window.
                 </p>
@@ -162,9 +163,9 @@ export const PricingPage: React.FC = () => {
                   &plusmn;200 ELO band
                 </li>
                 <li>
-                  · <span className="text-white font-semibold">5</span> lifetime free 1v1 pool duels (&plusmn;100 ELO)
+                  · <span className="text-white font-semibold">5</span> lifetime free 2–10p Arena Duels (1–120m)
                 </li>
-                <li>· All Daily &amp; Sunday Mega Contests + Unlimited Solo Virtual Gym</li>
+                <li>· All Mon–Fri &amp; Periodic Sunday Mega Contests + Unlimited Solo Virtual Gym</li>
               </ul>
             </SpotlightCard>
 
@@ -185,14 +186,14 @@ export const PricingPage: React.FC = () => {
                   &plusmn;200 ELO band
                 </li>
                 <li>
-                  · <span className="text-white font-semibold">5</span> daily 1v1 Bullet Blitz challenges
+                  · <span className="text-white font-semibold">5</span> daily 2–10p Arena Duels (1–120m, +5..+50 pts)
                 </li>
                 <li>· 100% Ad-Free UI, 10 Virtual Gym runs &amp; 200 bookmark vault</li>
               </ul>
             </SpotlightCard>
 
             <SpotlightCard className="rounded-2xl p-6 space-y-3 border-violet-400/40">
-              <div className="text-xs font-mono-tabular text-violet-300">Plan 03 · Next 100 Handles FREE 3 Mo</div>
+              <div className="text-xs font-mono-tabular text-violet-300">Plan 03 · Pro 100 of 500 Wave</div>
               <h3 className="font-display text-xl font-bold text-white">Pro</h3>
               <div className="font-mono-tabular text-2xl font-bold text-violet-300">
                 <CountUpStat value={5.99} decimals={2} prefix="$" delayMs={400} />
@@ -207,13 +208,13 @@ export const PricingPage: React.FC = () => {
                   · <span className="text-violet-300 font-semibold">Shadow Bot Gauntlet:</span> 50/mo · max 3/day ·
                   Unbounded (0–3200+)
                 </li>
-                <li>· 20 daily 1v1 matches + Direct @handle Friend Challenges</li>
+                <li>· 20 daily 2–10p Arena Duels + 15-min Direct Rival Challenges</li>
                 <li>· Unlimited Virtual Gym, Private Rooms &amp; Smart Mistake Deck</li>
               </ul>
             </SpotlightCard>
 
             <SpotlightCard className="rounded-2xl p-6 space-y-3 border-amber-400/45">
-              <div className="text-xs font-mono-tabular text-amber-300">Plan 04 · First 50 Handles FREE 3 Mo</div>
+              <div className="text-xs font-mono-tabular text-amber-300">Plan 04 · First 50 of 500 Wave</div>
               <h3 className="font-display text-xl font-bold text-white">Singularity</h3>
               <div className="font-mono-tabular text-2xl font-bold text-amber-300">
                 <CountUpStat value={12.99} decimals={2} prefix="$" delayMs={600} />
@@ -228,7 +229,7 @@ export const PricingPage: React.FC = () => {
                   · <span className="text-amber-300 font-semibold">Shadow Bot Gauntlet:</span> 150/mo · no daily cap ·
                   max 2/hr · Unbounded
                 </li>
-                <li>· Unlimited 1v1 Duels &amp; Private Group Rooms</li>
+                <li>· Unlimited 2–10p Arena Duels (1–120m) &amp; Private Group Rooms</li>
                 <li>· Arithmo Forge Hosting (1500+ ELO) &amp; Priority Forensic Appeals</li>
               </ul>
             </SpotlightCard>
@@ -237,12 +238,13 @@ export const PricingPage: React.FC = () => {
           {/* Early-Bird Cohort Strip */}
           <div className="grid md:grid-cols-2 gap-4 text-xs">
             {GENESIS_EARLY_BIRD_PERKS.map((perk) => (
-              <div key={perk.title} className="rounded-xl border border-slate-800 bg-slate-950/80 p-4 space-y-1">
+              <div key={perk.title} className="rounded-xl border border-slate-800 bg-slate-950/80 p-4 space-y-1.5">
                 <div className="font-mono-tabular" style={{color: perk.accentColor}}>
                   {perk.badge}
                 </div>
                 <div className="font-display font-bold text-white text-sm">{perk.title}</div>
-                <div className="text-slate-400">{perk.allocation}</div>
+                <div className="text-cyan-300/90 font-mono-tabular text-[11px]">{perk.allocation}</div>
+                <p className="text-slate-400 leading-relaxed">{perk.detail}</p>
               </div>
             ))}
           </div>
@@ -390,7 +392,7 @@ export const PricingPage: React.FC = () => {
               <div className="font-display font-bold text-white">Duelist 5-Pack</div>
               <div className="text-lg font-mono-tabular text-emerald-300">$0.99 · 5 Tokens</div>
               <p className="ae-prose text-justify text-xs text-slate-400">
-                5 permanent tokens for 1v1 Bullet Blitz &amp; Direct Friend Challenges (@handle/Link).
+                5 permanent tokens for 2–10p Arena Duels (1–120m) &amp; 15-min Direct Rival Links (0 quota loss on expiry).
               </p>
             </SpotlightCard>
 
@@ -399,7 +401,7 @@ export const PricingPage: React.FC = () => {
               <div className="font-display font-bold text-white">24-Hour Unlimited Arena &amp; Room Pass</div>
               <div className="text-lg font-mono-tabular text-emerald-300">$1.99 · 24 Hours</div>
               <p className="ae-prose text-justify text-xs text-slate-400">
-                24 hours of UNLIMITED 1v1 duels + Private Virtual Gym Rooms (max 10 members).
+                24 hours of UNLIMITED 2–10p Arena Duels (1–120m) + Private Virtual Gym Rooms (max 10 members).
               </p>
             </SpotlightCard>
 
@@ -581,7 +583,7 @@ export const PricingPage: React.FC = () => {
               <div className="text-xs font-mono-tabular text-emerald-300">Verified Zero Pay-to-Win Firewall</div>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Subscriptions fund Gemini/Qwen-Math hybrid mentoring, Mistake Decks, and private training rooms—while
-                Daily Contests, Sunday Mega, and World Cup qualification always remain 100% Free Forever.
+                Mon–Thu Codeforces-Div rounds, Friday Flagships, Periodic Sunday Mega, and World Cup qualification always remain 100% Free Forever.
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Cryptographic role isolation ensures paid membership status never grants contest hints, rating shields,
