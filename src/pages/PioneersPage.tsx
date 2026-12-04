@@ -27,7 +27,7 @@ const GENESIS_EVOLUTION = [
   {
     era: 'Full Production Form',
     name: 'Arithmo-Edge (Olympiad Edge)',
-    desc: 'Global 5-Arena real-time ELO platform with 60 titles, 42 AI engines, QPRT-4 security, and custom .com launch in 2 months.',
+    desc: 'Global 5-Arena real-time ELO platform with 100 canonical ELO tiers across 20 tracks, 42 AI engines, QPRT-4 security, and custom .com launch in 2 months.',
     color: 'text-amber-300',
   },
 ];
@@ -319,7 +319,7 @@ export const PioneersPage: React.FC = () => {
                   </div>
                   <div className="text-slate-300">
                     Domain Authority:{' '}
-                    <span className="text-white">5 Core Arenas · 60 Titles · Golden Vault</span>
+                    <span className="text-white">5 Core Arenas · 100 ELO Tiers · Golden Vault</span>
                   </div>
                 </div>
                 <div className="rounded-xl overflow-hidden border border-violet-400/25 aspect-[16/10] max-h-[160px] w-full relative media-frame">

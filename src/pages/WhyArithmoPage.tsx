@@ -159,7 +159,7 @@ const STAKEHOLDERS: StakeholderSpec[] = [
       'V10.3 AI Smart Mistake Deck turning every contest miss into 7-day flashcards',
       'Early-Bird First 500 Wave: compete in ≥2 Rated contests (≥2 solves each) for Cohort Badges & Singularity/Pro grants',
     ],
-    ctaLabel: 'Explore 5 Arenas & 60 ELO Tiers',
+    ctaLabel: 'Explore 5 Arenas & 100 ELO Tiers',
     ctaHref: 'arenas-elo.html',
     accentColor: '#00F0FF',
   },
@@ -950,7 +950,7 @@ export const WhyArithmoPage: React.FC = () => {
                     <ArrowRight className="w-4 h-4" />
                   </a>
                   <a href="arenas-elo.html" className="btn-glass px-5 py-3 text-sm whitespace-nowrap shrink-0">
-                    04. 5 Arenas &amp; 60 ELO Tiers
+                    04. 5 Arenas &amp; 100 ELO Tiers
                   </a>
                 </div>
               </div>

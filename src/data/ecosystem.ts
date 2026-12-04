@@ -39,8 +39,8 @@ export const NAV_ROUTES: Array<{
   {
     num: '04',
     href: 'arenas-elo.html',
-    label: '04. 5 Arenas & 60 ELO Tiers',
-    shortLabel: '04. 5 Arenas & 60 ELO Tiers',
+    label: '04. 5 Arenas & 100 ELO Tiers',
+    shortLabel: '04. 5 Arenas & 100 ELO Tiers',
   },
   {
     num: '05',
@@ -414,7 +414,7 @@ export const PORTALS_14: PortalNode[] = [
     ],
     relatedDocPage: {
       href: 'arenas-elo.html',
-      label: 'Simulate Number Theory ELO & 60 Titles',
+      label: 'Simulate Number Theory ELO & 100 Tiers',
     },
   },
   {
@@ -2359,5 +2359,117 @@ export const DECIMAL_ROLLOUT_SERIES: RolloutSeriesBlock[] = [
     ],
   },
 ];
+
+export const RATING_TELEMETRY_HUB_URL = 'https://rayaantasnim.github.io/Rating-Telemetry/';
+
+export interface MacroTierEntry {
+  range: string;
+  title: string;
+  note?: string;
+  highlight?: boolean;
+}
+
+export const ALL_ROUNDER_TIERS: MacroTierEntry[] = [
+  {range: '0–599', title: 'Null-Set Neophyte'},
+  {range: '600–899', title: 'Axiomatic Postulant'},
+  {range: '900–1199', title: 'Lemma Synthesizer'},
+  {range: '1200–1499', title: 'Corollary Arbiter'},
+  {
+    range: '1500–1799',
+    title: 'Forge Conjecturist',
+    note: 'Unlocks 1500+ Arithmo Forge Problemsetting with 6 clean matches',
+    highlight: true,
+  },
+  {range: '1800–2099', title: 'Isomorphic Polymath'},
+  {range: '2100–2399', title: 'Hilbertian Architect'},
+  {range: '2400–2699', title: 'Gödelian Sovereign'},
+  {range: '2700–2999', title: 'Langlands Unifier'},
+  {
+    range: '3000+',
+    title: 'Absolute Continuum',
+    note: 'Pinnacle Unified Rank & Top 128 World Cup Seed',
+    highlight: true,
+  },
+];
+
+export const CHAMPIONSHIP_TIERS: MacroTierEntry[] = [
+  {range: 'Rounds 1–6', title: 'Stochastic Seed', note: '500 Invisible Backend Calibration Seed'},
+  {range: '0–399', title: 'Asymptotic Contender'},
+  {range: '400–699', title: 'Determinant Duelist'},
+  {range: '700–999', title: 'Eigenvalue Tactician'},
+  {range: '1000–1299', title: 'Invariant Laureate'},
+  {range: '1300–1599', title: 'Cauchy Vanguard'},
+  {range: '1600–1899', title: 'Fields Paragon'},
+  {range: '1900+', title: 'Omega Olympiad Apex', highlight: true},
+];
+
+export const CONTRIBUTION_TIERS: MacroTierEntry[] = [
+  {range: '0–24', title: 'Margin Annotator'},
+  {range: '25–74', title: 'KaTeX Formalist'},
+  {range: '75–149', title: 'Proof Exegete'},
+  {range: '150–299', title: 'Forge Problem-Smith'},
+  {range: '300–499', title: 'Bourbaki Chronicler'},
+  {range: '500–799', title: 'Principia Curator'},
+  {range: '800+', title: 'Alexandrian Fellow', highlight: true},
+];
+
+export interface HqMeritTierEntry {
+  range: string;
+  title: string;
+  perks: string;
+  scope: string;
+  highlight?: boolean;
+}
+
+export const HQ_MERIT_TIERS: HqMeritTierEntry[] = [
+  {
+    range: '100+ HQ ELO',
+    title: 'Core Sentinel',
+    perks: 'Free Plus ($2.99/mo value)',
+    scope: 'Live problemset QA & queue triage',
+  },
+  {
+    range: '300+ HQ ELO',
+    title: 'Problem Architect',
+    perks: 'Free Pro ($5.99/mo value)',
+    scope: 'Forge problem audit & SymPy validation',
+  },
+  {
+    range: '500+ HQ ELO',
+    title: 'Round Coordinator',
+    perks: 'Free Pro+ Priority Suite',
+    scope: 'Live contest ops & reserve hot-swap',
+  },
+  {
+    range: '750+ HQ ELO',
+    title: 'Chief Arbiter',
+    perks: 'Free Singularity ($12.99/mo) + HQ AI',
+    scope: 'Total + 1 Ratification & Supreme HQ AI',
+  },
+  {
+    range: '1000+ HQ ELO (Top 3 · Flag-Immune)',
+    title: 'Prime Sovereign',
+    perks: '100% Unlimited All Plans & Packs + HQ AI',
+    scope: 'Supreme Appeal Finality & HQ Accountability',
+    highlight: true,
+  },
+];
+
+export const ACADEMY_GROUP_DIVISIONS: MacroTierEntry[] = [
+  {range: '0–5,499', title: 'Division I — Rising Guild'},
+  {range: '5,500–8,999', title: 'Division II — Premier League'},
+  {range: '9,000+', title: 'Division III — Sovereign Citadel', highlight: true},
+];
+
+export const ACADEMY_MEMBER_TIERS: MacroTierEntry[] = [
+  {range: '0–99', title: 'Induction Cohort'},
+  {range: '100–249', title: 'Basis Vector'},
+  {range: '250–449', title: 'Orthogonal Pillar'},
+  {range: '450–699', title: 'Tensor Anchor'},
+  {range: '700–999', title: 'Topological Core'},
+  {range: '1000–1399', title: 'Galois Vanguard'},
+  {range: '1400+', title: 'Sovereign Prime', highlight: true},
+];
+
 
 

@@ -4,6 +4,7 @@ import {MEDIA} from '../assets/media';
 import heroMonumentImg from '../assets/images/hero_olympiad_monument_1795365454544.jpg';
 import {Arena3DStage} from '../components/Arena3DStage';
 import {FaqAccordion, GuestDuelWidget, SectionHeader} from '../components/CommercialPrimitives';
+import {MacroRankMatrix} from '../components/MacroRankMatrix';
 import {
   CountUpStat,
   CyberMediaFrame,
@@ -84,7 +85,7 @@ export const HomePage: React.FC = () => {
 
               <HeroReveal delay={0.14}>
                 <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 prose-measure leading-relaxed">
-                  Unifying 5 Core Mathematical Arenas, 60 meritocratic progression tiers, 2–10 player Arena Duels (1–120
+                  Unifying 5 Core Mathematical Arenas, 100 canonical ELO ranks &amp; divisions, 2–10 player Arena Duels (1–120
                   min), post-contest proof auditing, and 42 specialized AI engines inside a zero pay-to-win global
                   competition infrastructure calibrated by a 20-ELO system and QPRT-4 integrity guards.
                 </p>
@@ -145,9 +146,9 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="p-5 sm:p-6 space-y-1">
                 <div className="font-mono-tabular text-xl sm:text-2xl font-bold text-cyan-300">
-                  <CountUpStat value={60} suffix=" ELO Rank Tiers" delayMs={240} durationMs={950} />
+                  <CountUpStat value={100} suffix=" ELO Rank Tiers" delayMs={240} durationMs={950} />
                 </div>
-                <div className="text-xs text-slate-400">10 Core Ratings · Spark through Singularity Apex</div>
+                <div className="text-xs text-slate-400">60 Core Arena Titles + 40 Macro, Merit &amp; Academy Tiers across All 20 ELOs</div>
               </div>
               <div className="p-5 sm:p-6 space-y-1">
                 <div className="font-mono-tabular text-xl sm:text-2xl font-bold text-amber-300">
@@ -505,7 +506,7 @@ export const HomePage: React.FC = () => {
             }
             action={
               <a href="arenas-elo.html" className="btn-cyber px-4 py-2 text-xs whitespace-nowrap">
-                Open 60-Tier &amp; Bot Gauntlet Simulator &rarr;
+                Open 100-Tier &amp; Bot Gauntlet Simulator &rarr;
               </a>
             }
           />
@@ -609,6 +610,8 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
           </div>
+
+          <MacroRankMatrix className="mt-8" />
         </ScrollReveal>
       </section>
 
@@ -637,10 +640,10 @@ export const HomePage: React.FC = () => {
             </SpotlightCard>
             <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-violet-400">
-                <CountUpStat value={60} delayMs={220} />
+                <CountUpStat value={100} delayMs={220} />
               </div>
-              <div className="text-sm font-semibold text-white mt-1.5">ELO Rank Titles</div>
-              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">5 Core Arenas · 12 Tiers Each · (General + Expert) / 2</div>
+              <div className="text-sm font-semibold text-white mt-1.5">ELO Rank Tiers</div>
+              <div className="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">60 Core Arena Titles + 40 Macro, Merit &amp; Academy Tiers across All 20 ELOs</div>
             </SpotlightCard>
             <SpotlightCard className="rounded-xl p-6 min-w-0 leading-relaxed">
               <div className="font-mono-tabular text-2xl sm:text-3xl font-bold text-amber-400">
@@ -864,7 +867,7 @@ export const HomePage: React.FC = () => {
               {[
                 {href: 'why-arithmo.html', num: '02', title: 'Why Arithmo-Edge?', desc: 'Legacy vs. Arithmo matrix, ELO uniqueness & QPRT-4 fairness.'},
                 {href: 'architecture.html', num: '03', title: '14-Site Architecture', desc: '14 portals, Cloudflare Workers, & BigInt Miller-Rabin.'},
-                {href: 'arenas-elo.html', num: '04', title: '5 Arenas & 60 ELO Tiers', desc: '3-Button Contest Tab, 12 Shadow Bots & ELO simulator.'},
+                {href: 'arenas-elo.html', num: '04', title: '5 Arenas & 100 ELO Tiers', desc: '3-Button Contest Tab, 12 Shadow Bots & 100-Tier simulator.'},
                 {href: 'contests.html', num: '05', title: 'Contest Engine & Flaw Audit', desc: 'BdMO categories, 3-user quorum, 3-mode credits & World Cup.'},
                 {href: 'ai-core.html', num: '06', title: '42-Engine AI Core', desc: 'Gemini + Qwen-Math + SymPy & Zero-Copy Genome.'},
                 {href: 'security-qprt4.html', num: '07', title: 'QPRT-4 & Legal Shield', desc: 'Full-Screen App Lockdown, MBTS & 11-Flag Blackhole.'},
@@ -897,7 +900,7 @@ export const HomePage: React.FC = () => {
               alt="13-page Arithmo-Edge architecture, Olympiad arenas, and global showcase"
               kicker="Deep-Dive Flagship Showcase"
               title="Navigate Every Technical, Security & Commercial Blueprint"
-              summary="Jump directly into QPRT-4 forensic containment, the 60-Tier Shadow Bot Gauntlet simulator, closed-loop Wallet checkout, or the 20-year Holding Group roadmap."
+              summary="Jump directly into QPRT-4 forensic containment, the 100-Tier Shadow Bot Gauntlet simulator, closed-loop Wallet checkout, or the 20-year Holding Group roadmap."
               details={[
                 'Pages 02 through 13 document every constitutional rulebook—spanning the 10-point AoPS/MCQ comparison matrix, 14-site Arithmo-Core-SDK federation, 42 AI engines with semantic TokenMeter billing, and KYB Academy workspaces.',
                 'Inspect full 5-Tier Monotonic HQ governance rules, Patronage safeguards, and the V5.0–V11.0+ roadmap linking Olympiad Edge toward the Arithmo Database archive and 8 future discipline spin-offs.',

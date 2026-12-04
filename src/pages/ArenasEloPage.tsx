@@ -3,6 +3,7 @@ import {ShieldCheck, Swords} from 'lucide-react';
 import {MEDIA} from '../assets/media';
 import {Arena3DStage} from '../components/Arena3DStage';
 import {FaqAccordion, SectionHeader, ShadowBotGauntletWidget} from '../components/CommercialPrimitives';
+import {MacroRankMatrix} from '../components/MacroRankMatrix';
 import {
   CountUpStat,
   CyberMediaFrame,
@@ -93,7 +94,7 @@ export const ArenasEloPage: React.FC = () => {
                     Launch 3-Button Bot &amp; Duel Tab
                   </a>
                   <a href="#elo-simulator" className="btn-glass px-5 py-3 text-sm whitespace-nowrap">
-                    Open 60-Tier Badge Simulator
+                    Open 100-Tier Badge Simulator
                   </a>
                 </div>
               </HeroReveal>
@@ -136,9 +137,9 @@ export const ArenasEloPage: React.FC = () => {
               </div>
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300">
-                  <CountUpStat value={60} suffix=" Rank Titles" delayMs={440} />
+                  <CountUpStat value={100} suffix=" ELO Rank Tiers" delayMs={440} />
                 </div>
-                <div className="text-xs text-slate-400">12 Progression Tiers · Spark through Singularity</div>
+                <div className="text-xs text-slate-400">60 Core Arena Titles + 40 Macro, Merit &amp; Academy Tiers across All 20 ELOs</div>
               </div>
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-rose-300">
@@ -505,6 +506,8 @@ export const ArenasEloPage: React.FC = () => {
               reverse
             />
           </div>
+
+          <MacroRankMatrix className="mt-8" />
         </ScrollReveal>
       </section>
 

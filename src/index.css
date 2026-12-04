@@ -1828,3 +1828,9 @@ div:has(> [data-sbg-arena]) {
   line-height: 1.5;
   color: #cbd5e1;
 }
+
+@media (max-width: 768px) {
+  .ae-macro-tier-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

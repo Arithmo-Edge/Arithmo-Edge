@@ -4136,6 +4136,46 @@ function initTechTooltips() {
   }
 }
 
+function initMacroRankMatrix() {
+  const roots = document.querySelectorAll("[data-macro-matrix-root]");
+  if (!roots.length) return;
+
+  roots.forEach((root) => {
+    if (root.dataset.macroInit === "1") return;
+    root.dataset.macroInit = "1";
+
+    const tabs = root.querySelectorAll("[data-macro-tab]");
+    const panels = root.querySelectorAll("[data-macro-panel]");
+    if (!tabs.length || !panels.length) return;
+
+    const ACTIVE_TAB_CLS =
+      "px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-medium whitespace-nowrap shrink-0 transition-all bg-slate-900 text-white border-cyan-400 shadow-[0_0_24px_rgba(0,240,255,0.16)]";
+    const INACTIVE_TAB_CLS =
+      "px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-medium whitespace-nowrap shrink-0 transition-all bg-slate-950/70 text-slate-300 border-slate-800 hover:border-slate-600 hover:text-white";
+
+    function selectTab(key) {
+      tabs.forEach((tab) => {
+        const isActive = tab.getAttribute("data-macro-tab") === key;
+        tab.setAttribute("aria-selected", isActive ? "true" : "false");
+        tab.className = isActive ? ACTIVE_TAB_CLS : INACTIVE_TAB_CLS;
+      });
+      panels.forEach((panel) => {
+        const isMatch = panel.getAttribute("data-macro-panel") === key;
+        panel.classList.toggle("hidden", !isMatch);
+      });
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const key = tab.getAttribute("data-macro-tab");
+        if (key) selectTab(key);
+      });
+    });
+
+    selectTab("allrounder");
+  });
+}
+
 /* 28. Master Boot & Lifecycle Orchestration */
 function bootArithmoEdge() {
   const tasks = [
@@ -4151,6 +4191,7 @@ function bootArithmoEdge() {
     initArena3DStage,
     initGuestDuel,
     initHomeInteractiveControls,
+    initMacroRankMatrix,
     initEloExplorer,
     initShadowBotGauntlet,
     initContestSimulators,

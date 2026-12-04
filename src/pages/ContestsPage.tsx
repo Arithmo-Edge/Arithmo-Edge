@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {CalendarClock, Clock3, Layers, Lock, ShieldAlert, Zap} from 'lucide-react';
 import {MEDIA} from '../assets/media';
 import {DynamicCreditsPreview, FaqAccordion, SectionHeader} from '../components/CommercialPrimitives';
+import {ChampionshipTiersBlock} from '../components/MacroRankMatrix';
 import {
   CountUpStat,
   CyberMediaFrame,
@@ -1325,6 +1326,8 @@ export const ContestsPage: React.FC = () => {
               <FaqAccordion items={CONTEST_FAQS} accentClass="text-amber-300" />
             </div>
           </div>
+
+          <ChampionshipTiersBlock />
         </ScrollReveal>
       </section>
     </>

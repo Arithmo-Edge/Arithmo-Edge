@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {MEDIA} from '../assets/media';
 import {FaqAccordion, SectionHeader} from '../components/CommercialPrimitives';
 import {GoldenVaultInspector} from '../components/GoldenVaultInspector';
+import {ContributionTiersBlock} from '../components/MacroRankMatrix';
 import {CountUpStat, CyberMediaFrame, HeroReveal, ResilientImage, ScrollReveal, SpotlightCard} from '../components/MotionPrimitives';
 import {WebGLHeroCanvas} from '../components/WebGLHeroCanvas';
 
@@ -199,6 +200,8 @@ export const SocialsForgePage: React.FC = () => {
               </div>
             </div>
           </div>
+
+          <ContributionTiersBlock />
         </ScrollReveal>
       </section>
 

@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {Building2, CheckCircle2, FileCheck2} from 'lucide-react';
 import {MEDIA} from '../assets/media';
 import {FaqAccordion, SectionHeader} from '../components/CommercialPrimitives';
+import {AcademyTiersBlock} from '../components/MacroRankMatrix';
 import {
   CountUpStat,
   CyberMediaFrame,
@@ -759,6 +760,8 @@ export const AcademiesPage: React.FC = () => {
               </div>
             </div>
           </div>
+
+          <AcademyTiersBlock />
         </ScrollReveal>
       </section>
 
