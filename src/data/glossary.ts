@@ -33,7 +33,7 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'ELO Rating System',
     category: '20-ELO Meritocratic Telemetry · 0–3200+',
     definition:
-      'A dynamic competitive skill rating updated after official contests and 2–10p Arena Duels. Arithmo-Edge operates a 20-ELO System: 10 isolated Core Arena ELOs, 5 Arena Averages, Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and Dual-Layer Academy ELO.',
+      'A dynamic competitive skill rating updated after official contests and 2–10p Arena Duels. Arithmo-Edge operates a 20-ELO System: 10 isolated Core Arena ELOs, 5 Weighted Arena ELOs (0.70 × Expert + 0.30 × General), Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and Dual-Layer Academy ELO.',
     accentColor: '#00F0FF',
   },
   'QPRT-4': {

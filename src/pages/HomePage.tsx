@@ -573,7 +573,7 @@ export const HomePage: React.FC = () => {
 
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-mono-tabular text-slate-400 mb-3">
-                  <span>Complete 12-Tier Canonical Rank Progression (Average ELO = [General + Expert] / 2)</span>
+                  <span>Complete 12-Tier Canonical Rank Progression (Weighted Arena ELO = (0.70 &times; Expert) + (0.30 &times; General))</span>
                   <span className="text-[11px] text-slate-400">Zero-Fragmentation Tag Shield Active</span>
                 </div>
                 <div data-ha-ranks="" className="grid sm:grid-cols-2 gap-2 text-xs font-mono-tabular">

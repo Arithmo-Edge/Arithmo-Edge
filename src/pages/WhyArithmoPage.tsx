@@ -44,9 +44,9 @@ const COMPARISON_MATRIX: ComparisonRow[] = [
     dimension: '01 · Real-Time ELO Rating',
     category: 'elo',
     legacy: 'None — unrated forum threads or flat point tallies',
-    arithmo: '10 Core ELOs + 60 Rank Tiers ((General + Expert) / 2)',
+    arithmo: '10 Core ELOs + 60 Rank Tiers (70% Expert + 30% General)',
     edgeReason:
-      'Every arena runs independent General (velocity) & Expert (proof) ELOs across 12 titles per arena, syncing live across all 14 portals.',
+      'Every arena runs independent General (30% velocity) & Expert (70% proof) ELOs combined via Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) across 12 titles per arena, capping pure 0-Expert speed-grinders at 900 ELO (Tier 03 Scout) and syncing live across all 14 portals.',
   },
   {
     id: 'duels-bots',
@@ -327,7 +327,7 @@ export const WhyArithmoPage: React.FC = () => {
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300">
                   <CountUpStat value={60} suffix=" ELO Rank Titles" delayMs={220} />
                 </div>
-                <div className="text-xs text-slate-400">10 Core Arena ELOs · (General + Expert) / 2</div>
+                <div className="text-xs text-slate-400">10 Core Arena ELOs · 70% Expert + 30% General</div>
               </div>
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-violet-300">
@@ -470,7 +470,7 @@ export const WhyArithmoPage: React.FC = () => {
           <SectionHeader
             kicker="03 · Uniqueness Pillar #1 · Subsites #1–#5"
             title="Real-Time ELO Progression &amp; 12-Persona Shadow Bot Gauntlet"
-            subtitle="Students stick with Olympiad math when every solved lemma advances transparent General, Expert, and average-based Rank Tiers—paired with configurable 2–10p Arena Duels and calibrated sparring bots."
+            subtitle="Students stick with Olympiad math when every solved lemma advances transparent General (30%), Expert (70%), and Olympiad-weighted Rank Tiers—paired with configurable 2–10p Arena Duels and calibrated sparring bots."
             action={
               <a href="arenas-elo.html" className="btn-cyber px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Simulate 60 Ranks &amp; Bot Slider →
@@ -487,10 +487,10 @@ export const WhyArithmoPage: React.FC = () => {
                   <Swords className="w-4 h-4" />
                   <span>5 Core Arenas · 20-ELO System · 2–10p Duels</span>
                 </div>
-                <h3 className="font-display text-xl font-bold text-white">Isolated General + Expert ELO Engine</h3>
+                <h3 className="font-display text-xl font-bold text-white">70/30 Olympiad-Weighted General + Expert ELO Engine</h3>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Each of the 5 Core Arenas (<span className="text-white font-medium">Number Theory, Algebra, Geometry, Combinatorics &amp; Permutation, Mixed Mathematical Olympiad</span>) maintains separate General (velocity) &amp; Expert (proof) tracks, combining via{' '}
-                  <code className="font-mono-tabular text-cyan-300">(General + Expert) / 2</code> for 12 titles per arena (60 total).
+                  <code className="font-mono-tabular text-cyan-300">Weighted Arena ELO = (0.70 &times; Expert) + (0.30 &times; General)</code> for 12 titles per arena (60 total)—capping pure speed-grinders (0 Expert, 3000 General) at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel privileges.
                 </p>
                 <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-mono-tabular text-center">
                   {Object.values(ARENA_CATALOG).map((arena, idx) => (

@@ -305,7 +305,7 @@ export const PORTALS_14: PortalNode[] = [
     accentColor: '#00F0FF',
     themeLabel: '#00F0FF Electric Cyan (Obsidian Core)',
     schedule: '24/7 Global Hub · Live Countdown & Round Dispatch',
-    eloTracks: '20-ELO System: 10 Core + 5 Composite + All-Rounder + Championship + Contribution + HQ + Academy ELO',
+    eloTracks: '20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder + Championship + Contribution + HQ + Academy ELO',
     aiSecurityStack: 'WalletLedger, TokenMeter, ComplianceGuard AI, Read-Shield Edge Cache',
     sdkSyncHooks: [
       'Firebase Gmail SSO session hydration & permanent @handle tombstone registry',
@@ -364,7 +364,7 @@ export const PORTALS_14: PortalNode[] = [
     titleHeader: 'Subsite #1: Number Theory Arena',
     desc: 'Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Houses isolated General ELO and Expert ELO tracks, 2–10 player Arena Duels, 12 canonical titles, and hidden topic tags during rated rounds.',
     architectureIntro:
-      'Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO (Mon–Thu Codeforces-Div rounds with +30s increment & T+3h settlement) while formal LaTeX proof rounds update Expert ELO (5-Min Contract, 2–5 subs/Q, T+12h settlement)—combining via (General + Expert) / 2 strictly for visual badge progression across 12 canonical titles.',
+      'Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO (Mon–Thu Codeforces-Div rounds with +30s increment & T+3h settlement) while formal LaTeX proof rounds update Expert ELO (5-Min Contract, 2–5 subs/Q, T+12h settlement)—combining via Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) for badge progression across 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.',
     access: 'Fixed #00F0FF Electric Cyan · Guest Unrated (0 ELO) / @handle Rated',
     accentColor: '#00F0FF',
     themeLabel: '#00F0FF Electric Cyan (Locked Arena Theme)',
@@ -761,14 +761,14 @@ export const PORTALS_14: PortalNode[] = [
     fullUrl: 'https://arithmo-edge.github.io/standings/',
     title: 'Subsite #7: Standings Portal',
     titleHeader: 'Subsite #7: Standings Portal',
-    desc: 'Public without login. Renders the complete 20-ELO System (10 Core General/Expert + 5 Arena Composites + All-Rounder + Championship ELO + Contribution + HQ + 20th Dual-Layer Academy ELO), 3 Academy Divisions, 👑 Sovereign Council, and Wall of Patrons.',
+    desc: 'Public without login. Renders the complete 20-ELO System (10 Core General/Expert + 5 Weighted Arena ELOs [70% Expert + 30% General] + All-Rounder + Championship ELO + Contribution + HQ + 20th Dual-Layer Academy ELO), 3 Academy Divisions, 👑 Sovereign Council, and Wall of Patrons.',
     architectureIntro:
       'Standings Portal is the public transparency engine of Arithmo-Edge—100% readable without creating an account. Using the Read-Shield Snapshot Pattern via Cloudflare Workers, it compiles all 20 ELO tracks into static edge JSON snapshots that cut Firestore reads by 98%, while surfacing Country/Org/Academy filters, Championship ELO (+35% All-Rounder bonus), Dual-Layer Academy Standings across 3 upper-capped divisions, and the immutable ☕ Wall of Patrons ledger.',
     access: '100% Public Without Login · 20-ELO System Live Leaderboards',
     accentColor: '#22D3EE',
     themeLabel: '#22D3EE Telemetry Cyan',
     schedule: 'Live Contest Tick + Read-Shield Edge Snapshot Refresh',
-    eloTracks: '20-ELO System: 10 Core + 5 Composite + All-Rounder + Championship + Contribution + HQ + Academy ELO',
+    eloTracks: '20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder + Championship + Contribution + HQ + Academy ELO',
     aiSecurityStack: 'Read-Shield Edge Snapshotter, MBTS Pending Lock, BanAudit Rollback Sync',
     sdkSyncHooks: [
       'Serves static Read-Shield JSON snapshots for 98% Firestore free-tier read reduction',
@@ -777,17 +777,17 @@ export const PORTALS_14: PortalNode[] = [
       'Reflects Dual-Layer Academy ELO (Group + Member) across 3 upper-capped divisions',
     ],
     keyCapabilities: [
-      '20-ELO System: 10 Core + 5 Composite + All-Rounder + Championship + Contribution + HQ + Academy ELO',
+      '20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder + Championship + Contribution + HQ + Academy ELO',
       '3 Academy Divisions (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited)',
       'Dedicated 👑 Honorary Prime Sovereign Council (@handle | HQ ELO | Honorary Title)',
       'Permanent ☕ Wall of Patrons ledger proving Zero ELO Advantage for donors',
     ],
     subsystems: [
       {
-        name: '10 Core + Composite + All-Rounder Boards',
-        scope: '20-ELO Telemetry · +35% Championship Bonus',
+        name: '10 Core + 5 Weighted Arena + All-Rounder Boards',
+        scope: '20-ELO Telemetry · 70% Expert / 30% General',
         detail:
-          'Separates General speed from Expert proof ratings across all 5 arenas while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings.',
+          'Separates General velocity (30% weight) from Expert proof ratings (70% weight) across 5 Weighted Arena ELOs while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings.',
       },
       {
         name: 'Dual-Layer Academy Rankings',

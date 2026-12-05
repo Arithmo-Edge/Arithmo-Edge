@@ -1003,7 +1003,7 @@ const PORTALS_14 = [
     fullUrl: "https://arithmo-edge.github.io/number-theory/",
     titleHeader: "Subsite #1: Number Theory Arena",
     desc: "Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Houses isolated General ELO and Expert ELO tracks, 12 canonical titles from Foundry Initiate to Arithmetic Singularity, and hidden topic tags during rated rounds.",
-    architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO while formal LaTeX proof rounds update Expert ELO—combining via (General + Expert) / 2 strictly for visual badge progression across 12 canonical titles.",
+    architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO while formal LaTeX proof rounds update Expert ELO—combining via Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) for badge progression across 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.",
     access: "Fixed #00F0FF Electric Cyan · Guest Unrated (0 ELO) / @handle Rated",
     accentColor: "#00F0FF",
     themeLabel: "#00F0FF Electric Cyan (Locked Arena Theme)",
@@ -1270,13 +1270,13 @@ const PORTALS_14 = [
     displayUrl: "arithmo-edge.github.io/standings/",
     fullUrl: "https://arithmo-edge.github.io/standings/",
     titleHeader: "Subsite #7: Standings Portal",
-    desc: "Public without login. Renders the complete 20-ELO System (10 Core Arena ELOs, 5 Averages, Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, Dual-Layer Academy ELO), Country/Org/Academy filters, ★ My Friends, Sovereign Council & Patrons.",
+    desc: "Public without login. Renders the complete 20-ELO System (10 Core Arena ELOs, 5 Weighted Arena ELOs [70% Expert + 30% General], Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, Dual-Layer Academy ELO), Country/Org/Academy filters, ★ My Friends, Sovereign Council & Patrons.",
     architectureIntro: "Standings Portal is the public transparency engine of Arithmo-Edge—100% readable without creating an account. Using the Read-Shield Snapshot Pattern via Cloudflare Workers, it compiles all 20 ELO leaderboards into static edge JSON snapshots that cut Firestore reads by 98%, while surfacing Country/Org/Academy breakdowns, ★ My Friends watchlists, the Sovereign Council, and the immutable Wall of Patrons.",
     access: "100% Public Without Login · Full 20-ELO Real-Time Leaderboards",
     accentColor: "#22D3EE",
     themeLabel: "#22D3EE Telemetry Cyan",
     schedule: "Live Contest Tick + Read-Shield Edge Snapshot Refresh",
-    eloTracks: "20-ELO Matrix: 10 Arena + 5 Avg + All-Rounder + Championship + Contrib + HQ + Dual Academy",
+    eloTracks: "20-ELO Matrix: 10 Arena + 5 Weighted (70/30) + All-Rounder + Championship + Contrib + HQ + Dual Academy",
     aiSecurityStack: "Read-Shield Edge Snapshotter, MBTS Pending Lock, BanAudit Rollback Sync",
     sdkSyncHooks: [
       "Serves static Read-Shield JSON snapshots for 98% Firestore free-tier read reduction",
@@ -1285,13 +1285,13 @@ const PORTALS_14 = [
       "Reflects gradual T+30m–T+3h General and T+12h Expert / 12h Supreme Appeal settlements",
     ],
     keyCapabilities: [
-      "Complete 20-ELO System across General, Expert, Averages, Championship, Contribution, HQ & Academy",
+      "Complete 20-ELO System across General, Expert, 5 Weighted Arena ELOs (70/30), Championship, Contribution, HQ & Academy",
       "Instant Country, Organization, Academy Division & ★ My Friends filter matrices",
       "Dedicated 👑 Honorary Prime Sovereign Council (@handle | HQ ELO | Honorary Title)",
       "Permanent ☕ Wall of Patrons ledger proving Zero ELO Advantage for donors",
     ],
     subsystems: [
-      { name: "10 Arena + 5 Avg + All-Rounder", scope: "20-ELO Telemetry Matrix", detail: "Tracks General & Expert splits, 5 arena averages, Overall All-Rounder composite (+35% Championship + 50% Member Academy), and Championship ELO." },
+      { name: "10 Arena + 5 Weighted + All-Rounder", scope: "20-ELO Telemetry Matrix", detail: "Tracks General (30%) & Expert (70%) splits, 5 Weighted Arena ELOs = (0.70 × Expert) + (0.30 × General), Overall All-Rounder composite (+35% Championship + 50% Member Academy), and Championship ELO." },
       { name: "Dual-Layer Academy ELO", scope: "Group + Member Across 3 Divisions", detail: "Separates Group Academy ELO (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) and Member Academy ELO (50% All-Rounder, 10% Contrib)." },
       { name: "HQ & Contribution Boards", scope: "Strict Positional Chronology", detail: "Publishes Contribution ELO (Blogs +5, Guidebooks +2, 10% Academy Member) alongside the monotonic HQ ELO Ladder." },
       { name: "T+3h & T+12h Settlement Gate", scope: "Answer-Key & Supreme Appeals", detail: "Gradually updates General ELO across T+30m–T+3h and finalizes Expert stands at T+12h after 6h Room Hacking + 6h grading." },
@@ -2490,6 +2490,7 @@ function initEloExplorer() {
   const genVal = document.getElementById("sim-gen-val");
   const expVal = document.getElementById("sim-exp-val");
   const avgVal = document.getElementById("sim-avg-val");
+  const breakdownOut = document.getElementById("sim-formula-breakdown");
   const titleOut = document.getElementById("sim-rank-title");
   const arenaOut = document.getElementById("sim-arena-name");
   const subsiteOut = document.getElementById("sim-arena-subsite");
@@ -2522,29 +2523,34 @@ function initEloExplorer() {
     const arena = ARENA_CATALOG[activeArena] || ARENA_CATALOG.nt;
     const g = Number(genSlider?.value || 1500);
     const e = Number(expSlider?.value || 1700);
-    const avg = Math.round((g + e) / 2);
+    const weightedElo = Math.round((0.7 * e) + (0.3 * g));
+    const expPart = Math.round(0.7 * e);
+    const genPart = Math.round(0.3 * g);
 
     if (genVal) genVal.textContent = String(g);
     if (expVal) expVal.textContent = String(e);
-    if (avgVal) avgVal.textContent = String(avg);
+    if (avgVal) avgVal.textContent = String(weightedElo);
+    if (breakdownOut) {
+      breakdownOut.innerHTML = `<span>70% Expert + 30% General</span><span class="text-cyan-300">0.70 &times; ${e} (${expPart}) + 0.30 &times; ${g} (${genPart}) = ${weightedElo}</span>`;
+    }
     if (arenaOut) arenaOut.textContent = arena.name;
     if (subsiteOut) subsiteOut.textContent = arena.subsite;
 
-    const match = arena.titles.find((t) => avg >= t.min && avg <= t.max) || arena.titles[0];
+    const match = arena.titles.find((t) => weightedElo >= t.min && weightedElo <= t.max) || arena.titles[0];
     if (titleOut) { titleOut.textContent = match.title; titleOut.style.color = arena.color; }
     if (badgeBox) { badgeBox.style.borderColor = `${arena.color}66`; badgeBox.style.boxShadow = `0 0 36px ${arena.color}1F`; }
     if (unlocksOut) {
       const perks = [];
-      if (avg >= 1500) perks.push("Arithmo Forge Problemsetting Eligible (requires 6 clean matches)");
-      if (avg >= 2000) perks.push("2000+ Expert Q&A & Grandmaster Peer Review Eligible (Expert Segments 1–2)");
-      if (avg < 1500) perks.push("Eligible for Mon–Fri Rated Contests, 2–10p Arena Duels (1–120m), and Virtual Gym");
+      if (weightedElo >= 1500) perks.push("Arithmo Forge Problemsetting Eligible (requires 6 clean matches)");
+      if (weightedElo >= 2000) perks.push("2000+ Expert Q&A & Grandmaster Peer Review Eligible (Expert Segments 1–2)");
+      if (weightedElo < 1500) perks.push("Eligible for Mon–Fri Rated Contests, 2–10p Arena Duels (1–120m), and Virtual Gym");
       unlocksOut.textContent = perks.join(" · ");
     }
     if (ladderBody) {
       ladderBody.querySelectorAll("[data-tier-min]").forEach((row) => {
         const min = Number(row.getAttribute("data-tier-min"));
         const max = Number(row.getAttribute("data-tier-max"));
-        const isCurrent = avg >= min && avg <= max;
+        const isCurrent = weightedElo >= min && weightedElo <= max;
         row.style.borderColor = isCurrent ? arena.color : "rgba(30, 41, 59, 0.7)";
         row.style.backgroundColor = isCurrent ? `${arena.color}18` : "rgba(2, 6, 23, 0.45)";
       });

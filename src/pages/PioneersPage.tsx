@@ -344,7 +344,7 @@ export const PioneersPage: React.FC = () => {
                 </p>
                 <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                   His competition design guarantees authentic IMO and BdMO proof standards across Expert Segments 1–4,
-                  clean post-contest Find the Flaw hacking rules, and unbiased Overall All-Rounder averaging across all
+                  clean post-contest Find the Flaw hacking rules, and unbiased 70/30 Expert-weighted Overall All-Rounder aggregation across all
                   five fundamental mathematical disciplines.
                 </p>
                 <div className="grid sm:grid-cols-3 gap-3 text-xs pt-2">

@@ -574,7 +574,7 @@ export const PortalExplorer14: React.FC<PortalExplorer14Props> = ({
                   <div className="space-y-2.5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="text-xs font-mono-tabular text-cyan-300">
-                        Complete 12-Tier Rank Progression · (General + Expert) / 2
+                        Complete 12-Tier Rank Progression · Weighted Arena ELO = (0.70 × Expert) + (0.30 × General)
                       </div>
                       <span className="text-[11px] text-slate-400">
                         1500+ Forge · 2000+ Expert Q&amp;A &amp; Peer Review

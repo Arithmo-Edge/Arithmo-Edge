@@ -43,16 +43,18 @@ export const ArenasEloPage: React.FC = () => {
   const [expElo, setExpElo] = useState<number>(1700);
 
   const arena = ARENA_CATALOG[selectedArenaKey];
-  const avg = Math.round((genElo + expElo) / 2);
+  const weightedElo = Math.round((0.7 * expElo) + (0.3 * genElo));
+  const expertContribution = Math.round(0.7 * expElo);
+  const generalContribution = Math.round(0.3 * genElo);
   const matchedTier =
-    arena.titles.find((t) => avg >= t.min && avg <= t.max) ?? arena.titles[arena.titles.length - 1];
+    arena.titles.find((t) => weightedElo >= t.min && weightedElo <= t.max) ?? arena.titles[arena.titles.length - 1];
 
   const unlockNotice =
-    avg >= 2000
+    weightedElo >= 2000
       ? 'Unlocked: Grandmaster Peer Review (Expert Segments 1 & 2) + 2000+ Expert Q&A + Arithmo Forge Problemsetting + HQ Consideration'
-      : avg >= 1500
+      : weightedElo >= 1500
         ? 'Unlocked: Arithmo Forge Problemsetting Eligible (requires 6 clean matches at this rating)'
-        : 'Training Band: Earn 1500+ ELO & 6 clean matches to unlock Arithmo Forge problemsetting';
+        : 'Training Band: Earn 1500+ Weighted Arena ELO & 6 clean matches to unlock Arithmo Forge problemsetting';
 
   return (
     <>
@@ -82,7 +84,7 @@ export const ArenasEloPage: React.FC = () => {
                   <TechTooltip term="Strict No-Mixed ELO Policy">20-ELO System</TechTooltip>: every contender tracks{' '}
                   <span className="text-white font-semibold">10 isolated Core Arena ELOs</span> (
                   <TechTooltip term="General ELO">General</TechTooltip> &amp;{' '}
-                  <TechTooltip term="Expert ELO">Expert</TechTooltip> across 5 arenas), 5 Arena Averages, Overall
+                  <TechTooltip term="Expert ELO">Expert</TechTooltip> across 5 arenas), 5 Weighted Arena ELOs (70% Expert + 30% General), Overall
                   All-Rounder, Championship ELO, Contribution ELO, HQ ELO, plus our 20th track:{' '}
                   <span className="text-cyan-300 font-semibold">Dual-Layer Academy ELO</span> alongside{' '}
                   <TechTooltip term="Shadow Bot Gauntlet">2–10p Duels &amp; Bot Gauntlets</TechTooltip>.
@@ -112,7 +114,7 @@ export const ArenasEloPage: React.FC = () => {
                   <div className="absolute bottom-0 inset-x-0 p-6">
                     <div className="text-xs text-rose-300 font-mono-tabular">Subsites #1–#5 Own 2–10p Duel &amp; Bot Zones</div>
                     <p className="ae-prose text-justify text-sm text-slate-200 mt-1.5 leading-relaxed">
-                      10 Core Arena ELOs + 5 Averages pair with Overall All-Rounder (+35% Championship &amp; +50%
+                      10 Core Arena ELOs + 5 Weighted Arena ELOs (70% Expert + 30% General) pair with Overall All-Rounder (+35% Championship &amp; +50%
                       Member Academy ELO), Contribution (+10% Academy), HQ ELO, and Dual-Layer Academy ELO.
                     </p>
                   </div>
@@ -303,41 +305,48 @@ export const ArenasEloPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 5: Average-Based 12-Tier Rank Formula */}
+      {/* Section 5: 70/30 Olympiad-Weighted 12-Tier Rank Formula */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-14 border-b border-slate-800/60">
         <ScrollReveal>
           <div className="grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <p className="text-xs text-cyan-300 font-medium">05 · Average-Based 12-Tier Rank Formula</p>
+              <p className="text-xs text-cyan-300 font-medium">05 · 70/30 Olympiad-Weighted 12-Tier Rank Formula</p>
               <h2 className="section-title-fluid font-display font-bold text-white">
-                Balancing Speed Computation &amp; Olympiad Proof Rigor
+                Prioritizing Olympiad Proof Rigor Over Pure Speed
               </h2>
               <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 leading-relaxed">
-                While <TechTooltip term="General ELO">General ELO</TechTooltip> and{' '}
-                <TechTooltip term="Expert ELO">Expert ELO</TechTooltip> update independently on separate leaderboards on
-                Subsite #7, your visible <span className="text-white font-semibold">12-Tier Rank Badge</span> in any
-                arena is dynamically resolved from their exact arithmetic midpoint.
+                While <TechTooltip term="General ELO">General ELO</TechTooltip> (Arithmetic Velocity Track) and{' '}
+                <TechTooltip term="Expert ELO">Expert ELO</TechTooltip> (Olympiad Proof Track) update independently on
+                separate leaderboards on Subsite #7, your visible{' '}
+                <span className="text-white font-semibold">12-Tier Rank Badge</span> in any arena is dynamically
+                resolved via an Olympiad-prioritized 70/30 weighting:{' '}
+                <code className="font-mono-tabular text-cyan-300">Weighted Arena ELO = (0.70 × Expert) + (0.30 × General)</code>.
               </p>
               <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 leading-relaxed">
                 General rounds test numerical velocity via single-problem sequences, a Touch Numpad, and a Second-Chance
                 Overtime Loop, while Expert rounds evaluate formal LaTeX and GeoGebra proofs across Segments 1–4 under{' '}
                 <TechTooltip term="ProofGrader AI">ProofGrader AI</TechTooltip>,{' '}
-                <TechTooltip term="SymPy">SymPy</TechTooltip> checks, and 2000+ Sentinel Peer Review. Because both
-                ratings weigh equally in the average, speed alone cannot mask weak deduction—and proof-only specialists
-                sharpen tactical fluency.
+                <TechTooltip term="SymPy">SymPy</TechTooltip> checks, and 2000+ Sentinel Peer Review. Weighting{' '}
+                <strong className="text-white">Expert ELO at 70%</strong> and{' '}
+                <strong className="text-white">General ELO at 30%</strong> enforces deductive proof rigor—capping pure
+                speed-grinders (<span className="font-mono-tabular text-slate-200">0 Expert ELO, 3000 General ELO</span>)
+                at <span className="font-mono-tabular text-cyan-300">900 ELO (Tier 03 Scout)</span>.
               </p>
               <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 leading-relaxed">
-                Crossing averaged milestone thresholds unlocks permanent ecosystem authorities: 1500+ ELO (plus 6 clean
-                matches) unlocks Arithmo Forge problemsetting, 2000+ Sentinel tier unlocks Grandmaster Peer Review and
-                Expert Q&amp;A privileges, and 3000+ signifies Singularity mastery.
+                Because a pure speed-grinder cannot reach Tier 05+, crossing weighted milestone thresholds protects
+                permanent ecosystem authorities: 1500+ Weighted Arena ELO (plus 6 clean matches) unlocks Arithmo Forge
+                problem authoring, 2000+ Sentinel tier unlocks Grandmaster Peer Review and Expert Q&amp;A privileges, and
+                3000+ signifies Singularity mastery.
               </p>
             </div>
             <div className="lg:col-span-5 glass-panel rounded-2xl p-6 border border-cyan-400/35 text-center space-y-2.5">
-              <div className="text-xs text-slate-400">Canonical Rank Formula</div>
-              <div className="font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300">
-                Arena Rank ELO = (General ELO + Expert ELO) / 2
+              <div className="text-xs text-slate-400">Canonical Weighted Rank Formula</div>
+              <div className="font-mono-tabular text-base sm:text-lg font-bold text-cyan-300">
+                Arena Rank ELO = (0.70 &times; Expert ELO) + (0.30 &times; General ELO)
               </div>
-              <div className="text-xs text-slate-400">Evaluated identically across all 5 arenas (0–3200 scale)</div>
+              <div className="text-xs text-slate-400">
+                70% Expert Proof + 30% General Velocity · Zero Division by 2 (0–3200 scale)
+              </div>
               <div className="rounded-xl overflow-hidden aspect-[16/10] max-h-[190px] w-full relative media-frame mt-3">
                 <ResilientImage
                   src={MEDIA.arenasFormula}
@@ -396,7 +405,7 @@ export const ArenasEloPage: React.FC = () => {
                   <div>
                     <div className="flex items-center justify-between text-sm mb-2">
                       <label htmlFor="sim-gen-elo" className="text-slate-200 font-medium">
-                        General ELO
+                        General ELO <span className="text-xs font-mono-tabular text-cyan-300/90">(30% Weight · Velocity)</span>
                       </label>
                       <span id="sim-gen-val" className="font-mono-tabular font-bold text-cyan-300">{genElo}</span>
                     </div>
@@ -414,7 +423,7 @@ export const ArenasEloPage: React.FC = () => {
                   <div>
                     <div className="flex items-center justify-between text-sm mb-2">
                       <label htmlFor="sim-exp-elo" className="text-slate-200 font-medium">
-                        Expert ELO
+                        Expert ELO <span className="text-xs font-mono-tabular text-violet-300/90">(70% Weight · Proof)</span>
                       </label>
                       <span id="sim-exp-val" className="font-mono-tabular font-bold text-violet-300">{expElo}</span>
                     </div>
@@ -455,9 +464,18 @@ export const ArenasEloPage: React.FC = () => {
                       </div>
                     </div>
                     <div className="text-right shrink-0">
-                      <div className="text-xs text-slate-400">Average ELO</div>
-                      <div id="sim-avg-val" className="font-mono-tabular text-3xl font-bold text-white">{avg}</div>
+                      <div className="text-xs text-slate-400">Weighted Arena ELO</div>
+                      <div id="sim-avg-val" className="font-mono-tabular text-3xl font-bold text-white">{weightedElo}</div>
                     </div>
+                  </div>
+                  <div
+                    id="sim-formula-breakdown"
+                    className="rounded-lg border border-slate-800/90 bg-slate-900/60 px-3 py-2 font-mono-tabular text-[11px] text-slate-300 flex flex-wrap items-center justify-between gap-2"
+                  >
+                    <span>70% Expert + 30% General</span>
+                    <span className="text-cyan-300">
+                      0.70 &times; {expElo} ({expertContribution}) + 0.30 &times; {genElo} ({generalContribution}) = {weightedElo}
+                    </span>
                   </div>
                   <div id="sim-unlocks" className="pt-3 border-t border-slate-800/80 text-xs text-slate-300">{unlockNotice}</div>
                 </div>
@@ -649,7 +667,7 @@ export const ArenasEloPage: React.FC = () => {
               title="Complete Isolation Prevents Rating Inflation Across Branches"
               summary="Mastery in Geometry never inflates Number Theory matchmaking, while Overall All-Rounder rewards balanced excellence culminating in the Top 128 World Cup."
               details={[
-                'Across the 5 Core Arenas, each subsite computes both General ELO and Expert ELO plus an Arithmetic Average—combining with Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and the 20th track (Dual-Layer Academy ELO) to form our complete 20-ELO System.',
+                'Across the 5 Core Arenas, each subsite tracks isolated General ELO and Expert ELO alongside a Weighted Arena ELO = (0.70 × Expert) + (0.30 × General)—capping 0-Expert speed-grinders at 900 ELO (Scout) and combining with Overall All-Rounder, Championship ELO, Contribution ELO, HQ ELO, and the 20th track (Dual-Layer Academy ELO) to form our complete 20-ELO System.',
                 'Subsite #7 Standings publishes all 20 ELO tracks side by side with 3-Division Academy tables (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) so schools and scouts evaluate complete mastery.',
               ]}
               accentColor="#F43F5E"
