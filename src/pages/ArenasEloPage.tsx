@@ -725,7 +725,9 @@ export const ArenasEloPage: React.FC = () => {
                   </h3>
                   <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
                     Published publicly on Subsite #7 Standings, <TechTooltip term="Overall All-Rounder">Overall All-Rounder ELO</TechTooltip>{' '}
-                    aggregates all 5 arenas with a <strong>+35% bonus from Championship ELO</strong> (Sunday Mega) and a{' '}
+                    starts at <strong>Seed 300.0</strong> (sum of five 70/30 Core Arena seeds: 5 &times; 60 from 200
+                    General / 0 Expert) and aggregates all 5 arenas with a{' '}
+                    <strong>+35% bonus from Championship ELO</strong> (Sunday Mega) and a{' '}
                     <strong>+50% contribution from Member Academy ELO</strong> (plus 10% into Contribution ELO).
                   </p>
                   <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">

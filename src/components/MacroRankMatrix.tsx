@@ -26,7 +26,7 @@ const MACRO_TABS: MacroTabSpec[] = [
     shortLabel: '1. Overall All-Rounder (10)',
     trackLabel: 'Track #16 · Overall All-Rounder ELO · 10 Tiers',
     accentHex: '#00F0FF',
-    formulaBar: 'Track #16 • 10 Tiers • Σ(5 Arenas) + 0.35 × Championship + 0.50 × Member Academy, Seed 500',
+    formulaBar: 'Track #16 • 10 Tiers • Σ(5 Arenas) + 0.35 × Championship + 0.50 × Member Academy, Seed 300',
   },
   {
     key: 'championship',

@@ -825,7 +825,7 @@ var init_ecosystem = __esm({
           {
             name: "10 Core + 5 Weighted Arena + All-Rounder Boards",
             scope: "20-ELO Telemetry \xB7 70% Expert / 30% General",
-            detail: "Separates General velocity (30% weight) from Expert proof ratings (70% weight) across 5 Weighted Arena ELOs while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings."
+            detail: "Separates General velocity (30% weight) from Expert proof ratings (70% weight) across 5 Weighted Arena ELOs (Day-1 baseline 60 from 200 General / 0 Expert) while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings (Day-1 Seed 300.0)."
           },
           {
             name: "Dual-Layer Academy Rankings",
@@ -2154,7 +2154,11 @@ var init_ecosystem = __esm({
     ];
     RATING_TELEMETRY_HUB_URL = "https://rayaantasnim.github.io/Rating-Telemetry/";
     ALL_ROUNDER_TIERS = [
-      { range: "0\u2013599", title: "Null-Set Neophyte" },
+      {
+        range: "0\u2013599",
+        title: "Null-Set Neophyte",
+        note: "Day-1 Seed 300.0 (5 \xD7 60 Core Arena 70/30 baselines from 200 General / 0 Expert)"
+      },
       { range: "600\u2013899", title: "Axiomatic Postulant" },
       { range: "900\u20131199", title: "Lemma Synthesizer" },
       { range: "1200\u20131499", title: "Corollary Arbiter" },
@@ -5057,7 +5061,7 @@ var init_MacroRankMatrix = __esm({
         shortLabel: "1. Overall All-Rounder (10)",
         trackLabel: "Track #16 \xB7 Overall All-Rounder ELO \xB7 10 Tiers",
         accentHex: "#00F0FF",
-        formulaBar: "Track #16 \u2022 10 Tiers \u2022 \u03A3(5 Arenas) + 0.35 \xD7 Championship + 0.50 \xD7 Member Academy, Seed 500"
+        formulaBar: "Track #16 \u2022 10 Tiers \u2022 \u03A3(5 Arenas) + 0.35 \xD7 Championship + 0.50 \xD7 Member Academy, Seed 300"
       },
       {
         key: "championship",
@@ -5459,7 +5463,7 @@ var init_glossary = __esm({
         id: "Overall All-Rounder",
         term: "Overall All-Rounder Composite Rating",
         category: "World Cup Seeding \xB7 +35% Champ & +50% Academy",
-        definition: "Cross-discipline composite uniting all 5 Core Arenas (anchored on Mixed Olympiad), boosted by a 35% Championship ELO bonus and 50% Member Academy ELO for World Cup 128 \u2192 Final 4 seeding.",
+        definition: "Cross-discipline Track #16 composite starting at Day-1 Seed 300 (5 \xD7 60 Core Arena 70/30 baselines from 200 General / 0 Expert), boosted by a 35% Championship ELO bonus and 50% Member Academy ELO for World Cup 128 \u2192 Final 4 seeding.",
         accentColor: "#F43F5E"
       },
       MBTS: {
@@ -9395,7 +9399,10 @@ var init_ArenasEloPage = __esm({
                     "Published publicly on Subsite #7 Standings, ",
                     /* @__PURE__ */ (0, import_jsx_runtime12.jsx)(TechTooltip, { term: "Overall All-Rounder", children: "Overall All-Rounder ELO" }),
                     " ",
-                    "aggregates all 5 arenas with a ",
+                    "starts at ",
+                    /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "Seed 300.0" }),
+                    " (sum of five 70/30 Core Arena seeds: 5 \xD7 60 from 200 General / 0 Expert) and aggregates all 5 arenas with a",
+                    " ",
                     /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "+35% bonus from Championship ELO" }),
                     " (Sunday Mega) and a",
                     " ",

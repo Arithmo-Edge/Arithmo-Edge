@@ -1291,7 +1291,7 @@ const PORTALS_14 = [
       "Permanent ☕ Wall of Patrons ledger proving Zero ELO Advantage for donors",
     ],
     subsystems: [
-      { name: "10 Arena + 5 Weighted + All-Rounder", scope: "20-ELO Telemetry Matrix", detail: "Tracks General (30%) & Expert (70%) splits, 5 Weighted Arena ELOs = (0.70 × Expert) + (0.30 × General), Overall All-Rounder composite (+35% Championship + 50% Member Academy), and Championship ELO." },
+      { name: "10 Arena + 5 Weighted + All-Rounder", scope: "20-ELO Telemetry Matrix", detail: "Tracks General (30%) & Expert (70%) splits, 5 Weighted Arena ELOs = (0.70 × Expert) + (0.30 × General) starting at 60 (200 Gen / 0 Exp), Overall All-Rounder composite starting at Seed 300 (+35% Championship + 50% Member Academy), and Championship ELO (500 invisible seed)." },
       { name: "Dual-Layer Academy ELO", scope: "Group + Member Across 3 Divisions", detail: "Separates Group Academy ELO (Rising Guild ≤5499, Premier League ≤8999, Sovereign Citadel Unlimited) and Member Academy ELO (50% All-Rounder, 10% Contrib)." },
       { name: "HQ & Contribution Boards", scope: "Strict Positional Chronology", detail: "Publishes Contribution ELO (Blogs +5, Guidebooks +2, 10% Academy Member) alongside the monotonic HQ ELO Ladder." },
       { name: "T+3h & T+12h Settlement Gate", scope: "Answer-Key & Supreme Appeals", detail: "Gradually updates General ELO across T+30m–T+3h and finalizes Expert stands at T+12h after 6h Room Hacking + 6h grading." },

@@ -169,7 +169,7 @@ export const TECH_GLOSSARY: Record<GlossaryTermId, TechGlossaryEntry> = {
     term: 'Overall All-Rounder Composite Rating',
     category: 'World Cup Seeding · +35% Champ & +50% Academy',
     definition:
-      'Cross-discipline composite uniting all 5 Core Arenas (anchored on Mixed Olympiad), boosted by a 35% Championship ELO bonus and 50% Member Academy ELO for World Cup 128 → Final 4 seeding.',
+      'Cross-discipline Track #16 composite starting at Day-1 Seed 300 (5 × 60 Core Arena 70/30 baselines from 200 General / 0 Expert), boosted by a 35% Championship ELO bonus and 50% Member Academy ELO for World Cup 128 → Final 4 seeding.',
     accentColor: '#F43F5E',
   },
   MBTS: {

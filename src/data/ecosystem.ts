@@ -787,7 +787,7 @@ export const PORTALS_14: PortalNode[] = [
         name: '10 Core + 5 Weighted Arena + All-Rounder Boards',
         scope: '20-ELO Telemetry · 70% Expert / 30% General',
         detail:
-          'Separates General velocity (30% weight) from Expert proof ratings (70% weight) across 5 Weighted Arena ELOs while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings.',
+          'Separates General velocity (30% weight) from Expert proof ratings (70% weight) across 5 Weighted Arena ELOs (Day-1 baseline 60 from 200 General / 0 Expert) while folding +35% Championship ELO & +50% Member Academy ELO into Overall All-Rounder standings (Day-1 Seed 300.0).',
       },
       {
         name: 'Dual-Layer Academy Rankings',
@@ -2370,7 +2370,11 @@ export interface MacroTierEntry {
 }
 
 export const ALL_ROUNDER_TIERS: MacroTierEntry[] = [
-  {range: '0–599', title: 'Null-Set Neophyte'},
+  {
+    range: '0–599',
+    title: 'Null-Set Neophyte',
+    note: 'Day-1 Seed 300.0 (5 × 60 Core Arena 70/30 baselines from 200 General / 0 Expert)',
+  },
   {range: '600–899', title: 'Axiomatic Postulant'},
   {range: '900–1199', title: 'Lemma Synthesizer'},
   {range: '1200–1499', title: 'Corollary Arbiter'},
