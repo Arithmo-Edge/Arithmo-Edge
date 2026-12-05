@@ -182,6 +182,10 @@ const SPIN_OFF_COMPANIES: SpinOffCompany[] = [
 
 const ROADMAP_FAQS = [
   {
+    q: 'How does the Mixed-First V1.0 Genesis Launch (Dec 16, 2026) roll out the 5 Core Arenas?',
+    a: 'On December 16, 2026 (V1.0), Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) launch active first—initializing TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (70/30 Weighted Seed 60), and TRK-16 (Overall All-Rounder Seed 300). Single-domain Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics & Permutation) unlock progressively in post-V1.0 waves while holding a Seed 60 baseline each (4 × 60 = 240 + 60 = 300) for zero Track #16 rating jumps.',
+  },
+  {
     q: 'When does the custom .com domain launch relative to arithmo-edge.github.io?',
     a: 'Our custom .com domain launches alongside the full production ecosystem in 2 months. All arithmo-edge.github.io/Introductory-Landing-Page/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK.',
   },
@@ -353,7 +357,7 @@ export const RoadmapPage: React.FC = () => {
           <SectionHeader
             kicker="02 · Canonical 26-Day Launch Sequence · Dec 6 – Dec 31, 2026"
             title="Decimal Release Rollout Timeline (V1.0 – V4.0 Grand Singularity)"
-            subtitle="Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect every canonical milestone from Arithmo-Core-SDK and the 5 Core Arenas to the Dec 31, 2026 Midnight World Cup and 14th Portal unlock."
+            subtitle="Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01–#04 unlocking progressively with Seed 60 continuity) through the Dec 31 Midnight World Cup and 14th Portal."
           />
         </ScrollReveal>
 

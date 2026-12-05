@@ -56,7 +56,9 @@ const ARENA_CATALOG = {
     name: "Number Theory",
     color: "#00F0FF",
     subsite: "arithmo-edge.github.io/number-theory/",
-    day: "Mon–Thu Codeforces-Div Rounds",
+    day: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
+    launchBadge: "Progressive Unlock (Post-V1.0)",
+    isV1Live: false,
     titles: [
       { min: 0, max: 499, title: "FOUNDRY INITIATE" },
       { min: 500, max: 899, title: "COMPOSITE APPRENTICE" },
@@ -78,7 +80,9 @@ const ARENA_CATALOG = {
     name: "Algebra",
     color: "#8B5CF6",
     subsite: "arithmo-edge.github.io/algebra/",
-    day: "Mon–Thu Codeforces-Div Rounds",
+    day: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
+    launchBadge: "Progressive Unlock (Post-V1.0)",
+    isV1Live: false,
     titles: [
       { min: 0, max: 499, title: "VARIABLE INITIATE" },
       { min: 500, max: 899, title: "LINEAR APPRENTICE" },
@@ -100,7 +104,9 @@ const ARENA_CATALOG = {
     name: "Geometry",
     color: "#F59E0B",
     subsite: "arithmo-edge.github.io/geometry/",
-    day: "Mon–Thu Codeforces-Div Rounds",
+    day: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
+    launchBadge: "Progressive Unlock (Post-V1.0)",
+    isV1Live: false,
     titles: [
       { min: 0, max: 499, title: "EUCLIDEAN INITIATE" },
       { min: 500, max: 899, title: "ANGLE APPRENTICE" },
@@ -122,7 +128,9 @@ const ARENA_CATALOG = {
     name: "Combinatorics & Permutation",
     color: "#10B981",
     subsite: "arithmo-edge.github.io/combinatorics/",
-    day: "Mon–Thu Codeforces-Div Rounds",
+    day: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
+    launchBadge: "Progressive Unlock (Post-V1.0)",
+    isV1Live: false,
     titles: [
       { min: 0, max: 499, title: "COUNTING INITIATE" },
       { min: 500, max: 899, title: "FACTORIAL APPRENTICE" },
@@ -144,7 +152,9 @@ const ARENA_CATALOG = {
     name: "Mixed Mathematical Olympiad",
     color: "#F43F5E",
     subsite: "arithmo-edge.github.io/mixed-olympiad/",
-    day: "Guaranteed Weekly Friday Flagship",
+    day: "V1.0 Genesis Live (Dec 16) · Weekly Friday Flagship + Sunday Mega",
+    launchBadge: "V1.0 Genesis Live (Dec 16)",
+    isV1Live: true,
     titles: [
       { min: 0, max: 499, title: "OLYMPIAD INITIATE" },
       { min: 500, max: 899, title: "AXIOM APPRENTICE" },
@@ -959,18 +969,19 @@ const PORTALS_14 = [
     category: "core",
     categoryLabel: "Core Infrastructure & Identity",
     tag: "00 · Core Portal",
+    launchStatus: { label: "V1.0 Genesis Live (Dec 16)", isV1Live: true },
     shortTitle: "Arithmo-Edge Core Portal",
-    roleSummary: "Central Auth, @handle Governance, Closed-Loop Wallet & All-Rounder Telemetry",
+    roleSummary: "V1.0 Genesis Live (Dec 16) · Central Auth, @handle Governance & All-Rounder Telemetry",
     displayUrl: "arithmo-edge.github.io/Arithmo-Edge/",
     fullUrl: "https://arithmo-edge.github.io/Arithmo-Edge/",
     titleHeader: "Core Portal: Arithmo-Edge Core Portal",
-    desc: "Primary hub for Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating, and ☕ Support the 13-Year-Old System Architect / Buy Me a Coffee.",
-    architectureIntro: "Serving as the root entry point of the 14-portal federation, the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, and hosts the centralized Personal Arithmo Wallet and subscription entitlement console. Every identity mutation or credit pack purchase synchronizes through Arithmo-Core-SDK (engine.js) in real time without exposing payment or PII keys to public arena repositories.",
-    access: "Guest Browsing Permitted · @handle Required for Rated, Wallet & Subscriptions",
+    desc: "Primary V1.0 Genesis hub launching Dec 16, 2026 alongside Flagship Mixed Mathematical Olympiad (#05). Orchestrates Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating (Seed 300), and ☕ Support the 13-Year-Old System Architect / Buy Me a Coffee.",
+    architectureIntro: "Serving as the V1.0 Genesis root entry point on Dec 16, 2026 alongside Flagship Mixed Olympiad (#05), the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, activates TRK-16 Overall All-Rounder telemetry (Seed 300 with 4 × 60 continuity for progressively unlocking Subject Arenas #01–#04), and hosts the centralized Personal Arithmo Wallet without exposing payment or PII keys to public arena repositories.",
+    access: "V1.0 Genesis Live (Dec 16) · Guest Browsing Permitted / @handle Required for Rated & Wallet",
     accentColor: "#00F0FF",
     themeLabel: "#00F0FF Electric Cyan (Obsidian Core)",
-    schedule: "24/7 Global Hub · Live Countdown & Round Dispatch",
-    eloTracks: "Overall All-Rounder Composite + 10 Core Arena Telemetry Summary",
+    schedule: "V1.0 Genesis Live (Dec 16, 2026) · 24/7 Global Hub & Mixed-First Dispatch",
+    eloTracks: "20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder (Seed 300) + Championship + Contribution + HQ + Academy ELO",
     aiSecurityStack: "WalletLedger, TokenMeter, ComplianceGuard AI, Read-Shield Edge Cache",
     sdkSyncHooks: [
       "Firebase Gmail SSO session hydration & permanent @handle tombstone registry",
@@ -997,17 +1008,18 @@ const PORTALS_14 = [
     category: "arena",
     categoryLabel: "Core Mathematical Arena",
     tag: "01 · Subsite #1",
+    launchStatus: { label: "Progressive Unlock (Post-V1.0)", isV1Live: false },
     shortTitle: "Number Theory Arena",
-    roleSummary: "Mon–Thu Codeforces-Div Rounds · #00F0FF Electric Cyan · 12 Ranks & Modular Rigor",
+    roleSummary: "Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #00F0FF Electric Cyan · Seed 60 Continuity",
     displayUrl: "arithmo-edge.github.io/number-theory/",
     fullUrl: "https://arithmo-edge.github.io/number-theory/",
     titleHeader: "Subsite #1: Number Theory Arena",
-    desc: "Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Houses isolated General ELO and Expert ELO tracks, 12 canonical titles from Foundry Initiate to Arithmetic Singularity, and hidden topic tags during rated rounds.",
-    architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO while formal LaTeX proof rounds update Expert ELO—combining via Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) for badge progression across 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.",
-    access: "Fixed #00F0FF Electric Cyan · Guest Unrated (0 ELO) / @handle Rated",
+    desc: "Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Unlocks progressively in post-V1.0 waves while preserving its Day-1 Seed 60 baseline (200 General / 0 Expert) inside Track #16 Overall All-Rounder.",
+    architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under our Mixed-First Staged Rollout, Subsite #1 unlocks progressively post-V1.0 while holding a deterministic baseline Seed 60 (TRK-01 200 General / TRK-06 0 Expert) so Track #16 (Seed 300) experiences zero rating jump on unlock. Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) governs 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.",
+    access: "Progressive Unlock (Post-V1.0) · Fixed #00F0FF Electric Cyan · Seed 60 Continuity",
     accentColor: "#00F0FF",
     themeLabel: "#00F0FF Electric Cyan (Locked Arena Theme)",
-    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
+    schedule: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
     eloTracks: "2 Isolated Tracks: NT General ELO + NT Expert ELO (12 Canonical Titles)",
     aiSecurityStack: "SymPyVeritas, ProofGrader, TagArchitect, Browser BigInt Miller-Rabin",
     sdkSyncHooks: [
@@ -1043,17 +1055,18 @@ const PORTALS_14 = [
     category: "arena",
     categoryLabel: "Core Mathematical Arena",
     tag: "02 · Subsite #2",
+    launchStatus: { label: "Progressive Unlock (Post-V1.0)", isV1Live: false },
     shortTitle: "Algebra Arena",
-    roleSummary: "Mon–Thu Codeforces-Div Rounds · #8B5CF6 Vibrant Violet · Functional Equations & Inequalities",
+    roleSummary: "Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #8B5CF6 Vibrant Violet · Seed 60 Continuity",
     displayUrl: "arithmo-edge.github.io/algebra/",
     fullUrl: "https://arithmo-edge.github.io/algebra/",
     titleHeader: "Subsite #2: Algebra Arena",
-    desc: "Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Tracks isolated General & Expert ELOs across 12 tiers from Variable Initiate to Algebraic Singularity.",
-    architectureIntro: "Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. By keeping Algebra ratings strictly independent from Number Theory or Geometry, specialists in Cauchy-Schwarz optimization or Galois theory cannot inflate unrelated arena ranks—while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.",
-    access: "Fixed #8B5CF6 Vibrant Violet · Guest Unrated / @handle Rated",
+    desc: "Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Unlocks progressively in post-V1.0 waves while holding its Seed 60 baseline (200 General / 0 Expert) across 12 tiers from Variable Initiate to Algebraic Singularity.",
+    architectureIntro: "Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. Unlocks progressively post-V1.0 under our Mixed-First rollout while preserving its Day-1 Seed 60 baseline (TRK-02 200 General / TRK-07 0 Expert) so Track #16 experiences zero rating jumps on activation—while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.",
+    access: "Progressive Unlock (Post-V1.0) · Fixed #8B5CF6 Vibrant Violet · Seed 60 Continuity",
     accentColor: "#8B5CF6",
     themeLabel: "#8B5CF6 Vibrant Violet (Locked Arena Theme)",
-    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
+    schedule: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
     eloTracks: "2 Isolated Tracks: Algebra General ELO + Algebra Expert ELO (12 Tiers)",
     aiSecurityStack: "SymPyVeritas, TrapWeaver, ProofGrader, AdversarialRedTeam AI",
     sdkSyncHooks: [
@@ -1089,17 +1102,18 @@ const PORTALS_14 = [
     category: "arena",
     categoryLabel: "Core Mathematical Arena",
     tag: "03 · Subsite #3",
+    launchStatus: { label: "Progressive Unlock (Post-V1.0)", isV1Live: false },
     shortTitle: "Geometry Arena",
-    roleSummary: "Mon–Thu Codeforces-Div Rounds · #F59E0B Laser Amber · Built-In GeoGebra Construction Studio",
+    roleSummary: "Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #F59E0B Laser Amber · Seed 60 Continuity",
     displayUrl: "arithmo-edge.github.io/geometry/",
     fullUrl: "https://arithmo-edge.github.io/geometry/",
     titleHeader: "Subsite #3: Geometry Arena",
-    desc: "Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Supports GeoGebra-style Geometry construction tools in Expert Mode from Euclidean Initiate to Geometric Singularity.",
-    architectureIntro: "Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Unlike plain text forums, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio directly beside the problem statement—allowing competitors to snap circumcircles, radical axes, nine-point circles, and inversions while keeping diagram coordinates private.",
-    access: "Fixed #F59E0B Laser Amber · Guest Unrated / @handle Rated",
+    desc: "Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Unlocks progressively post-V1.0 with Seed 60 baseline continuity (200 General / 0 Expert) and GeoGebra construction tools in Expert Mode.",
+    architectureIntro: "Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Slated for progressive post-V1.0 unlock while maintaining a Seed 60 baseline (TRK-03 200 General / TRK-08 0 Expert) inside Track #16, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio directly beside the problem statement—allowing competitors to snap circumcircles, radical axes, nine-point circles, and inversions while keeping diagram coordinates private.",
+    access: "Progressive Unlock (Post-V1.0) · Fixed #F59E0B Laser Amber · Seed 60 Continuity",
     accentColor: "#F59E0B",
     themeLabel: "#F59E0B Laser Amber (Locked Arena Theme)",
-    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
+    schedule: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
     eloTracks: "2 Isolated Tracks: Geometry General ELO + Geometry Expert ELO (12 Tiers)",
     aiSecurityStack: "GeoGebra Sandbox, ProofGrader, AxiomCheck, AdversarialRedTeam AI",
     sdkSyncHooks: [
@@ -1135,17 +1149,18 @@ const PORTALS_14 = [
     category: "arena",
     categoryLabel: "Core Mathematical Arena",
     tag: "04 · Subsite #4",
+    launchStatus: { label: "Progressive Unlock (Post-V1.0)", isV1Live: false },
     shortTitle: "Combinatorics & Permutation",
-    roleSummary: "Mon–Thu Codeforces-Div Rounds · #10B981 Mint Emerald · Graph Theory, Games & Invariants",
+    roleSummary: "Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #10B981 Mint Emerald · Seed 60 Continuity",
     displayUrl: "arithmo-edge.github.io/combinatorics/",
     fullUrl: "https://arithmo-edge.github.io/combinatorics/",
     titleHeader: "Subsite #4: Combinatorics & Permutation Arena",
-    desc: "Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Tracks General & Expert ELOs from Counting Initiate to Combinatorial Singularity.",
-    architectureIntro: "Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails—spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Governed by IntuitionForge AI and TrapWeaver, problems emphasize genuine bijections and constructive counterexamples while rewarding 2000+ ELO Sentinel peer reviewers who audit subtle double-counting errors.",
-    access: "Fixed #10B981 Mint Emerald · Guest Unrated / @handle Rated",
+    desc: "Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Unlocks progressively post-V1.0 while holding Seed 60 continuity (200 General / 0 Expert) from Counting Initiate to Combinatorial Singularity.",
+    architectureIntro: "Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails—spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Unlocks progressively post-V1.0 while holding its Day-1 Seed 60 baseline (TRK-04 200 General / TRK-09 0 Expert) so Track #16 remains jump-free upon activation.",
+    access: "Progressive Unlock (Post-V1.0) · Fixed #10B981 Mint Emerald · Seed 60 Continuity",
     accentColor: "#10B981",
     themeLabel: "#10B981 Mint Emerald (Locked Arena Theme)",
-    schedule: "Mon–Thu Frequent Codeforces-Div Rounds · General & Expert Tracks",
+    schedule: "Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds",
     eloTracks: "2 Isolated Tracks: Combinatorics General ELO + Expert ELO (12 Tiers)",
     aiSecurityStack: "IntuitionForge AI, ProofGrader, SymPyVeritas, PlagioGuard",
     sdkSyncHooks: [
@@ -1181,18 +1196,19 @@ const PORTALS_14 = [
     category: "arena",
     categoryLabel: "Flagship Synthesis Arena",
     tag: "05 · Subsite #5",
+    launchStatus: { label: "V1.0 Genesis Live (Dec 16)", isV1Live: true },
     shortTitle: "Mixed Mathematical Olympiad",
-    roleSummary: "Friday Flagship + Periodic Sunday Mega · #F43F5E Nebula Rose · All-Rounder & World Cup Core",
+    roleSummary: "V1.0 Genesis Live (Dec 16) · Friday Flagship + Periodic Sunday Mega · #F43F5E Nebula Rose",
     displayUrl: "arithmo-edge.github.io/mixed-olympiad/",
     fullUrl: "https://arithmo-edge.github.io/mixed-olympiad/",
     titleHeader: "Subsite #5: Mixed Mathematical Olympiad Arena",
-    desc: "Dedicated Mixed Mathematical Olympiad arena operating on a fixed #F43F5E Nebula Rose dark theme. Primary anchor for the Overall All-Rounder Rating and Periodic Sunday Mega.",
-    architectureIntro: "Mixed Mathematical Olympiad is the flagship polymathic proving ground of Arithmo-Edge. Designed to replicate full IMO, Putnam, and RMM paper conditions, problems fuse multiple disciplines (such as combining polynomial divisibility with combinatorial parity or geometric invariants). Performance here anchors the Overall All-Rounder Composite (with +35% Championship ELO bonus from Sunday Mega) and determines seeding for the World Cup (128 → Final 4).",
-    access: "Fixed #F43F5E Nebula Rose · Primary All-Rounder & World Cup Anchor",
+    desc: "V1.0 Genesis Flagship arena launching active on Dec 16, 2026 alongside Core Portal (#00) on a fixed #F43F5E Nebula Rose dark theme. Powers Day-1 TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (Seed 60), and TRK-16 (Seed 300), Friday Flagships, and Periodic Sunday Mega.",
+    architectureIntro: "Mixed Mathematical Olympiad launches active on Day 1 (Dec 16, 2026 V1.0 Genesis) alongside Core Portal (#00) as Arithmo-Edge’s flagship polymathic proving ground. Day-1 telemetry activates TRK-05 Mixed General (Seed 200), TRK-10 Mixed Expert (Seed 0), and TRK-15 Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) (Seed 60), combining with the 4 × 60 locked-arena seeds (#01–#04) for a jump-free Track #16 Overall All-Rounder starting seed of 300. Every Friday hosts the guaranteed Mixed Flagship, while Periodic Sunday Mega feeds +35% Championship ELO for Top 128 World Cup seeding.",
+    access: "V1.0 Genesis Live (Dec 16) · Fixed #F43F5E Nebula Rose · Primary All-Rounder Anchor",
     accentColor: "#F43F5E",
     themeLabel: "#F43F5E Nebula Rose (Flagship Arena Theme)",
-    schedule: "Guaranteed Friday Flagship + Periodic Sunday Mega (Custom Setter Rules)",
-    eloTracks: "2 Isolated Tracks: Mixed General + Mixed Expert + Championship / All-Rounder Anchor",
+    schedule: "V1.0 Genesis Live (Dec 16) · Friday Flagship + Periodic Sunday Mega",
+    eloTracks: "Day-1 Active: TRK-05 (Seed 200) + TRK-10 (Seed 0) + TRK-15 (Seed 60) → TRK-16 (Seed 300)",
     aiSecurityStack: "TheoremFusion, Module 7 Proctoring, MBTS Clustering, QPRT-4 ChronoVault",
     sdkSyncHooks: [
       "Primary anchor weight dispatch into Overall All-Rounder Composite (+35% Champ ELO)",
@@ -1544,6 +1560,7 @@ function initPortalExplorer14() {
 
   const tagEl = root.querySelector("[data-pe-tag]");
   const catLabelEl = root.querySelector("[data-pe-catlabel]");
+  const launchBadgeEl = root.querySelector("[data-pe-launch-badge]");
   const prevBtn = root.querySelector("[data-pe-prev]");
   const nextBtn = root.querySelector("[data-pe-next]");
   const indexEl = root.querySelector("[data-pe-index]");
@@ -1618,6 +1635,19 @@ function initPortalExplorer14() {
     if (cardEl) cardEl.style.borderColor = `${node.accentColor}4D`;
     if (tagEl) { tagEl.textContent = node.tag; tagEl.style.color = node.accentColor; }
     if (catLabelEl) catLabelEl.textContent = node.categoryLabel;
+    if (launchBadgeEl) {
+      if (node.launchStatus) {
+        launchBadgeEl.textContent = node.launchStatus.label;
+        launchBadgeEl.className = `text-[11px] font-semibold px-2 py-0.5 rounded border ${
+          node.launchStatus.isV1Live
+            ? "border-emerald-400/40 bg-emerald-500/10 text-emerald-300"
+            : "border-amber-400/40 bg-amber-500/10 text-amber-300"
+        }`;
+      } else {
+        launchBadgeEl.textContent = "";
+        launchBadgeEl.className = "text-[11px] font-semibold px-2 py-0.5 rounded border hidden";
+      }
+    }
     if (indexEl) indexEl.textContent = `Portal ${String(idx + 1).padStart(2, "0")} / 14`;
     if (titleEl) titleEl.textContent = node.titleHeader;
     if (roleEl) roleEl.textContent = node.roleSummary;
@@ -2078,6 +2108,7 @@ function initHomeInteractiveControls() {
   if (arenaTabs.length && arenaPanel && arenaPanel.dataset.aeBound !== "1") {
     arenaPanel.dataset.aeBound = "1";
     const metaEl = arenaPanel.querySelector("[data-ha-meta]");
+    const launchBadgeEl = arenaPanel.querySelector("[data-ha-launch-badge]");
     const titleEl = arenaPanel.querySelector("[data-ha-title]");
     const dayEl = arenaPanel.querySelector("[data-ha-day]");
     const entryEl = arenaPanel.querySelector("[data-ha-entry-title]");
@@ -2093,6 +2124,14 @@ function initHomeInteractiveControls() {
         }`;
       });
       if (metaEl) { metaEl.textContent = `${item.code} · ${item.subsite}`; metaEl.style.color = item.color; }
+      if (launchBadgeEl) {
+        launchBadgeEl.textContent = item.launchBadge;
+        launchBadgeEl.className = `font-mono-tabular text-[11px] font-semibold px-2 py-0.5 rounded border ${
+          item.isV1Live
+            ? "border-emerald-400/40 bg-emerald-500/15 text-emerald-300"
+            : "border-amber-400/40 bg-amber-500/15 text-amber-300"
+        }`;
+      }
       if (titleEl) titleEl.textContent = item.name;
       if (dayEl) dayEl.textContent = item.day;
       if (entryEl) {

@@ -250,7 +250,9 @@ var init_ecosystem = __esm({
         name: "Number Theory",
         color: "#00F0FF",
         subsite: "arithmo-edge.github.io/number-theory/",
-        day: "Mon\u2013Thu Codeforces-Div Isolated Rounds",
+        day: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
+        launchBadge: "Progressive Unlock (Post-V1.0)",
+        isV1Live: false,
         titles: [
           { min: 0, max: 499, title: "FOUNDRY INITIATE" },
           { min: 500, max: 899, title: "COMPOSITE APPRENTICE" },
@@ -272,7 +274,9 @@ var init_ecosystem = __esm({
         name: "Algebra",
         color: "#8B5CF6",
         subsite: "arithmo-edge.github.io/algebra/",
-        day: "Mon\u2013Thu Codeforces-Div Isolated Rounds",
+        day: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
+        launchBadge: "Progressive Unlock (Post-V1.0)",
+        isV1Live: false,
         titles: [
           { min: 0, max: 499, title: "VARIABLE INITIATE" },
           { min: 500, max: 899, title: "LINEAR APPRENTICE" },
@@ -294,7 +298,9 @@ var init_ecosystem = __esm({
         name: "Geometry",
         color: "#F59E0B",
         subsite: "arithmo-edge.github.io/geometry/",
-        day: "Mon\u2013Thu Codeforces-Div Isolated Rounds",
+        day: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
+        launchBadge: "Progressive Unlock (Post-V1.0)",
+        isV1Live: false,
         titles: [
           { min: 0, max: 499, title: "EUCLIDEAN INITIATE" },
           { min: 500, max: 899, title: "ANGLE APPRENTICE" },
@@ -316,7 +322,9 @@ var init_ecosystem = __esm({
         name: "Combinatorics & Permutation",
         color: "#10B981",
         subsite: "arithmo-edge.github.io/combinatorics/",
-        day: "Mon\u2013Thu Codeforces-Div Isolated Rounds",
+        day: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
+        launchBadge: "Progressive Unlock (Post-V1.0)",
+        isV1Live: false,
         titles: [
           { min: 0, max: 499, title: "COUNTING INITIATE" },
           { min: 500, max: 899, title: "FACTORIAL APPRENTICE" },
@@ -338,7 +346,9 @@ var init_ecosystem = __esm({
         name: "Mixed Mathematical Olympiad",
         color: "#F43F5E",
         subsite: "arithmo-edge.github.io/mixed-olympiad/",
-        day: "Guaranteed Friday Flagship + Periodic Sunday Mega",
+        day: "V1.0 Genesis Live (Dec 16) \xB7 Weekly Friday Flagship + Sunday Mega",
+        launchBadge: "V1.0 Genesis Live (Dec 16)",
+        isV1Live: true,
         titles: [
           { min: 0, max: 499, title: "OLYMPIAD INITIATE" },
           { min: 500, max: 899, title: "AXIOM APPRENTICE" },
@@ -362,18 +372,22 @@ var init_ecosystem = __esm({
         category: "core",
         categoryLabel: "Core Infrastructure & Identity",
         tag: "00 \xB7 Core Portal",
+        launchStatus: {
+          label: "V1.0 Genesis Live (Dec 16)",
+          isV1Live: true
+        },
         shortTitle: "Arithmo-Edge Core Portal",
-        roleSummary: "Central Auth, @handle Governance, Closed-Loop Wallet & All-Rounder Telemetry",
+        roleSummary: "V1.0 Genesis Live (Dec 16) \xB7 Central Auth, @handle Governance & All-Rounder Telemetry",
         displayUrl: "arithmo-edge.github.io/Arithmo-Edge/",
         fullUrl: "https://arithmo-edge.github.io/Arithmo-Edge/",
         title: "Core Portal: Arithmo-Edge Core Portal",
         titleHeader: "Core Portal: Arithmo-Edge Core Portal",
-        desc: "Primary hub for Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating, and \u2615 Support the 13-Year-Old System Architect / Buy Me a Coffee.",
-        architectureIntro: "Serving as the root entry point of the 14-portal federation, the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, and hosts the centralized Personal Arithmo Wallet and subscription entitlement console. Every identity mutation or credit pack purchase synchronizes through Arithmo-Core-SDK (engine.js) in real time without exposing payment or PII keys to public arena repositories.",
-        access: "Guest Browsing Permitted \xB7 @handle Required for Rated, Wallet & Subscriptions",
+        desc: "Primary V1.0 Genesis hub launching Dec 16, 2026 alongside Flagship Mixed Mathematical Olympiad (#05). Orchestrates Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating (Seed 300), and \u2615 Support the 13-Year-Old System Architect / Buy Me a Coffee.",
+        architectureIntro: "Serving as the V1.0 Genesis root entry point on Dec 16, 2026 alongside Flagship Mixed Olympiad (#05), the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, activates TRK-16 Overall All-Rounder telemetry (Seed 300 with 4 \xD7 60 continuity for progressively unlocking Subject Arenas #01\u2013#04), and hosts the centralized Personal Arithmo Wallet without exposing payment or PII keys to public arena repositories.",
+        access: "V1.0 Genesis Live (Dec 16) \xB7 Guest Browsing Permitted / @handle Required for Rated & Wallet",
         accentColor: "#00F0FF",
         themeLabel: "#00F0FF Electric Cyan (Obsidian Core)",
-        schedule: "24/7 Global Hub \xB7 Live Countdown & Round Dispatch",
+        schedule: "V1.0 Genesis Live (Dec 16, 2026) \xB7 24/7 Global Hub & Mixed-First Dispatch",
         eloTracks: "20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder + Championship + Contribution + HQ + Academy ELO",
         aiSecurityStack: "WalletLedger, TokenMeter, ComplianceGuard AI, Read-Shield Edge Cache",
         sdkSyncHooks: [
@@ -421,18 +435,22 @@ var init_ecosystem = __esm({
         category: "arena",
         categoryLabel: "Core Mathematical Arena",
         tag: "01 \xB7 Subsite #1",
+        launchStatus: {
+          label: "Progressive Unlock (Post-V1.0)",
+          isV1Live: false
+        },
         shortTitle: "Number Theory Arena",
-        roleSummary: "Mon\u2013Thu Codeforces-Div Rounds \xB7 #00F0FF Electric Cyan \xB7 12 Ranks & Modular Rigor",
+        roleSummary: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Rounds \xB7 #00F0FF Electric Cyan \xB7 Seed 60 Continuity",
         displayUrl: "arithmo-edge.github.io/number-theory/",
         fullUrl: "https://arithmo-edge.github.io/number-theory/",
         title: "Subsite #1: Number Theory Arena",
         titleHeader: "Subsite #1: Number Theory Arena",
-        desc: "Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Houses isolated General ELO and Expert ELO tracks, 2\u201310 player Arena Duels, 12 canonical titles, and hidden topic tags during rated rounds.",
-        architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO (Mon\u2013Thu Codeforces-Div rounds with +30s increment & T+3h settlement) while formal LaTeX proof rounds update Expert ELO (5-Min Contract, 2\u20135 subs/Q, T+12h settlement)\u2014combining via Weighted Arena ELO = (0.70 \xD7 Expert) + (0.30 \xD7 General) for badge progression across 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.",
-        access: "Fixed #00F0FF Electric Cyan \xB7 Guest Unrated (0 ELO) / @handle Rated",
+        desc: "Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Unlocks progressively in post-V1.0 waves while preserving its Day-1 Seed 60 baseline (200 General / 0 Expert) inside Track #16 Overall All-Rounder.",
+        architectureIntro: "Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under our Mixed-First Staged Rollout, Subsite #1 unlocks progressively post-V1.0 while holding a deterministic baseline Seed 60 (TRK-01 200 General / TRK-06 0 Expert) so Track #16 (Seed 300) experiences zero rating jump on unlock. Weighted Arena ELO = (0.70 \xD7 Expert) + (0.30 \xD7 General) governs 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.",
+        access: "Progressive Unlock (Post-V1.0) \xB7 Fixed #00F0FF Electric Cyan \xB7 Seed 60 Continuity",
         accentColor: "#00F0FF",
         themeLabel: "#00F0FF Electric Cyan (Locked Arena Theme)",
-        schedule: "Frequent Mon\u2013Thu Codeforces-Div Isolated Rounds \xB7 General & Expert Tracks",
+        schedule: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
         eloTracks: "2 Isolated Tracks: NT General ELO + NT Expert ELO (12 Canonical Titles)",
         aiSecurityStack: "SymPyVeritas, ProofGrader, TagArchitect, Browser BigInt Miller-Rabin",
         sdkSyncHooks: [
@@ -484,18 +502,22 @@ var init_ecosystem = __esm({
         category: "arena",
         categoryLabel: "Core Mathematical Arena",
         tag: "02 \xB7 Subsite #2",
+        launchStatus: {
+          label: "Progressive Unlock (Post-V1.0)",
+          isV1Live: false
+        },
         shortTitle: "Algebra Arena",
-        roleSummary: "Mon\u2013Thu Codeforces-Div Rounds \xB7 #8B5CF6 Vibrant Violet \xB7 Functional Equations & Inequalities",
+        roleSummary: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Rounds \xB7 #8B5CF6 Vibrant Violet \xB7 Seed 60 Continuity",
         displayUrl: "arithmo-edge.github.io/algebra/",
         fullUrl: "https://arithmo-edge.github.io/algebra/",
         title: "Subsite #2: Algebra Arena",
         titleHeader: "Subsite #2: Algebra Arena",
-        desc: "Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Tracks isolated General & Expert ELOs across 12 tiers from Variable Initiate to Algebraic Singularity.",
-        architectureIntro: "Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. By keeping Algebra ratings strictly independent from Number Theory or Geometry, specialists in Cauchy-Schwarz optimization or Galois theory cannot inflate unrelated arena ranks\u2014while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.",
-        access: "Fixed #8B5CF6 Vibrant Violet \xB7 Guest Unrated / @handle Rated",
+        desc: "Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Unlocks progressively in post-V1.0 waves while holding its Seed 60 baseline (200 General / 0 Expert) across 12 tiers from Variable Initiate to Algebraic Singularity.",
+        architectureIntro: "Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. Unlocks progressively post-V1.0 under our Mixed-First rollout while preserving its Day-1 Seed 60 baseline (TRK-02 200 General / TRK-07 0 Expert) so Track #16 experiences zero rating jumps on activation\u2014while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.",
+        access: "Progressive Unlock (Post-V1.0) \xB7 Fixed #8B5CF6 Vibrant Violet \xB7 Seed 60 Continuity",
         accentColor: "#8B5CF6",
         themeLabel: "#8B5CF6 Vibrant Violet (Locked Arena Theme)",
-        schedule: "Frequent Mon\u2013Thu Codeforces-Div Isolated Rounds \xB7 General & Expert Tracks",
+        schedule: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
         eloTracks: "2 Isolated Tracks: Algebra General ELO + Algebra Expert ELO (12 Tiers)",
         aiSecurityStack: "SymPyVeritas, TrapWeaver, ProofGrader, AdversarialRedTeam AI",
         sdkSyncHooks: [
@@ -547,18 +569,22 @@ var init_ecosystem = __esm({
         category: "arena",
         categoryLabel: "Core Mathematical Arena",
         tag: "03 \xB7 Subsite #3",
+        launchStatus: {
+          label: "Progressive Unlock (Post-V1.0)",
+          isV1Live: false
+        },
         shortTitle: "Geometry Arena",
-        roleSummary: "Mon\u2013Thu Codeforces-Div Rounds \xB7 #F59E0B Laser Amber \xB7 Built-In GeoGebra Construction Studio",
+        roleSummary: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Rounds \xB7 #F59E0B Laser Amber \xB7 Seed 60 Continuity",
         displayUrl: "arithmo-edge.github.io/geometry/",
         fullUrl: "https://arithmo-edge.github.io/geometry/",
         title: "Subsite #3: Geometry Arena",
         titleHeader: "Subsite #3: Geometry Arena",
-        desc: "Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Supports GeoGebra-style Geometry construction tools in Expert Mode from Euclidean Initiate to Geometric Singularity.",
-        architectureIntro: "Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Unlike plain text forums, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio directly beside the problem statement alongside automatic clock-paused photo diagram uploads protected by Adaptive Rolling Last-6 ink @handle watermarks.",
-        access: "Fixed #F59E0B Laser Amber \xB7 Guest Unrated / @handle Rated",
+        desc: "Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Unlocks progressively post-V1.0 with Seed 60 baseline continuity (200 General / 0 Expert) and GeoGebra construction tools in Expert Mode.",
+        architectureIntro: "Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Slated for progressive post-V1.0 unlock while maintaining a Seed 60 baseline (TRK-03 200 General / TRK-08 0 Expert) inside Track #16, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio beside clock-paused photo diagram uploads protected by Rolling Last-6 watermarks.",
+        access: "Progressive Unlock (Post-V1.0) \xB7 Fixed #F59E0B Laser Amber \xB7 Seed 60 Continuity",
         accentColor: "#F59E0B",
         themeLabel: "#F59E0B Laser Amber (Locked Arena Theme)",
-        schedule: "Frequent Mon\u2013Thu Codeforces-Div Isolated Rounds \xB7 General & Expert Tracks",
+        schedule: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
         eloTracks: "2 Isolated Tracks: Geometry General ELO + Geometry Expert ELO (12 Tiers)",
         aiSecurityStack: "GeoGebra Sandbox, ProofGrader, AxiomCheck, AdversarialRedTeam AI",
         sdkSyncHooks: [
@@ -610,18 +636,22 @@ var init_ecosystem = __esm({
         category: "arena",
         categoryLabel: "Core Mathematical Arena",
         tag: "04 \xB7 Subsite #4",
+        launchStatus: {
+          label: "Progressive Unlock (Post-V1.0)",
+          isV1Live: false
+        },
         shortTitle: "Combinatorics & Permutation",
-        roleSummary: "Mon\u2013Thu Codeforces-Div Rounds \xB7 #10B981 Mint Emerald \xB7 Graph Theory, Games & Invariants",
+        roleSummary: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Rounds \xB7 #10B981 Mint Emerald \xB7 Seed 60 Continuity",
         displayUrl: "arithmo-edge.github.io/combinatorics/",
         fullUrl: "https://arithmo-edge.github.io/combinatorics/",
         title: "Subsite #4: Combinatorics & Permutation Arena",
         titleHeader: "Subsite #4: Combinatorics & Permutation Arena",
-        desc: "Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Tracks General & Expert ELOs from Counting Initiate to Combinatorial Singularity.",
-        architectureIntro: "Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails\u2014spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Governed by IntuitionForge AI and TrapWeaver, problems emphasize genuine bijections and constructive counterexamples while rewarding 2000+ ELO Sentinel peer reviewers who audit subtle double-counting errors.",
-        access: "Fixed #10B981 Mint Emerald \xB7 Guest Unrated / @handle Rated",
+        desc: "Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Unlocks progressively post-V1.0 while holding Seed 60 continuity (200 General / 0 Expert) from Counting Initiate to Combinatorial Singularity.",
+        architectureIntro: "Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails\u2014spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Unlocks progressively post-V1.0 while holding its Day-1 Seed 60 baseline (TRK-04 200 General / TRK-09 0 Expert) so Track #16 remains jump-free upon activation.",
+        access: "Progressive Unlock (Post-V1.0) \xB7 Fixed #10B981 Mint Emerald \xB7 Seed 60 Continuity",
         accentColor: "#10B981",
         themeLabel: "#10B981 Mint Emerald (Locked Arena Theme)",
-        schedule: "Frequent Mon\u2013Thu Codeforces-Div Isolated Rounds \xB7 General & Expert Tracks",
+        schedule: "Progressive Unlock (Post-V1.0) \xB7 Mon\u2013Thu Codeforces-Div Rounds",
         eloTracks: "2 Isolated Tracks: Combinatorics General ELO + Expert ELO (12 Tiers)",
         aiSecurityStack: "IntuitionForge AI, ProofGrader, SymPyVeritas, PlagioGuard",
         sdkSyncHooks: [
@@ -673,19 +703,23 @@ var init_ecosystem = __esm({
         category: "arena",
         categoryLabel: "Flagship Synthesis Arena",
         tag: "05 \xB7 Subsite #5",
+        launchStatus: {
+          label: "V1.0 Genesis Live (Dec 16)",
+          isV1Live: true
+        },
         shortTitle: "Mixed Mathematical Olympiad",
-        roleSummary: "Guaranteed Friday Flagship + Periodic Sunday Mega \xB7 #F43F5E Nebula Rose \xB7 World Cup Core",
+        roleSummary: "V1.0 Genesis Live (Dec 16) \xB7 Friday Flagship + Periodic Sunday Mega \xB7 #F43F5E Nebula Rose",
         displayUrl: "arithmo-edge.github.io/mixed-olympiad/",
         fullUrl: "https://arithmo-edge.github.io/mixed-olympiad/",
         title: "Subsite #5: Mixed Mathematical Olympiad Arena",
         titleHeader: "Subsite #5: Mixed Mathematical Olympiad Arena",
-        desc: "Dedicated Mixed Mathematical Olympiad arena operating on a fixed #F43F5E Nebula Rose dark theme. Guaranteed weekly Friday Flagship host, Primary anchor for Overall All-Rounder & Championship ELO (+35% bonus), and Periodic Sunday Mega arena.",
-        architectureIntro: "Mixed Mathematical Olympiad is the flagship polymathic proving ground of Arithmo-Edge. Designed to replicate full IMO, Putnam, and RMM paper conditions, problems fuse multiple disciplines. Every Friday hosts the guaranteed weekly Mixed Flagship across General & Expert tracks, while Periodic Sunday Mega Contests (starting with Sunday Mega #01: The Infinite Gauntlet 60m speed-run under 4-Stage Total + 1 auditing) feed Championship ELO\u2014adding a 35% bonus into Overall All-Rounder ELO for Top 128 World Cup seeding.",
-        access: "Fixed #F43F5E Nebula Rose \xB7 Primary All-Rounder, Championship & World Cup Anchor",
+        desc: "V1.0 Genesis Flagship arena launching active on Dec 16, 2026 alongside Core Portal (#00) on a fixed #F43F5E Nebula Rose dark theme. Powers Day-1 TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (Seed 60), and TRK-16 (Seed 300), Friday Flagships, and Periodic Sunday Mega.",
+        architectureIntro: "Mixed Mathematical Olympiad launches active on Day 1 (Dec 16, 2026 V1.0 Genesis) alongside Core Portal (#00) as Arithmo-Edge\u2019s flagship polymathic proving ground. Day-1 telemetry activates TRK-05 Mixed General (Seed 200), TRK-10 Mixed Expert (Seed 0), and TRK-15 Weighted Arena ELO = (0.70 \xD7 Expert) + (0.30 \xD7 General) (Seed 60), combining with the 4 \xD7 60 locked-arena seeds (#01\u2013#04) for a jump-free Track #16 Overall All-Rounder starting seed of 300. Every Friday hosts the guaranteed Mixed Flagship, while Periodic Sunday Mega feeds +35% Championship ELO for Top 128 World Cup seeding.",
+        access: "V1.0 Genesis Live (Dec 16) \xB7 Fixed #F43F5E Nebula Rose \xB7 Primary All-Rounder Anchor",
         accentColor: "#F43F5E",
         themeLabel: "#F43F5E Nebula Rose (Flagship Arena Theme)",
-        schedule: "Guaranteed Weekly Friday Flagship (General & Expert) + Periodic Sunday Mega",
-        eloTracks: "Mixed General ELO + Mixed Expert ELO + Championship ELO (+35% All-Rounder)",
+        schedule: "V1.0 Genesis Live (Dec 16) \xB7 Friday Flagship + Periodic Sunday Mega",
+        eloTracks: "Day-1 Active: TRK-05 (Seed 200) + TRK-10 (Seed 0) + TRK-15 (Seed 60) \u2192 TRK-16 (Seed 300)",
         aiSecurityStack: "TheoremFusion, Module 7 Proctoring, MBTS Clustering, QPRT-4 ChronoVault",
         sdkSyncHooks: [
           "Dispatches Friday Mixed & +35% Championship ELO weight into Overall All-Rounder ratings",
@@ -1876,12 +1910,12 @@ var init_ecosystem = __esm({
     DECIMAL_ROLLOUT_PHASES = [
       {
         version: "V1.0 \u2013 V1.3",
-        title: "Genesis Core, 5 Arenas & Shadow Bot Gauntlet",
+        title: "Mixed-First Genesis Core (#00 + #05), Progressive #01\u2013#04 & Shadow Bots",
         window: "Dec 16 \u2013 Dec 19, 2026",
-        scope: "Core Portal + Subsites #1\u2013#5 + Standings (#7)",
+        scope: "V1.0 Active: Core (#00) + Mixed (#05) \xB7 Progressive #01\u2013#04 + Standings (#7)",
         deliverables: [
-          "V1.0 (Dec 16): Genesis Public Launch \u2014 Core Portal + 5 Arenas, guest sandbox, @handle sign-up & 500 Early-Bird Wave",
-          "V1.1 (Dec 17): 2\u201310p Arena Duels (1, 5, 15, 30, 60, 120 min, 15-min URL, 0 quota loss, Unrated default + mutual Rated)",
+          "V1.0 (Dec 16): Mixed-First Genesis Launch \u2014 Core Portal (#00) + Flagship Mixed Olympiad (#05) active Day-1 (TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, TRK-16 Seed 300); #01\u2013#04 hold Seed 60 continuity for progressive unlock",
+          "V1.1 (Dec 17): 2\u201310p Arena Duels (#05 Live, #01\u2013#04 progressive \xB7 1\u2013120 min, 15-min URL, 0 quota loss, Unrated default + mutual Rated)",
           "V1.2 (Dec 18): Shadow Bot Gauntlet (12 personas, 0\u20133200+) & Public Standings (Subsite #7 \u2014 20-ELO System)",
           "V1.3 (Dec 19): Free Printable Guidebook (KaTeX renderer) and cross-site global notification bell"
         ],
@@ -1941,11 +1975,11 @@ var init_ecosystem = __esm({
             code: "Phase 0 \xB7 Sprint",
             date: "Dec 6 \u2013 Dec 15, 2026",
             title: "10-Day Core Build & Internal Audit",
-            summary: "Full-stack engineering sprint building Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers edge automation (Zero GitHub Actions), all 5 Core Arenas, Contest Engine, and Co-Founders\u2019 5 \xD7 4 Golden Question Bank Vault (Rayaan Tasnim & Jalees Habib).",
+            summary: "Full-stack engineering sprint building Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers edge automation (Zero GitHub Actions), Core Portal (#00) + Flagship Mixed Olympiad (#05) for Dec 16 V1.0, progressive Subject Arenas (#01\u2013#04), Contest Engine, and Co-Founders\u2019 5 \xD7 4 Golden Question Bank Vault (Rayaan Tasnim & Jalees Habib).",
             highlights: [
               "Arithmo-Core-SDK & Unified Firebase (Auth + Firestore) cross-domain synchronization",
               "Cloudflare Workers edge automation (Zero GitHub Actions)",
-              "All 5 Core Arenas + Contest Engine pre-production verification",
+              "Core Portal (#00) + Mixed Olympiad (#05) Day-1 verification & #01\u2013#04 Seed 60 continuity",
               "Co-Founders\u2019 5 \xD7 4 Golden Question Bank Vault authored by Rayaan Tasnim & Jalees Habib"
             ],
             accentColor: "#94A3B8"
@@ -1956,29 +1990,29 @@ var init_ecosystem = __esm({
         id: "series-1",
         filterLabel: "Series 1: V1.0\u2013V1.3",
         badge: "Series 1",
-        title: "V1.0 \u2013 V1.3 \u2014 Genesis Core, 5 Arenas & Shadow Bot Gauntlet",
+        title: "V1.0 \u2013 V1.3 \u2014 Mixed-First Genesis Core (#00 + #05), Progressive #01\u2013#04 & Shadow Bots",
         dateRange: "Dec 16 \u2013 Dec 19, 2026",
-        tagline: "Public genesis launch of all 5 Core Olympiad Arenas, 2\u201310p Arena Duels, 12 Shadow Bots & 20-ELO Standings",
+        tagline: "Day-1 Dec 16 launch of Core Portal (#00) & Flagship Mixed Olympiad (#05) activating TRK-05/10/15/16; progressive unlock of #01\u2013#04 holding Seed 60 continuity alongside Duels & 12 Shadow Bots",
         accentColor: "#00F0FF",
         steps: [
           {
             code: "V1.0",
-            date: "Dec 16, 2026 \xB7 Genesis Public Launch",
-            title: "Core Portal + 5 Core Olympiad Arenas & Genesis Wave 500",
-            summary: "Core Portal + 5 Core Olympiad Arenas, guest sandbox access, custom @handle sign-up, and First 500 Early-Bird Cohorts (Founding Singularity 50, Pro 100, Genesis Wave 500) unlocked by competing in \u22652 Rated contests with \u22652 solves each.",
+            date: "Dec 16, 2026 \xB7 Mixed-First Genesis Launch",
+            title: "Core Portal (#00) + Flagship Mixed Olympiad (#05) & Genesis Wave 500",
+            summary: "Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) go live Day-1 on Dec 16 (activating TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, TRK-16 Seed 300), while single-domain Subject Arenas (#01\u2013#04) hold Seed 60 baseline continuity (4 \xD7 60 = 240 + 60 = 300) for progressive post-V1.0 unlock alongside First 500 Early-Bird Cohorts.",
             highlights: [
-              "Founding Singularity 50 (3 mos FREE) & Pro 100 (3 mos FREE) + Genesis Wave 500",
-              "Mandatory unlock rule: \u22652 Rated contests with at least 2 successful solves in each",
-              "First 5 Founding Academies = 25% OFF for 3 months after KYB verification",
-              "Frictionless 60s guest sandbox preview + custom @handle onboarding"
+              "Day-1 Active Dec 16: Core Portal (#00) + Mixed Olympiad (#05) \xB7 TRK-05 (200), TRK-10 (0), TRK-15 (60), TRK-16 (300)",
+              "Subject Arenas #01\u2013#04 Progressive Unlock (Post-V1.0) preserving Seed 60 continuity for zero Track #16 rating jump",
+              "Founding Singularity 50 (3 mos FREE) & Pro 100 (3 mos FREE) unlocked via \u22652 Rated contests (\u22652 solves each)",
+              "First 5 KYB Founding Academies (25% OFF 3 mos) + frictionless 60s guest sandbox & @handle onboarding"
             ],
             accentColor: "#00F0FF"
           },
           {
             code: "V1.1",
             date: "Dec 17, 2026",
-            title: "2\u201310p Arena Duels & Direct Rival Challenges in Subsites #1\u2013#5",
-            summary: "Configurable 1, 5, 15, 30, 60, or 120-minute Arena Duels for 2 to 10 players pulling from an infinite unseen/AI stream (+5 to +50 pts, zero negative marks, 3-level tie-breaker) plus 15-min Rival URLs with zero quota loss.",
+            title: "2\u201310p Arena Duels & Direct Rival Challenges (#05 Live \xB7 #01\u2013#04 Progressive)",
+            summary: "Configurable 1, 5, 15, 30, 60, or 120-minute Arena Duels for 2 to 10 players live in Mixed Olympiad (#05) and rolling out across #01\u2013#04 as each subject arena unlocks, pulling from an infinite unseen/AI stream (+5 to +50 pts, zero negative marks, 3-level tie-breaker) plus 15-min Rival URLs with zero quota loss.",
             highlights: [
               "Ranked Arena Duels & Direct Rivals: 1, 5, 15, 30, 60, or 120 min \xB7 2 to 10 players",
               "Default Unrated mode with mutual-consent Rated option + infinite unseen/AI problem stream",
@@ -3330,10 +3364,9 @@ var init_media = __esm({
   }
 });
 
-// src/assets/images/hero_olympiad_monument_1795365454544.jpg
+// asset-rel:src/assets/images/hero_olympiad_monument_1795365454544.jpg
 var require_hero_olympiad_monument_1795365454544 = __commonJS({
-  "src/assets/images/hero_olympiad_monument_1795365454544.jpg"(exports2, module2) {
-    "use strict";
+  "asset-rel:src/assets/images/hero_olympiad_monument_1795365454544.jpg"(exports2, module2) {
     module2.exports = "src/assets/images/hero_olympiad_monument_1795365454544.jpg";
   }
 });
@@ -6041,6 +6074,10 @@ var init_HomePage = __esm({
         a: "Inside our first 500 Early-Bird cohort, entrants must compete in at least 2 Rated contests with at least 2 successful solves in each to unlock rewards & badges: the first 50 qualified @handles receive 3 months FREE Singularity ($12.99/mo value), the next 100 receive 3 months FREE Pro ($5.99/mo value), and the first 5 KYB-approved Founding Academies receive 25% OFF their first 3 months. Referring 3 verified friends grants +$2.00 closed-loop Arithmo Wallet Credit."
       },
       {
+        q: "Which arenas go live on Dec 16 (V1.0 Genesis) vs progressive unlock?",
+        a: "Arithmo-Edge launches Mixed-First on December 16, 2026: Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) go live Day-1 (activating TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, and TRK-16 Seed 300). Single-domain Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics) unlock progressively post-V1.0 while holding a baseline Seed 60 each (4 \xD7 60 + 60 = 300) so Track #16 experiences zero rating jumps on unlock."
+      },
+      {
         q: "Where do 2\u201310p Arena Duels and Shadow Bot Gauntlets happen vs official Contests?",
         a: "Every 2\u201310 player Arena Duel (1\u2013120 min, Unrated default + mutual Rated), Direct Rival Challenge (15-min URL), and Shadow Bot Gauntlet lives strictly inside the 5 Core Arenas (Subsites #1\u2013#5), while the Contest Portal (Subsite #6) runs Live and Upcoming Official & Warm-Up Contests exclusively."
       }
@@ -6048,7 +6085,7 @@ var init_HomePage = __esm({
     HomePage = () => {
       const countdown = useCountdown();
       const [portalCategory, setPortalCategory] = (0, import_react9.useState)("all");
-      const [activeArenaKey, setActiveArenaKey] = (0, import_react9.useState)("nt");
+      const [activeArenaKey, setActiveArenaKey] = (0, import_react9.useState)("mixed");
       const activeArena = ARENA_CATALOG[activeArenaKey];
       return /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)(import_jsx_runtime8.Fragment, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)(
@@ -6245,7 +6282,7 @@ var init_HomePage = __esm({
               alt: "Live 60-second mathematical sprint interface and instant ELO telemetry",
               kicker: "Deterministic Client Grader \xB7 Zero Latency",
               title: "Instant Olympiad Calibration Before Registration",
-              summary: "Every integer check runs locally at zero server latency\u2014estimating provisional ELO brackets across all 5 arenas while keeping @handle reservations previewed until V1.0 opens on December 16, 2026.",
+              summary: "Every integer check runs locally at zero server latency\u2014projecting provisional Day-1 Mixed Olympiad (#05) and Subject Arena (#01\u2013#04) telemetry while @handle reservations preview until our Mixed-First V1.0 Genesis launch on December 16, 2026.",
               details: [
                 "Your simulated Arena Readiness rating combines baseline problem difficulty (1350\u20131850 ELO) with a deterministic solve-speed multiplier, automatically mapping you to one of the 12 canonical Shadow Bot sparring tiers from Spark through Apex.",
                 "Once public Gmail SSO onboarding opens, every verified @handle permanently locks across all 14 federated websites via Arithmo-Core-SDK (engine.js), giving new entrants 7 days of free rename flexibility."
@@ -6351,9 +6388,15 @@ var init_HomePage = __esm({
               className: portalCategory !== "all" && portal.category !== portalCategory ? "hidden" : "",
               children: /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)(SpotlightCard, { className: "rounded-xl p-4 space-y-2 flex flex-col justify-between h-full", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "space-y-1.5", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex items-center justify-between gap-2 text-[11px] font-mono-tabular", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tabular", children: [
                     /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { style: { color: portal.accentColor }, children: portal.tag }),
-                    /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "text-slate-500", children: portal.categoryLabel.split(" ")[0] })
+                    portal.launchStatus ? /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
+                      "span",
+                      {
+                        className: portal.launchStatus.isV1Live ? "text-emerald-300 font-semibold" : "text-amber-300 font-semibold",
+                        children: portal.launchStatus.label
+                      }
+                    ) : /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "text-slate-500", children: portal.categoryLabel.split(" ")[0] })
                   ] }),
                   /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h3", { className: "font-display text-sm font-bold text-white", children: portal.shortTitle }),
                   /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "ae-prose text-justify text-xs text-slate-400 leading-relaxed", children: portal.roleSummary })
@@ -6433,11 +6476,21 @@ var init_HomePage = __esm({
                 }
               ),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "absolute inset-0 bg-gradient-to-t from-[#050811] via-[#050811]/45 to-transparent" }),
-              /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "absolute bottom-0 inset-x-0 p-6 space-y-1", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { "data-ha-meta": "", className: "font-mono-tabular text-xs", style: { color: activeArena.color }, children: [
-                  activeArena.code,
-                  " \xB7 ",
-                  activeArena.subsite
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "absolute bottom-0 inset-x-0 p-6 space-y-1.5", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex flex-wrap items-center justify-between gap-2", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { "data-ha-meta": "", className: "font-mono-tabular text-xs", style: { color: activeArena.color }, children: [
+                    activeArena.code,
+                    " \xB7 ",
+                    activeArena.subsite
+                  ] }),
+                  /* @__PURE__ */ (0, import_jsx_runtime8.jsx)(
+                    "span",
+                    {
+                      "data-ha-launch-badge": "",
+                      className: `font-mono-tabular text-[11px] font-semibold px-2 py-0.5 rounded border ${activeArena.isV1Live ? "border-emerald-400/40 bg-emerald-500/15 text-emerald-300" : "border-amber-400/40 bg-amber-500/15 text-amber-300"}`,
+                      children: activeArena.launchBadge
+                    }
+                  )
                 ] }),
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { "data-ha-title": "", className: "font-display text-2xl font-bold text-white", children: activeArena.name }),
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { "data-ha-day": "", className: "text-xs text-slate-300", children: activeArena.day })
@@ -6693,7 +6746,7 @@ var init_HomePage = __esm({
             /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "lg:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5", children: [
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "Four-Wave Decimal Production Cadence" }),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h3", { className: "font-display text-lg sm:text-xl font-bold text-white leading-snug", children: "Engineered for Zero-Downtime Public Rollout on arithmo-edge.github.io & Custom .com" }),
-              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Every subsystem unlocks in audited increments across December 2026\u2014starting with the 5 Core Arenas and Shadow Bot Gauntlet in V1.0, scaling through AI & Academy SaaS in V2.0\u2013V3.0, and activating full World Cup governance at Midnight Dec 31, 2026." }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Every subsystem unlocks in audited increments across December 2026\u2014launching Mixed-First on Dec 16 with Core Portal (#00) and Flagship Mixed Olympiad (#05) + Shadow Bot Gauntlet (TRK-05/10/15/16 live; Subject Arenas #01\u2013#04 progressive post-V1.0 with Seed 60 continuity), scaling through AI & Academy SaaS in V2.0\u2013V3.0, and activating full World Cup governance at Midnight Dec 31, 2026." }),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed", children: [
                 "Sequential decimal waves verify Firebase security rules, Cloudflare Edge PAT isolation, closed-loop Lemon Squeezy and bKash/Nagad wallet webhooks, and QPRT-4 ChronoVault failover under live concurrency before the custom ",
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("code", { className: "font-mono-tabular text-cyan-300", children: ".com" }),
@@ -7545,7 +7598,7 @@ var init_WhyArithmoPage = __esm({
               title: "Enter Before V4.0 Grand Singularity Unlocks",
               summary: "Verify early to secure permanent Genesis status across all 14 federated portals, unlocked prior to our custom .com edge cutover.",
               details: [
-                "Series 1\u20134 rollout deploys sequentially across all 14 portals between Dec 16 and Dec 31, 2026 Midnight, culminating in Top 128 World Cup seeding and Arithmo Database activation.",
+                "Series 1\u20134 deploys Mixed-First across Dec 16\u201331, 2026: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01\u2013#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.",
                 "Existing arithmo-edge.github.io endpoints remain permanently synchronized with the upcoming custom .com production deployment via Arithmo-Core-SDK (engine.js)."
               ],
               accentColor: "#8B5CF6"
@@ -7768,10 +7821,20 @@ var init_PortalExplorer14 = __esm({
                   className: `w-full text-left p-4 rounded-xl border transition-all flex items-start justify-between gap-3 ${!inFilter ? "hidden " : ""}${active ? "bg-slate-900/95 border-cyan-400/70 shadow-[0_0_24px_rgba(0,240,255,0.12)]" : "bg-slate-900/45 border-slate-800/90 hover:border-slate-600 hover:bg-slate-900/75"}`,
                   children: [
                     /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "min-w-0 flex-1 space-y-1", children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex items-center gap-2 text-xs font-mono-tabular", children: [
+                      /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-mono-tabular", children: [
                         /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "font-bold", style: { color: node.accentColor }, children: node.tag }),
                         /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "text-slate-600", "aria-hidden": "true", children: "\xB7" }),
-                        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "text-slate-400 truncate", children: node.categoryLabel })
+                        /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "text-slate-400 truncate", children: node.categoryLabel }),
+                        node.launchStatus && /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(import_jsx_runtime10.Fragment, { children: [
+                          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "text-slate-600", "aria-hidden": "true", children: "\xB7" }),
+                          /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+                            "span",
+                            {
+                              className: `text-[11px] font-semibold ${node.launchStatus.isV1Live ? "text-emerald-300" : "text-amber-300"}`,
+                              children: node.launchStatus.label
+                            }
+                          )
+                        ] })
                       ] }),
                       /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { className: "font-display font-bold text-white text-sm sm:text-base truncate", children: node.shortTitle }),
                       /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("div", { className: "text-xs text-slate-400 line-clamp-1", children: node.roleSummary }),
@@ -7804,10 +7867,18 @@ var init_PortalExplorer14 = __esm({
               children: [
                 /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "p-6 sm:p-7 border-b border-slate-800/80 space-y-4", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex flex-wrap items-center justify-between gap-3", children: [
-                    /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex items-center gap-2 text-xs font-mono-tabular", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex flex-wrap items-center gap-2 text-xs font-mono-tabular", children: [
                       /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { "data-pe-tag": "", className: "font-semibold", style: { color: selectedPortal.accentColor }, children: selectedPortal.tag }),
                       /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { className: "text-slate-600", "aria-hidden": "true", children: "/" }),
-                      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { "data-pe-catlabel": "", className: "text-slate-300", children: selectedPortal.categoryLabel })
+                      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)("span", { "data-pe-catlabel": "", className: "text-slate-300", children: selectedPortal.categoryLabel }),
+                      /* @__PURE__ */ (0, import_jsx_runtime10.jsx)(
+                        "span",
+                        {
+                          "data-pe-launch-badge": "",
+                          className: `text-[11px] font-semibold px-2 py-0.5 rounded border ${selectedPortal.launchStatus ? selectedPortal.launchStatus.isV1Live ? "border-emerald-400/40 bg-emerald-500/10 text-emerald-300" : "border-amber-400/40 bg-amber-500/10 text-amber-300" : "hidden"}`,
+                          children: selectedPortal.launchStatus?.label ?? ""
+                        }
+                      )
                     ] }),
                     /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)("div", { className: "flex items-center gap-1.5", children: [
                       /* @__PURE__ */ (0, import_jsx_runtime10.jsxs)(
@@ -8732,6 +8803,10 @@ var init_ArenasEloPage = __esm({
       {
         q: "What happens if my Direct Rival Challenge URL expires after 15 minutes?",
         a: "Expired 15-minute rival invite links return ZERO quota or pack token deduction automatically. Optionally, you may convert unaccepted invitations into the Global Pool with Stealth Bot backfill."
+      },
+      {
+        q: "Why does V1.0 (Dec 16) launch Core (#00) + Mixed Olympiad (#05) first before #01\u2013#04?",
+        a: "Our Mixed-First Staged Rollout concentrates Day-1 matchmaking liquidity into Flagship Mixed Mathematical Olympiad (#05), activating TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (Weighted 70/30 Seed 60), and TRK-16 (Seed 300). Locked Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics) hold a baseline Seed 60 each (4 \xD7 60 = 240 + 60 Mixed = 300) so unlocking each domain progressively post-V1.0 produces zero Track #16 rating jump."
       }
     ];
     ArenasEloPage = () => {
@@ -9401,8 +9476,7 @@ var init_ArenasEloPage = __esm({
                     " ",
                     "starts at ",
                     /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "Seed 300.0" }),
-                    " (sum of five 70/30 Core Arena seeds: 5 \xD7 60 from 200 General / 0 Expert) and aggregates all 5 arenas with a",
-                    " ",
+                    " (five 70/30 Core Arena seeds: 5 \xD7 60 from 200 General / 0 Expert), launching Day-1 via Flagship Mixed Olympiad (#05 \xB7 TRK-05/10/15/16) while progressively unlocking Subject Arenas #01\u2013#04 retain Seed 60 continuity so unlocks cause zero rating jump\u2014folding in a ",
                     /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("strong", { children: "+35% bonus from Championship ELO" }),
                     " (Sunday Mega) and a",
                     " ",
@@ -14805,6 +14879,10 @@ var init_RoadmapPage = __esm({
     ];
     ROADMAP_FAQS = [
       {
+        q: "How does the Mixed-First V1.0 Genesis Launch (Dec 16, 2026) roll out the 5 Core Arenas?",
+        a: "On December 16, 2026 (V1.0), Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) launch active first\u2014initializing TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (70/30 Weighted Seed 60), and TRK-16 (Overall All-Rounder Seed 300). Single-domain Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics & Permutation) unlock progressively in post-V1.0 waves while holding a Seed 60 baseline each (4 \xD7 60 = 240 + 60 = 300) for zero Track #16 rating jumps."
+      },
+      {
         q: "When does the custom .com domain launch relative to arithmo-edge.github.io?",
         a: "Our custom .com domain launches alongside the full production ecosystem in 2 months. All arithmo-edge.github.io/Introductory-Landing-Page/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK."
       },
@@ -14940,7 +15018,7 @@ var init_RoadmapPage = __esm({
                 {
                   kicker: "02 \xB7 Canonical 26-Day Launch Sequence \xB7 Dec 6 \u2013 Dec 31, 2026",
                   title: "Decimal Release Rollout Timeline (V1.0 \u2013 V4.0 Grand Singularity)",
-                  subtitle: "Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect every canonical milestone from Arithmo-Core-SDK and the 5 Core Arenas to the Dec 31, 2026 Midnight World Cup and 14th Portal unlock."
+                  subtitle: "Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01\u2013#04 unlocking progressively with Seed 60 continuity) through the Dec 31 Midnight World Cup and 14th Portal."
                 }
               ) }),
               /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(ScrollReveal, { delay: 0.05, children: /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-8", children: [

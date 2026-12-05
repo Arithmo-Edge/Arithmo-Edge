@@ -39,6 +39,10 @@ const HOME_FAQS = [
     a: 'Inside our first 500 Early-Bird cohort, entrants must compete in at least 2 Rated contests with at least 2 successful solves in each to unlock rewards & badges: the first 50 qualified @handles receive 3 months FREE Singularity ($12.99/mo value), the next 100 receive 3 months FREE Pro ($5.99/mo value), and the first 5 KYB-approved Founding Academies receive 25% OFF their first 3 months. Referring 3 verified friends grants +$2.00 closed-loop Arithmo Wallet Credit.',
   },
   {
+    q: 'Which arenas go live on Dec 16 (V1.0 Genesis) vs progressive unlock?',
+    a: 'Arithmo-Edge launches Mixed-First on December 16, 2026: Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) go live Day-1 (activating TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, and TRK-16 Seed 300). Single-domain Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics) unlock progressively post-V1.0 while holding a baseline Seed 60 each (4 × 60 + 60 = 300) so Track #16 experiences zero rating jumps on unlock.',
+  },
+  {
     q: 'Where do 2–10p Arena Duels and Shadow Bot Gauntlets happen vs official Contests?',
     a: 'Every 2–10 player Arena Duel (1–120 min, Unrated default + mutual Rated), Direct Rival Challenge (15-min URL), and Shadow Bot Gauntlet lives strictly inside the 5 Core Arenas (Subsites #1–#5), while the Contest Portal (Subsite #6) runs Live and Upcoming Official & Warm-Up Contests exclusively.',
   },
@@ -47,7 +51,7 @@ const HOME_FAQS = [
 export const HomePage: React.FC = () => {
   const countdown = useCountdown();
   const [portalCategory, setPortalCategory] = useState<'all' | PortalCategoryKey>('all');
-  const [activeArenaKey, setActiveArenaKey] = useState<ArenaKey>('nt');
+  const [activeArenaKey, setActiveArenaKey] = useState<ArenaKey>('mixed');
 
   const activeArena = ARENA_CATALOG[activeArenaKey];
 
@@ -322,7 +326,7 @@ export const HomePage: React.FC = () => {
               alt="Live 60-second mathematical sprint interface and instant ELO telemetry"
               kicker="Deterministic Client Grader · Zero Latency"
               title="Instant Olympiad Calibration Before Registration"
-              summary="Every integer check runs locally at zero server latency—estimating provisional ELO brackets across all 5 arenas while keeping @handle reservations previewed until V1.0 opens on December 16, 2026."
+              summary="Every integer check runs locally at zero server latency—projecting provisional Day-1 Mixed Olympiad (#05) and Subject Arena (#01–#04) telemetry while @handle reservations preview until our Mixed-First V1.0 Genesis launch on December 16, 2026."
               details={[
                 'Your simulated Arena Readiness rating combines baseline problem difficulty (1350–1850 ELO) with a deterministic solve-speed multiplier, automatically mapping you to one of the 12 canonical Shadow Bot sparring tiers from Spark through Apex.',
                 'Once public Gmail SSO onboarding opens, every verified @handle permanently locks across all 14 federated websites via Arithmo-Core-SDK (engine.js), giving new entrants 7 days of free rename flexibility.',
@@ -455,9 +459,21 @@ export const HomePage: React.FC = () => {
               >
                 <SpotlightCard className="rounded-xl p-4 space-y-2 flex flex-col justify-between h-full">
                   <div className="space-y-1.5">
-                    <div className="flex items-center justify-between gap-2 text-[11px] font-mono-tabular">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tabular">
                       <span style={{color: portal.accentColor}}>{portal.tag}</span>
-                      <span className="text-slate-500">{portal.categoryLabel.split(' ')[0]}</span>
+                      {portal.launchStatus ? (
+                        <span
+                          className={
+                            portal.launchStatus.isV1Live
+                              ? 'text-emerald-300 font-semibold'
+                              : 'text-amber-300 font-semibold'
+                          }
+                        >
+                          {portal.launchStatus.label}
+                        </span>
+                      ) : (
+                        <span className="text-slate-500">{portal.categoryLabel.split(' ')[0]}</span>
+                      )}
                     </div>
                     <h3 className="font-display text-sm font-bold text-white">{portal.shortTitle}</h3>
                     <p className="ae-prose text-justify text-xs text-slate-400 leading-relaxed">{portal.roleSummary}</p>
@@ -546,9 +562,21 @@ export const HomePage: React.FC = () => {
                 accentColor={activeArena.color}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050811] via-[#050811]/45 to-transparent" />
-              <div className="absolute bottom-0 inset-x-0 p-6 space-y-1">
-                <div data-ha-meta="" className="font-mono-tabular text-xs" style={{color: activeArena.color}}>
-                  {activeArena.code} · {activeArena.subsite}
+              <div className="absolute bottom-0 inset-x-0 p-6 space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div data-ha-meta="" className="font-mono-tabular text-xs" style={{color: activeArena.color}}>
+                    {activeArena.code} · {activeArena.subsite}
+                  </div>
+                  <span
+                    data-ha-launch-badge=""
+                    className={`font-mono-tabular text-[11px] font-semibold px-2 py-0.5 rounded border ${
+                      activeArena.isV1Live
+                        ? 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300'
+                        : 'border-amber-400/40 bg-amber-500/15 text-amber-300'
+                    }`}
+                  >
+                    {activeArena.launchBadge}
+                  </span>
                 </div>
                 <div data-ha-title="" className="font-display text-2xl font-bold text-white">{activeArena.name}</div>
                 <div data-ha-day="" className="text-xs text-slate-300">{activeArena.day}</div>
@@ -819,9 +847,10 @@ export const HomePage: React.FC = () => {
                 Engineered for Zero-Downtime Public Rollout on arithmo-edge.github.io &amp; Custom .com
               </h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Every subsystem unlocks in audited increments across December 2026—starting with the 5 Core Arenas and
-                Shadow Bot Gauntlet in V1.0, scaling through AI &amp; Academy SaaS in V2.0–V3.0, and activating full
-                World Cup governance at Midnight Dec 31, 2026.
+                Every subsystem unlocks in audited increments across December 2026—launching Mixed-First on Dec 16 with
+                Core Portal (#00) and Flagship Mixed Olympiad (#05) + Shadow Bot Gauntlet (TRK-05/10/15/16 live;
+                Subject Arenas #01–#04 progressive post-V1.0 with Seed 60 continuity), scaling through AI &amp; Academy
+                SaaS in V2.0–V3.0, and activating full World Cup governance at Midnight Dec 31, 2026.
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
                 Sequential decimal waves verify Firebase security rules, Cloudflare Edge PAT isolation, closed-loop

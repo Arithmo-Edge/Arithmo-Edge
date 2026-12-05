@@ -982,7 +982,7 @@ export const WhyArithmoPage: React.FC = () => {
               title="Enter Before V4.0 Grand Singularity Unlocks"
               summary="Verify early to secure permanent Genesis status across all 14 federated portals, unlocked prior to our custom .com edge cutover."
               details={[
-                'Series 1–4 rollout deploys sequentially across all 14 portals between Dec 16 and Dec 31, 2026 Midnight, culminating in Top 128 World Cup seeding and Arithmo Database activation.',
+                'Series 1–4 deploys Mixed-First across Dec 16–31, 2026: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01–#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.',
                 'Existing arithmo-edge.github.io endpoints remain permanently synchronized with the upcoming custom .com production deployment via Arithmo-Core-SDK (engine.js).',
               ]}
               accentColor="#8B5CF6"

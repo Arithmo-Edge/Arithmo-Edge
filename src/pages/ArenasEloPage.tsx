@@ -35,6 +35,10 @@ const ARENA_FAQS = [
     q: 'What happens if my Direct Rival Challenge URL expires after 15 minutes?',
     a: 'Expired 15-minute rival invite links return ZERO quota or pack token deduction automatically. Optionally, you may convert unaccepted invitations into the Global Pool with Stealth Bot backfill.',
   },
+  {
+    q: 'Why does V1.0 (Dec 16) launch Core (#00) + Mixed Olympiad (#05) first before #01–#04?',
+    a: 'Our Mixed-First Staged Rollout concentrates Day-1 matchmaking liquidity into Flagship Mixed Mathematical Olympiad (#05), activating TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (Weighted 70/30 Seed 60), and TRK-16 (Seed 300). Locked Subject Arenas (#01 Number Theory, #02 Algebra, #03 Geometry, #04 Combinatorics) hold a baseline Seed 60 each (4 × 60 = 240 + 60 Mixed = 300) so unlocking each domain progressively post-V1.0 produces zero Track #16 rating jump.',
+  },
 ];
 
 export const ArenasEloPage: React.FC = () => {
@@ -725,9 +729,10 @@ export const ArenasEloPage: React.FC = () => {
                   </h3>
                   <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
                     Published publicly on Subsite #7 Standings, <TechTooltip term="Overall All-Rounder">Overall All-Rounder ELO</TechTooltip>{' '}
-                    starts at <strong>Seed 300.0</strong> (sum of five 70/30 Core Arena seeds: 5 &times; 60 from 200
-                    General / 0 Expert) and aggregates all 5 arenas with a{' '}
-                    <strong>+35% bonus from Championship ELO</strong> (Sunday Mega) and a{' '}
+                    starts at <strong>Seed 300.0</strong> (five 70/30 Core Arena seeds: 5 &times; 60 from 200
+                    General / 0 Expert), launching Day-1 via Flagship Mixed Olympiad (#05 · TRK-05/10/15/16) while
+                    progressively unlocking Subject Arenas #01–#04 retain Seed 60 continuity so unlocks cause zero rating
+                    jump—folding in a <strong>+35% bonus from Championship ELO</strong> (Sunday Mega) and a{' '}
                     <strong>+50% contribution from Member Academy ELO</strong> (plus 10% into Contribution ELO).
                   </p>
                   <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">

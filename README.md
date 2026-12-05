@@ -102,12 +102,12 @@ flowchart TB
 <summary><strong>1. The 14 Federated Portals (Core Portal + Subsites #1–#13)</strong></summary>
 <br />
 
-- **0. Core Portal (`arithmo-edge.github.io/Arithmo-Edge/`):** Gmail SSO onboarding, `@handle` registration (7-day 1-time free rename; `$2.99` once/year thereafter; permanent `@handle` tombstone upon deletion), Free Printable Guidebook, Internal `Arithmo Wallet` checkout, and Co-Founder Patronage hub.
-- **1. Number Theory Arena (`arithmo-edge.github.io/number-theory/`):** Fixed `#00F0FF` Electric Cyan arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Foundry Initiate* → *Arithmetic Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
-- **2. Algebra Arena (`arithmo-edge.github.io/algebra/`):** Fixed `#8B5CF6` Vibrant Violet arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Variable Initiate* → *Algebraic Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
-- **3. Geometry Arena (`arithmo-edge.github.io/geometry/`):** Fixed `#F59E0B` Laser Amber arena; Mon–Thu Codeforces-Div rated rounds; built-in GeoGebra studio; 12 titles (*Euclidean Initiate* → *Geometric Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
-- **4. Combinatorics &amp; Permutation Arena (`arithmo-edge.github.io/combinatorics/`):** Fixed `#10B981` Mint Emerald arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Counting Initiate* → *Combinatorial Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
-- **5. Mixed Mathematical Olympiad Arena (`arithmo-edge.github.io/mixed-olympiad/`):** Fixed `#F43F5E` Crimson Rose arena; guaranteed Friday Flagship Mixed Olympiad + Periodic Sunday Mega anchor; 12 titles (*Olympiad Initiate* → *Omni-Olympiad Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **0. Core Portal (`arithmo-edge.github.io/Arithmo-Edge/`):** **V1.0 Genesis Live (Dec 16, 2026)** alongside Mixed Olympiad (`#05`). Gmail SSO onboarding, `@handle` registration (7-day 1-time free rename; `$2.99` once/year thereafter; permanent `@handle` tombstone upon deletion), Free Printable Guidebook, Internal `Arithmo Wallet` checkout, Overall All-Rounder Rating (`TRK-16` Seed `300`), and Co-Founder Patronage hub.
+- **1. Number Theory Arena (`arithmo-edge.github.io/number-theory/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#00F0FF` Electric Cyan arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Foundry Initiate* → *Arithmetic Singularity*); Seed `60` continuity (`TRK-01` 200 / `TRK-06` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **2. Algebra Arena (`arithmo-edge.github.io/algebra/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#8B5CF6` Vibrant Violet arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Variable Initiate* → *Algebraic Singularity*); Seed `60` continuity (`TRK-02` 200 / `TRK-07` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **3. Geometry Arena (`arithmo-edge.github.io/geometry/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#F59E0B` Laser Amber arena; Mon–Thu Codeforces-Div rated rounds; built-in GeoGebra studio; 12 titles (*Euclidean Initiate* → *Geometric Singularity*); Seed `60` continuity (`TRK-03` 200 / `TRK-08` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **4. Combinatorics &amp; Permutation Arena (`arithmo-edge.github.io/combinatorics/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#10B981` Mint Emerald arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Counting Initiate* → *Combinatorial Singularity*); Seed `60` continuity (`TRK-04` 200 / `TRK-09` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
+- **5. Mixed Mathematical Olympiad Arena (`arithmo-edge.github.io/mixed-olympiad/`):** **V1.0 Genesis Live (Dec 16, 2026)** · Fixed `#F43F5E` Crimson Rose arena; Day-1 active `TRK-05` (Seed `200`), `TRK-10` (Seed `0`), `TRK-15` (`0.70 × Expert + 0.30 × General`, Seed `60`), &amp; `TRK-16` (`300`); guaranteed Friday Flagship Mixed Olympiad + Periodic Sunday Mega anchor; 12 titles (*Olympiad Initiate* → *Omni-Olympiad Singularity*); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
 - **6. Contest Portal (`arithmo-edge.github.io/contests/`):** **Live &amp; Upcoming Contests only.** Runs the Flexible Weekly Calendar (Mon–Thu Codeforces-Div isolated rounds, Friday Flagship Mixed Olympiad, Saturday Rest Day &amp; Special Window, Periodic Sunday Mega starting with *The Infinite Gauntlet* + `Total + 1` 4-Stage Audit + `35%` Championship ELO bonus), Custom Warm-Up Rounds (`BdMO Dec 21–22`), `5-Minute` Pre-Contest Contracts, General (`Overtime 1/2`, `+30s`, `3-Strike`, `T+3h`), Expert (`2–5` subs, `10–50 pts`, `+1m`, Photo Pause, Last-6 Watermark, `5-Strike`, `5-Level Tie`), `< 3` quorum safeguard, and `6h` Room-Based `Find the Flaw` + `6h` grading (`T+12h`) + `12h` Prime Sovereign Supreme Appeals.
 - **7. Standings Portal (`arithmo-edge.github.io/standings/`):** Public guest-friendly standings serving the **20-ELO System** (`10` Core Arena ELOs + `5` Weighted Arena ELOs [`0.70 × Expert + 0.30 × General`] + `Overall All-Rounder` + `Championship ELO` + `Contribution ELO` + `HQ ELO` + `Dual-Layer Academy ELO`) shielded by 98% Cloudflare Read-Shield snapshots.
 - **8. Arithmo Personal AI (`arithmo-edge.github.io/arithmo-ai/`):** Powered by In-Chat Dual-Model Selector (`1×` General Gemini vs. `2×` Premium Hybrid Qwen-Math-72B + SymPy) governed by dynamic semantic `TokenMeter`.
@@ -238,11 +238,15 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 ─────────────────────────────────────────────────────────────────────────────────────────────
 Phase 0 · Dec 6 – Dec 15, 2026  : 10-Day Core Build Sprint &amp; Internal Audit
   - Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers (Zero GitHub Actions),
-    5 Core Arenas, Contest Engine, and Co-Founders' 5x4 Golden Question Bank Vault (Rayaan &amp; Jalees)
+    Core Portal (#00) + Mixed Olympiad (#05) Dec 16 readiness, Progressive Subject Arenas (#01–#04 · Seed 60 continuity),
+    Contest Engine, and Co-Founders' 5x4 Golden Question Bank Vault (Rayaan &amp; Jalees)
 
-Series 1 · Dec 16 – Dec 19, 2026 : Genesis Core, 5 Arenas &amp; Shadow Bot Gauntlet
-  - V1.0 (Dec 16): Genesis Public Launch — Core Portal + 5 Core Arenas, guest access, @handle sign-up &amp; 500 Early-Bird
-  - V1.1 (Dec 17): 2–10p Arena Duels (1, 5, 15, 30, 60, 120 min; 15-min Rival URL; Unrated default + mutual Rated)
+Series 1 · Dec 16 – Dec 19, 2026 : Mixed-First Genesis Core (#00 + #05), Progressive #01–#04 &amp; Shadow Bots
+  - V1.0 (Dec 16): Mixed-First Genesis Launch — Core Portal (#00) + Flagship Mixed Olympiad (#05) active Day-1
+                   (TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, TRK-16 Seed 300);
+                   Subject Arenas #01–#04 unlock progressively post-V1.0 holding Seed 60 continuity (4×60 + 60 = 300);
+                   guest access, @handle sign-up &amp; 500 Early-Bird
+  - V1.1 (Dec 17): 2–10p Arena Duels (#05 Live · #01–#04 Progressive; 1–120 min; 15-min Rival URL; Unrated + mutual Rated)
   - V1.2 (Dec 18): Shadow Bot Gauntlet (Spark -&gt; Vanguard 2885 -&gt; Apex BOT 3000+) &amp; Public Standings (#7 · 20-ELO)
   - V1.3 (Dec 19): Free Printable Guidebook (KaTeX) &amp; cross-site global notification bell
 

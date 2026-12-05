@@ -240,7 +240,7 @@ export const PortalExplorer14: React.FC<PortalExplorer14Props> = ({
                   }`}
                 >
                   <div className="min-w-0 flex-1 space-y-1">
-                    <div className="flex items-center gap-2 text-xs font-mono-tabular">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-mono-tabular">
                       <span className="font-bold" style={{color: node.accentColor}}>
                         {node.tag}
                       </span>
@@ -248,6 +248,20 @@ export const PortalExplorer14: React.FC<PortalExplorer14Props> = ({
                         ·
                       </span>
                       <span className="text-slate-400 truncate">{node.categoryLabel}</span>
+                      {node.launchStatus && (
+                        <>
+                          <span className="text-slate-600" aria-hidden="true">
+                            ·
+                          </span>
+                          <span
+                            className={`text-[11px] font-semibold ${
+                              node.launchStatus.isV1Live ? 'text-emerald-300' : 'text-amber-300'
+                            }`}
+                          >
+                            {node.launchStatus.label}
+                          </span>
+                        </>
+                      )}
                     </div>
                     <div className="font-display font-bold text-white text-sm sm:text-base truncate">
                       {node.shortTitle}
@@ -287,7 +301,7 @@ export const PortalExplorer14: React.FC<PortalExplorer14Props> = ({
               {/* Inspector Header */}
               <div className="p-6 sm:p-7 border-b border-slate-800/80 space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div className="flex items-center gap-2 text-xs font-mono-tabular">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-mono-tabular">
                     <span data-pe-tag="" className="font-semibold" style={{color: selectedPortal.accentColor}}>
                       {selectedPortal.tag}
                     </span>
@@ -295,6 +309,18 @@ export const PortalExplorer14: React.FC<PortalExplorer14Props> = ({
                       /
                     </span>
                     <span data-pe-catlabel="" className="text-slate-300">{selectedPortal.categoryLabel}</span>
+                    <span
+                      data-pe-launch-badge=""
+                      className={`text-[11px] font-semibold px-2 py-0.5 rounded border ${
+                        selectedPortal.launchStatus
+                          ? selectedPortal.launchStatus.isV1Live
+                            ? 'border-emerald-400/40 bg-emerald-500/10 text-emerald-300'
+                            : 'border-amber-400/40 bg-amber-500/10 text-amber-300'
+                          : 'hidden'
+                      }`}
+                    >
+                      {selectedPortal.launchStatus?.label ?? ''}
+                    </span>
                   </div>
 
                   {/* Sequential 1..14 Tour Controls */}

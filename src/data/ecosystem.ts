@@ -130,6 +130,8 @@ export interface ArenaInfo {
   color: string;
   subsite: string;
   day: string;
+  launchBadge: string;
+  isV1Live: boolean;
   titles: Array<{min: number; max: number; title: string}>;
 }
 
@@ -140,7 +142,9 @@ export const ARENA_CATALOG: Record<ArenaKey, ArenaInfo> = {
     name: 'Number Theory',
     color: '#00F0FF',
     subsite: 'arithmo-edge.github.io/number-theory/',
-    day: 'Mon–Thu Codeforces-Div Isolated Rounds',
+    day: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
+    launchBadge: 'Progressive Unlock (Post-V1.0)',
+    isV1Live: false,
     titles: [
       {min: 0, max: 499, title: 'FOUNDRY INITIATE'},
       {min: 500, max: 899, title: 'COMPOSITE APPRENTICE'},
@@ -162,7 +166,9 @@ export const ARENA_CATALOG: Record<ArenaKey, ArenaInfo> = {
     name: 'Algebra',
     color: '#8B5CF6',
     subsite: 'arithmo-edge.github.io/algebra/',
-    day: 'Mon–Thu Codeforces-Div Isolated Rounds',
+    day: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
+    launchBadge: 'Progressive Unlock (Post-V1.0)',
+    isV1Live: false,
     titles: [
       {min: 0, max: 499, title: 'VARIABLE INITIATE'},
       {min: 500, max: 899, title: 'LINEAR APPRENTICE'},
@@ -184,7 +190,9 @@ export const ARENA_CATALOG: Record<ArenaKey, ArenaInfo> = {
     name: 'Geometry',
     color: '#F59E0B',
     subsite: 'arithmo-edge.github.io/geometry/',
-    day: 'Mon–Thu Codeforces-Div Isolated Rounds',
+    day: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
+    launchBadge: 'Progressive Unlock (Post-V1.0)',
+    isV1Live: false,
     titles: [
       {min: 0, max: 499, title: 'EUCLIDEAN INITIATE'},
       {min: 500, max: 899, title: 'ANGLE APPRENTICE'},
@@ -206,7 +214,9 @@ export const ARENA_CATALOG: Record<ArenaKey, ArenaInfo> = {
     name: 'Combinatorics & Permutation',
     color: '#10B981',
     subsite: 'arithmo-edge.github.io/combinatorics/',
-    day: 'Mon–Thu Codeforces-Div Isolated Rounds',
+    day: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
+    launchBadge: 'Progressive Unlock (Post-V1.0)',
+    isV1Live: false,
     titles: [
       {min: 0, max: 499, title: 'COUNTING INITIATE'},
       {min: 500, max: 899, title: 'FACTORIAL APPRENTICE'},
@@ -228,7 +238,9 @@ export const ARENA_CATALOG: Record<ArenaKey, ArenaInfo> = {
     name: 'Mixed Mathematical Olympiad',
     color: '#F43F5E',
     subsite: 'arithmo-edge.github.io/mixed-olympiad/',
-    day: 'Guaranteed Friday Flagship + Periodic Sunday Mega',
+    day: 'V1.0 Genesis Live (Dec 16) · Weekly Friday Flagship + Sunday Mega',
+    launchBadge: 'V1.0 Genesis Live (Dec 16)',
+    isV1Live: true,
     titles: [
       {min: 0, max: 499, title: 'OLYMPIAD INITIATE'},
       {min: 500, max: 899, title: 'AXIOM APPRENTICE'},
@@ -278,6 +290,10 @@ export interface PortalNode {
   keyCapabilities: string[];
   subsystems: PortalSubsystem[];
   arenaKey?: ArenaKey;
+  launchStatus?: {
+    label: string;
+    isV1Live: boolean;
+  };
   syllabusTopics?: string[];
   relatedDocPage: {
     href: PageId;
@@ -292,19 +308,23 @@ export const PORTALS_14: PortalNode[] = [
     category: 'core',
     categoryLabel: 'Core Infrastructure & Identity',
     tag: '00 · Core Portal',
+    launchStatus: {
+      label: 'V1.0 Genesis Live (Dec 16)',
+      isV1Live: true,
+    },
     shortTitle: 'Arithmo-Edge Core Portal',
-    roleSummary: 'Central Auth, @handle Governance, Closed-Loop Wallet & All-Rounder Telemetry',
+    roleSummary: 'V1.0 Genesis Live (Dec 16) · Central Auth, @handle Governance & All-Rounder Telemetry',
     displayUrl: 'arithmo-edge.github.io/Arithmo-Edge/',
     fullUrl: 'https://arithmo-edge.github.io/Arithmo-Edge/',
     title: 'Core Portal: Arithmo-Edge Core Portal',
     titleHeader: 'Core Portal: Arithmo-Edge Core Portal',
-    desc: 'Primary hub for Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating, and ☕ Support the 13-Year-Old System Architect / Buy Me a Coffee.',
+    desc: 'Primary V1.0 Genesis hub launching Dec 16, 2026 alongside Flagship Mixed Mathematical Olympiad (#05). Orchestrates Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating (Seed 300), and ☕ Support the 13-Year-Old System Architect / Buy Me a Coffee.',
     architectureIntro:
-      'Serving as the root entry point of the 14-portal federation, the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, and hosts the centralized Personal Arithmo Wallet and subscription entitlement console. Every identity mutation or credit pack purchase synchronizes through Arithmo-Core-SDK (engine.js) in real time without exposing payment or PII keys to public arena repositories.',
-    access: 'Guest Browsing Permitted · @handle Required for Rated, Wallet & Subscriptions',
+      'Serving as the V1.0 Genesis root entry point on Dec 16, 2026 alongside Flagship Mixed Olympiad (#05), the Core Portal orchestrates Firebase Authentication via Gmail SSO, mints unique @handle identities across all 13 downstream subsites, activates TRK-16 Overall All-Rounder telemetry (Seed 300 with 4 × 60 continuity for progressively unlocking Subject Arenas #01–#04), and hosts the centralized Personal Arithmo Wallet without exposing payment or PII keys to public arena repositories.',
+    access: 'V1.0 Genesis Live (Dec 16) · Guest Browsing Permitted / @handle Required for Rated & Wallet',
     accentColor: '#00F0FF',
     themeLabel: '#00F0FF Electric Cyan (Obsidian Core)',
-    schedule: '24/7 Global Hub · Live Countdown & Round Dispatch',
+    schedule: 'V1.0 Genesis Live (Dec 16, 2026) · 24/7 Global Hub & Mixed-First Dispatch',
     eloTracks: '20-ELO System: 10 Core + 5 Weighted Arena (70% Expert + 30% General) + All-Rounder + Championship + Contribution + HQ + Academy ELO',
     aiSecurityStack: 'WalletLedger, TokenMeter, ComplianceGuard AI, Read-Shield Edge Cache',
     sdkSyncHooks: [
@@ -356,19 +376,23 @@ export const PORTALS_14: PortalNode[] = [
     category: 'arena',
     categoryLabel: 'Core Mathematical Arena',
     tag: '01 · Subsite #1',
+    launchStatus: {
+      label: 'Progressive Unlock (Post-V1.0)',
+      isV1Live: false,
+    },
     shortTitle: 'Number Theory Arena',
-    roleSummary: 'Mon–Thu Codeforces-Div Rounds · #00F0FF Electric Cyan · 12 Ranks & Modular Rigor',
+    roleSummary: 'Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #00F0FF Electric Cyan · Seed 60 Continuity',
     displayUrl: 'arithmo-edge.github.io/number-theory/',
     fullUrl: 'https://arithmo-edge.github.io/number-theory/',
     title: 'Subsite #1: Number Theory Arena',
     titleHeader: 'Subsite #1: Number Theory Arena',
-    desc: 'Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Houses isolated General ELO and Expert ELO tracks, 2–10 player Arena Duels, 12 canonical titles, and hidden topic tags during rated rounds.',
+    desc: 'Dedicated Number Theory arena operating on a fixed #00F0FF Electric Cyan dark theme. Unlocks progressively in post-V1.0 waves while preserving its Day-1 Seed 60 baseline (200 General / 0 Expert) inside Track #16 Overall All-Rounder.',
     architectureIntro:
-      'Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under the Strict No-Mixed ELO Policy, fast numerical computation updates General ELO (Mon–Thu Codeforces-Div rounds with +30s increment & T+3h settlement) while formal LaTeX proof rounds update Expert ELO (5-Min Contract, 2–5 subs/Q, T+12h settlement)—combining via Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) for badge progression across 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.',
-    access: 'Fixed #00F0FF Electric Cyan · Guest Unrated (0 ELO) / @handle Rated',
+      'Number Theory Arena isolates all divisibility, modular arithmetic, Diophantine equations, and analytic prime competition inside its own Electric Cyan micro-frontend. Under our Mixed-First Staged Rollout, Subsite #1 unlocks progressively post-V1.0 while holding a deterministic baseline Seed 60 (TRK-01 200 General / TRK-06 0 Expert) so Track #16 (Seed 300) experiences zero rating jump on unlock. Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) governs 12 canonical titles, capping pure speed-grinders at 900 ELO (Tier 03 Scout) and protecting 1500+ Forge and 2000+ Sentinel gates.',
+    access: 'Progressive Unlock (Post-V1.0) · Fixed #00F0FF Electric Cyan · Seed 60 Continuity',
     accentColor: '#00F0FF',
     themeLabel: '#00F0FF Electric Cyan (Locked Arena Theme)',
-    schedule: 'Frequent Mon–Thu Codeforces-Div Isolated Rounds · General & Expert Tracks',
+    schedule: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
     eloTracks: '2 Isolated Tracks: NT General ELO + NT Expert ELO (12 Canonical Titles)',
     aiSecurityStack: 'SymPyVeritas, ProofGrader, TagArchitect, Browser BigInt Miller-Rabin',
     sdkSyncHooks: [
@@ -423,19 +447,23 @@ export const PORTALS_14: PortalNode[] = [
     category: 'arena',
     categoryLabel: 'Core Mathematical Arena',
     tag: '02 · Subsite #2',
+    launchStatus: {
+      label: 'Progressive Unlock (Post-V1.0)',
+      isV1Live: false,
+    },
     shortTitle: 'Algebra Arena',
-    roleSummary: 'Mon–Thu Codeforces-Div Rounds · #8B5CF6 Vibrant Violet · Functional Equations & Inequalities',
+    roleSummary: 'Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #8B5CF6 Vibrant Violet · Seed 60 Continuity',
     displayUrl: 'arithmo-edge.github.io/algebra/',
     fullUrl: 'https://arithmo-edge.github.io/algebra/',
     title: 'Subsite #2: Algebra Arena',
     titleHeader: 'Subsite #2: Algebra Arena',
-    desc: 'Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Tracks isolated General & Expert ELOs across 12 tiers from Variable Initiate to Algebraic Singularity.',
+    desc: 'Dedicated Algebra arena operating on a fixed #8B5CF6 Vibrant Violet dark theme. Unlocks progressively in post-V1.0 waves while holding its Seed 60 baseline (200 General / 0 Expert) across 12 tiers from Variable Initiate to Algebraic Singularity.',
     architectureIntro:
-      'Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. By keeping Algebra ratings strictly independent from Number Theory or Geometry, specialists in Cauchy-Schwarz optimization or Galois theory cannot inflate unrelated arena ranks—while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.',
-    access: 'Fixed #8B5CF6 Vibrant Violet · Guest Unrated / @handle Rated',
+      'Algebra Arena provides a dedicated Vibrant Violet environment for polynomials, inequalities, functional equations, recurrences, and abstract algebraic structures. Unlocks progressively post-V1.0 under our Mixed-First rollout while preserving its Day-1 Seed 60 baseline (TRK-02 200 General / TRK-07 0 Expert) so Track #16 experiences zero rating jumps on activation—while Python SymPy sandboxes deterministically verify symbolic identities and counterexample boundary checks.',
+    access: 'Progressive Unlock (Post-V1.0) · Fixed #8B5CF6 Vibrant Violet · Seed 60 Continuity',
     accentColor: '#8B5CF6',
     themeLabel: '#8B5CF6 Vibrant Violet (Locked Arena Theme)',
-    schedule: 'Frequent Mon–Thu Codeforces-Div Isolated Rounds · General & Expert Tracks',
+    schedule: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
     eloTracks: '2 Isolated Tracks: Algebra General ELO + Algebra Expert ELO (12 Tiers)',
     aiSecurityStack: 'SymPyVeritas, TrapWeaver, ProofGrader, AdversarialRedTeam AI',
     sdkSyncHooks: [
@@ -490,19 +518,23 @@ export const PORTALS_14: PortalNode[] = [
     category: 'arena',
     categoryLabel: 'Core Mathematical Arena',
     tag: '03 · Subsite #3',
+    launchStatus: {
+      label: 'Progressive Unlock (Post-V1.0)',
+      isV1Live: false,
+    },
     shortTitle: 'Geometry Arena',
-    roleSummary: 'Mon–Thu Codeforces-Div Rounds · #F59E0B Laser Amber · Built-In GeoGebra Construction Studio',
+    roleSummary: 'Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #F59E0B Laser Amber · Seed 60 Continuity',
     displayUrl: 'arithmo-edge.github.io/geometry/',
     fullUrl: 'https://arithmo-edge.github.io/geometry/',
     title: 'Subsite #3: Geometry Arena',
     titleHeader: 'Subsite #3: Geometry Arena',
-    desc: 'Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Supports GeoGebra-style Geometry construction tools in Expert Mode from Euclidean Initiate to Geometric Singularity.',
+    desc: 'Dedicated Geometry arena operating on a fixed #F59E0B Laser Amber dark theme. Unlocks progressively post-V1.0 with Seed 60 baseline continuity (200 General / 0 Expert) and GeoGebra construction tools in Expert Mode.',
     architectureIntro:
-      'Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Unlike plain text forums, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio directly beside the problem statement alongside automatic clock-paused photo diagram uploads protected by Adaptive Rolling Last-6 ink @handle watermarks.',
-    access: 'Fixed #F59E0B Laser Amber · Guest Unrated / @handle Rated',
+      'Geometry Arena unifies synthetic Euclidean reasoning, projective transformations, and complex/barycentric methods inside a high-contrast Laser Amber workspace. Slated for progressive post-V1.0 unlock while maintaining a Seed 60 baseline (TRK-03 200 General / TRK-08 0 Expert) inside Track #16, Expert Column 2 embeds an interactive GeoGebra-style Geometry Construction Studio beside clock-paused photo diagram uploads protected by Rolling Last-6 watermarks.',
+    access: 'Progressive Unlock (Post-V1.0) · Fixed #F59E0B Laser Amber · Seed 60 Continuity',
     accentColor: '#F59E0B',
     themeLabel: '#F59E0B Laser Amber (Locked Arena Theme)',
-    schedule: 'Frequent Mon–Thu Codeforces-Div Isolated Rounds · General & Expert Tracks',
+    schedule: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
     eloTracks: '2 Isolated Tracks: Geometry General ELO + Geometry Expert ELO (12 Tiers)',
     aiSecurityStack: 'GeoGebra Sandbox, ProofGrader, AxiomCheck, AdversarialRedTeam AI',
     sdkSyncHooks: [
@@ -557,19 +589,23 @@ export const PORTALS_14: PortalNode[] = [
     category: 'arena',
     categoryLabel: 'Core Mathematical Arena',
     tag: '04 · Subsite #4',
+    launchStatus: {
+      label: 'Progressive Unlock (Post-V1.0)',
+      isV1Live: false,
+    },
     shortTitle: 'Combinatorics & Permutation',
-    roleSummary: 'Mon–Thu Codeforces-Div Rounds · #10B981 Mint Emerald · Graph Theory, Games & Invariants',
+    roleSummary: 'Progressive Unlock (Post-V1.0) · Mon–Thu Rounds · #10B981 Mint Emerald · Seed 60 Continuity',
     displayUrl: 'arithmo-edge.github.io/combinatorics/',
     fullUrl: 'https://arithmo-edge.github.io/combinatorics/',
     title: 'Subsite #4: Combinatorics & Permutation Arena',
     titleHeader: 'Subsite #4: Combinatorics & Permutation Arena',
-    desc: 'Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Tracks General & Expert ELOs from Counting Initiate to Combinatorial Singularity.',
+    desc: 'Dedicated Combinatorics & Permutation arena operating on a fixed #10B981 Mint Emerald dark theme. Unlocks progressively post-V1.0 while holding Seed 60 continuity (200 General / 0 Expert) from Counting Initiate to Combinatorial Singularity.',
     architectureIntro:
-      'Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails—spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Governed by IntuitionForge AI and TrapWeaver, problems emphasize genuine bijections and constructive counterexamples while rewarding 2000+ ELO Sentinel peer reviewers who audit subtle double-counting errors.',
-    access: 'Fixed #10B981 Mint Emerald · Guest Unrated / @handle Rated',
+      'Combinatorics & Permutation Arena centers on discrete ingenuity where brute-force CAS bashing fails—spanning extremal principles, invariants, graph theory, combinatorial games, and probabilistic existence proofs. Unlocks progressively post-V1.0 while holding its Day-1 Seed 60 baseline (TRK-04 200 General / TRK-09 0 Expert) so Track #16 remains jump-free upon activation.',
+    access: 'Progressive Unlock (Post-V1.0) · Fixed #10B981 Mint Emerald · Seed 60 Continuity',
     accentColor: '#10B981',
     themeLabel: '#10B981 Mint Emerald (Locked Arena Theme)',
-    schedule: 'Frequent Mon–Thu Codeforces-Div Isolated Rounds · General & Expert Tracks',
+    schedule: 'Progressive Unlock (Post-V1.0) · Mon–Thu Codeforces-Div Rounds',
     eloTracks: '2 Isolated Tracks: Combinatorics General ELO + Expert ELO (12 Tiers)',
     aiSecurityStack: 'IntuitionForge AI, ProofGrader, SymPyVeritas, PlagioGuard',
     sdkSyncHooks: [
@@ -624,20 +660,24 @@ export const PORTALS_14: PortalNode[] = [
     category: 'arena',
     categoryLabel: 'Flagship Synthesis Arena',
     tag: '05 · Subsite #5',
+    launchStatus: {
+      label: 'V1.0 Genesis Live (Dec 16)',
+      isV1Live: true,
+    },
     shortTitle: 'Mixed Mathematical Olympiad',
-    roleSummary: 'Guaranteed Friday Flagship + Periodic Sunday Mega · #F43F5E Nebula Rose · World Cup Core',
+    roleSummary: 'V1.0 Genesis Live (Dec 16) · Friday Flagship + Periodic Sunday Mega · #F43F5E Nebula Rose',
     displayUrl: 'arithmo-edge.github.io/mixed-olympiad/',
     fullUrl: 'https://arithmo-edge.github.io/mixed-olympiad/',
     title: 'Subsite #5: Mixed Mathematical Olympiad Arena',
     titleHeader: 'Subsite #5: Mixed Mathematical Olympiad Arena',
-    desc: 'Dedicated Mixed Mathematical Olympiad arena operating on a fixed #F43F5E Nebula Rose dark theme. Guaranteed weekly Friday Flagship host, Primary anchor for Overall All-Rounder & Championship ELO (+35% bonus), and Periodic Sunday Mega arena.',
+    desc: 'V1.0 Genesis Flagship arena launching active on Dec 16, 2026 alongside Core Portal (#00) on a fixed #F43F5E Nebula Rose dark theme. Powers Day-1 TRK-05 (Seed 200), TRK-10 (Seed 0), TRK-15 (Seed 60), and TRK-16 (Seed 300), Friday Flagships, and Periodic Sunday Mega.',
     architectureIntro:
-      'Mixed Mathematical Olympiad is the flagship polymathic proving ground of Arithmo-Edge. Designed to replicate full IMO, Putnam, and RMM paper conditions, problems fuse multiple disciplines. Every Friday hosts the guaranteed weekly Mixed Flagship across General & Expert tracks, while Periodic Sunday Mega Contests (starting with Sunday Mega #01: The Infinite Gauntlet 60m speed-run under 4-Stage Total + 1 auditing) feed Championship ELO—adding a 35% bonus into Overall All-Rounder ELO for Top 128 World Cup seeding.',
-    access: 'Fixed #F43F5E Nebula Rose · Primary All-Rounder, Championship & World Cup Anchor',
+      'Mixed Mathematical Olympiad launches active on Day 1 (Dec 16, 2026 V1.0 Genesis) alongside Core Portal (#00) as Arithmo-Edge’s flagship polymathic proving ground. Day-1 telemetry activates TRK-05 Mixed General (Seed 200), TRK-10 Mixed Expert (Seed 0), and TRK-15 Weighted Arena ELO = (0.70 × Expert) + (0.30 × General) (Seed 60), combining with the 4 × 60 locked-arena seeds (#01–#04) for a jump-free Track #16 Overall All-Rounder starting seed of 300. Every Friday hosts the guaranteed Mixed Flagship, while Periodic Sunday Mega feeds +35% Championship ELO for Top 128 World Cup seeding.',
+    access: 'V1.0 Genesis Live (Dec 16) · Fixed #F43F5E Nebula Rose · Primary All-Rounder Anchor',
     accentColor: '#F43F5E',
     themeLabel: '#F43F5E Nebula Rose (Flagship Arena Theme)',
-    schedule: 'Guaranteed Weekly Friday Flagship (General & Expert) + Periodic Sunday Mega',
-    eloTracks: 'Mixed General ELO + Mixed Expert ELO + Championship ELO (+35% All-Rounder)',
+    schedule: 'V1.0 Genesis Live (Dec 16) · Friday Flagship + Periodic Sunday Mega',
+    eloTracks: 'Day-1 Active: TRK-05 (Seed 200) + TRK-10 (Seed 0) + TRK-15 (Seed 60) → TRK-16 (Seed 300)',
     aiSecurityStack: 'TheoremFusion, Module 7 Proctoring, MBTS Clustering, QPRT-4 ChronoVault',
     sdkSyncHooks: [
       'Dispatches Friday Mixed & +35% Championship ELO weight into Overall All-Rounder ratings',
@@ -2046,12 +2086,12 @@ export interface DecimalRolloutPhase {
 export const DECIMAL_ROLLOUT_PHASES: DecimalRolloutPhase[] = [
   {
     version: 'V1.0 – V1.3',
-    title: 'Genesis Core, 5 Arenas & Shadow Bot Gauntlet',
+    title: 'Mixed-First Genesis Core (#00 + #05), Progressive #01–#04 & Shadow Bots',
     window: 'Dec 16 – Dec 19, 2026',
-    scope: 'Core Portal + Subsites #1–#5 + Standings (#7)',
+    scope: 'V1.0 Active: Core (#00) + Mixed (#05) · Progressive #01–#04 + Standings (#7)',
     deliverables: [
-      'V1.0 (Dec 16): Genesis Public Launch — Core Portal + 5 Arenas, guest sandbox, @handle sign-up & 500 Early-Bird Wave',
-      'V1.1 (Dec 17): 2–10p Arena Duels (1, 5, 15, 30, 60, 120 min, 15-min URL, 0 quota loss, Unrated default + mutual Rated)',
+      'V1.0 (Dec 16): Mixed-First Genesis Launch — Core Portal (#00) + Flagship Mixed Olympiad (#05) active Day-1 (TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, TRK-16 Seed 300); #01–#04 hold Seed 60 continuity for progressive unlock',
+      'V1.1 (Dec 17): 2–10p Arena Duels (#05 Live, #01–#04 progressive · 1–120 min, 15-min URL, 0 quota loss, Unrated default + mutual Rated)',
       'V1.2 (Dec 18): Shadow Bot Gauntlet (12 personas, 0–3200+) & Public Standings (Subsite #7 — 20-ELO System)',
       'V1.3 (Dec 19): Free Printable Guidebook (KaTeX renderer) and cross-site global notification bell',
     ],
@@ -2135,11 +2175,11 @@ export const DECIMAL_ROLLOUT_SERIES: RolloutSeriesBlock[] = [
         date: 'Dec 6 – Dec 15, 2026',
         title: '10-Day Core Build & Internal Audit',
         summary:
-          'Full-stack engineering sprint building Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers edge automation (Zero GitHub Actions), all 5 Core Arenas, Contest Engine, and Co-Founders’ 5 × 4 Golden Question Bank Vault (Rayaan Tasnim & Jalees Habib).',
+          'Full-stack engineering sprint building Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers edge automation (Zero GitHub Actions), Core Portal (#00) + Flagship Mixed Olympiad (#05) for Dec 16 V1.0, progressive Subject Arenas (#01–#04), Contest Engine, and Co-Founders’ 5 × 4 Golden Question Bank Vault (Rayaan Tasnim & Jalees Habib).',
         highlights: [
           'Arithmo-Core-SDK & Unified Firebase (Auth + Firestore) cross-domain synchronization',
           'Cloudflare Workers edge automation (Zero GitHub Actions)',
-          'All 5 Core Arenas + Contest Engine pre-production verification',
+          'Core Portal (#00) + Mixed Olympiad (#05) Day-1 verification & #01–#04 Seed 60 continuity',
           'Co-Founders’ 5 × 4 Golden Question Bank Vault authored by Rayaan Tasnim & Jalees Habib',
         ],
         accentColor: '#94A3B8',
@@ -2150,31 +2190,32 @@ export const DECIMAL_ROLLOUT_SERIES: RolloutSeriesBlock[] = [
     id: 'series-1',
     filterLabel: 'Series 1: V1.0–V1.3',
     badge: 'Series 1',
-    title: 'V1.0 – V1.3 — Genesis Core, 5 Arenas & Shadow Bot Gauntlet',
+    title: 'V1.0 – V1.3 — Mixed-First Genesis Core (#00 + #05), Progressive #01–#04 & Shadow Bots',
     dateRange: 'Dec 16 – Dec 19, 2026',
-    tagline: 'Public genesis launch of all 5 Core Olympiad Arenas, 2–10p Arena Duels, 12 Shadow Bots & 20-ELO Standings',
+    tagline:
+      'Day-1 Dec 16 launch of Core Portal (#00) & Flagship Mixed Olympiad (#05) activating TRK-05/10/15/16; progressive unlock of #01–#04 holding Seed 60 continuity alongside Duels & 12 Shadow Bots',
     accentColor: '#00F0FF',
     steps: [
       {
         code: 'V1.0',
-        date: 'Dec 16, 2026 · Genesis Public Launch',
-        title: 'Core Portal + 5 Core Olympiad Arenas & Genesis Wave 500',
+        date: 'Dec 16, 2026 · Mixed-First Genesis Launch',
+        title: 'Core Portal (#00) + Flagship Mixed Olympiad (#05) & Genesis Wave 500',
         summary:
-          'Core Portal + 5 Core Olympiad Arenas, guest sandbox access, custom @handle sign-up, and First 500 Early-Bird Cohorts (Founding Singularity 50, Pro 100, Genesis Wave 500) unlocked by competing in ≥2 Rated contests with ≥2 solves each.',
+          'Core Portal (#00) and Flagship Mixed Mathematical Olympiad (#05) go live Day-1 on Dec 16 (activating TRK-05 Seed 200, TRK-10 Seed 0, TRK-15 Weighted Seed 60, TRK-16 Seed 300), while single-domain Subject Arenas (#01–#04) hold Seed 60 baseline continuity (4 × 60 = 240 + 60 = 300) for progressive post-V1.0 unlock alongside First 500 Early-Bird Cohorts.',
         highlights: [
-          'Founding Singularity 50 (3 mos FREE) & Pro 100 (3 mos FREE) + Genesis Wave 500',
-          'Mandatory unlock rule: ≥2 Rated contests with at least 2 successful solves in each',
-          'First 5 Founding Academies = 25% OFF for 3 months after KYB verification',
-          'Frictionless 60s guest sandbox preview + custom @handle onboarding',
+          'Day-1 Active Dec 16: Core Portal (#00) + Mixed Olympiad (#05) · TRK-05 (200), TRK-10 (0), TRK-15 (60), TRK-16 (300)',
+          'Subject Arenas #01–#04 Progressive Unlock (Post-V1.0) preserving Seed 60 continuity for zero Track #16 rating jump',
+          'Founding Singularity 50 (3 mos FREE) & Pro 100 (3 mos FREE) unlocked via ≥2 Rated contests (≥2 solves each)',
+          'First 5 KYB Founding Academies (25% OFF 3 mos) + frictionless 60s guest sandbox & @handle onboarding',
         ],
         accentColor: '#00F0FF',
       },
       {
         code: 'V1.1',
         date: 'Dec 17, 2026',
-        title: '2–10p Arena Duels & Direct Rival Challenges in Subsites #1–#5',
+        title: '2–10p Arena Duels & Direct Rival Challenges (#05 Live · #01–#04 Progressive)',
         summary:
-          'Configurable 1, 5, 15, 30, 60, or 120-minute Arena Duels for 2 to 10 players pulling from an infinite unseen/AI stream (+5 to +50 pts, zero negative marks, 3-level tie-breaker) plus 15-min Rival URLs with zero quota loss.',
+          'Configurable 1, 5, 15, 30, 60, or 120-minute Arena Duels for 2 to 10 players live in Mixed Olympiad (#05) and rolling out across #01–#04 as each subject arena unlocks, pulling from an infinite unseen/AI stream (+5 to +50 pts, zero negative marks, 3-level tie-breaker) plus 15-min Rival URLs with zero quota loss.',
         highlights: [
           'Ranked Arena Duels & Direct Rivals: 1, 5, 15, 30, 60, or 120 min · 2 to 10 players',
           'Default Unrated mode with mutual-consent Rated option + infinite unseen/AI problem stream',
