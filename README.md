@@ -115,7 +115,7 @@ flowchart TB
 - **10. Arithmo Forge (`arithmo-edge.github.io/arithmo-forge/`):** `1500+` ELO problem studio enforcing the 5-Pillar Legal Engine (`>75%` AoPS originality check + `SymPyVeritas` audit).
 - **11. Arithmo Socials (`arithmo-edge.github.io/socials/`):** KaTeX technical blogs (`Blog-to-Lab +5 ELO`), `2000+` Grandmaster Q&amp;A mentorship, and 4-Step Forensic Appeal Portal.
 - **12. Headquarters Core (`arithmo-edge.github.io/hq-core/`):** 5-Tier Monotonic HQ ELO Ladder (`Core Sentinel 100+` → `Prime Sovereign 1000+` Top 3), Strict Positional Chronology, `HQ Competitor Privilege`, `12h` Dual-Track Supreme Appeals + HQ officer accountability, and Supreme `Headquarters AI`.
-- **13. Arithmo Database (`arithmo-edge.github.io/arithmo-database/`):** 14th federated portal unlocking at **V4.0 Grand Singularity (`Dec 31, 2026 — 12:00 Midnight`)**, housing all past Arithmo contests across 5 Core Arenas + internal Academy contests + international/national archives (`IMO, Putnam, RMM, BMO, BdMO`) + AI-generated step-by-step editorials.
+- **13. Arithmo Database (`arithmo-edge.github.io/arithmo-database/`):** 14th federated portal unlocking at **V4.0 Grand Singularity (`End of March 2027`)**, housing all past Arithmo contests across 5 Core Arenas + internal Academy contests + international/national archives (`IMO, Putnam, RMM, BMO, BdMO`) + AI-generated step-by-step editorials.
 
 <pre>
 FEDERATED ORGANIZATION &amp; 13-PAGE SHOWCASE DIRECTORY TREE
@@ -134,7 +134,7 @@ Arithmo-Edge (GitHub Organization · Transitioning to Custom .com 2 Months Post-
 │   ├── pricing.html               # 09. Pricing, 5 Bot Packs &amp; 60s Arithmo Wallet Checkout
 │   ├── socials-forge.html         # 10. Socials, Forge &amp; Guidebooks
 │   ├── governance.html            # 11. Headquarters Core, 12h Supreme Appeals &amp; Patrons
-│   ├── roadmap.html               # 12. 25-Day Decimal Rollout Roadmap (V1.0–V4.0)
+│   ├── roadmap.html               # 12. Decimal Rollout Roadmap (V1.0–V4.0)
 │   ├── pioneers.html              # 13. Pioneer Contributors, 40/20/40 Charter &amp; 5x4 Vault
 │   └── src/                       # React + Tailwind CSS + KaTeX + 7 CSS3 Breakpoints
 ├── JSON-Converter/                # Private 5x4 Golden Question Bank Vault (Schema v1.2)
@@ -151,7 +151,7 @@ Arithmo-Edge (GitHub Organization · Transitioning to Custom .com 2 Months Post-
 ├── arithmo-forge/                 # 10. Arithmo Forge (1500+ ELO + SymPyVeritas)
 ├── socials/                       # 11. Arithmo Socials (Blog-to-Lab + 2000+ Q&amp;A)
 ├── hq-core/                       # 12. Headquarters Core (5-Tier HQ ELO Ladder)
-└── arithmo-database/              # 13. Arithmo Database (14th Portal · Unlocks V4.0 Midnight)
+└── arithmo-database/              # 13. Arithmo Database (14th Portal · Unlocks V4.0 End of March 2027)
 </pre>
 
 </details>
@@ -218,7 +218,7 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 </details>
 
 <details>
-<summary><strong>5. Pioneer Co-Founders, Schema v1.2 Vaults, Early-Bird Perks &amp; 25-Day Decimal Rollout (V1.0–V4.0)</strong></summary>
+<summary><strong>5. Pioneer Co-Founders, Schema v1.2 Vaults, Early-Bird Perks &amp; Decimal Rollout (V1.0–V4.0)</strong></summary>
 <br />
 
 #### Co-Founders &amp; 40% + 20% + 40% Charter Behind the 60% / 40% Legal Split
@@ -234,7 +234,7 @@ Inside each of the 5 Core Arenas, the **`Contest` Tab** exposes **3 distinct com
 - **Referral Milestone (`Invite 3 Friends`):** **`+$2.00` Closed-Loop `Arithmo Wallet` Credit** once invited friends verify Gmail SSO and meet the **&ge;2 Rated contests (&ge;2 solves each)** activity gate.
 
 <pre>
-25-DAY DECIMAL RELEASE ROLLOUT TIMELINE (DEC 6 – DEC 31, 2026 MIDNIGHT)
+DECIMAL RELEASE ROLLOUT TIMELINE (DEC 6, 2026 – END OF MARCH 2027)
 ─────────────────────────────────────────────────────────────────────────────────────────────
 Phase 0 · Dec 6 – Dec 15, 2026  : 10-Day Core Build Sprint &amp; Internal Audit
   - Arithmo-Core-SDK, Unified Firebase (Auth + Firestore), Cloudflare Workers (Zero GitHub Actions),
@@ -263,7 +263,7 @@ Series 3 · Dec 26 – Dec 30, 2026 : Arithmo AI, Academy Arena, Forge &amp; Wal
   - V3.2 (Dec 29): Arithmo Forge (#10, 1500+ ELO) + Plus/Pro/Singularity + 8 Core &amp; 5 Bot Packs + 60s Wallet Checkout
   - V3.3 (Dec 30): Offline-First Installable PWA (Service Workers + IndexedDB) + AI Smart Mistake Deck (7-day)
 
-Series 4 · Dec 31, 2026 12:00 AM : V4.0 Grand Singularity &amp; Arithmo Database Launch
+Series 4 · End of March 2027 : V4.0 Grand Singularity &amp; Arithmo Database Launch
   - Countdown hits 00:00:00:00 -&gt; Unlocks 14th Portal: Arithmo Database (#13: Past + Academy + IMO/Putnam/RMM/BMO/BdMO),
     Periodic Sunday Mega (#01 Infinite Gauntlet, Total+1 4-Stage Audit, 35% Champ ELO) &amp; World Cup (128 -&gt; Final 4)
   - Custom .com Domain Rollout: Transitions to dedicated .com domain 2 months post-launch

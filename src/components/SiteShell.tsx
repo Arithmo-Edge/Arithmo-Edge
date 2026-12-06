@@ -267,7 +267,7 @@ export const SiteShell: React.FC<{
             <div className="mt-4 p-3.5 rounded-xl border border-cyan-400/25 bg-slate-900/75">
               <div className="flex items-center justify-between text-xs text-cyan-300 mb-2">
                 <span className="font-medium">Global Launch Target</span>
-                <span className="font-mono-tabular text-slate-400">Dec 31, 2026 · 12:00 AM</span>
+                <span className="font-mono-tabular text-slate-400">End of March 2027</span>
               </div>
               <div className="grid grid-cols-4 gap-2 text-center" data-countdown="">
                 <div className="rounded-lg bg-slate-950/80 border border-slate-800 py-1.5">

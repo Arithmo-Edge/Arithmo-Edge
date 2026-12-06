@@ -750,7 +750,7 @@ export const PioneersPage: React.FC = () => {
               <h3 className="font-display text-lg font-bold text-white">Open Federation &amp; Audits</h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
                 Explore the full 14-website architecture, 5-tier HQ governance ladder, or institutional academy
-                onboarding before our Dec 31, 2026 Midnight launch.
+                onboarding before our End of March 2027 launch.
               </p>
               <div className="pt-2 flex flex-col gap-2.5">
                 <a href="governance.html" className="btn-cyber px-4 py-2.5 text-xs text-center whitespace-nowrap">

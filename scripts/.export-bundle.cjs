@@ -144,7 +144,7 @@ var TARGET_MIDNIGHT_MS, NAV_ROUTES, ARENA_CATALOG, PORTALS_14, GOLDEN_VAULT_SAMP
 var init_ecosystem = __esm({
   "src/data/ecosystem.ts"() {
     "use strict";
-    TARGET_MIDNIGHT_MS = (/* @__PURE__ */ new Date("2027-01-01T00:00:00+06:00")).getTime();
+    TARGET_MIDNIGHT_MS = (/* @__PURE__ */ new Date("2027-04-01T00:00:00+06:00")).getTime();
     NAV_ROUTES = [
       { num: "01", href: "index.html", label: "01. Home", shortLabel: "01. Home" },
       {
@@ -1950,10 +1950,10 @@ var init_ecosystem = __esm({
       {
         version: "V4.0",
         title: "Grand Singularity & Arithmo Database Launch",
-        window: "Dec 31, 2026 \u2014 12:00 Midnight",
+        window: "End of March 2027",
         scope: "Countdown 00:00:00:00 \xB7 14th Portal (#13) + World Cup",
         deliverables: [
-          "Synchronized with global countdown hitting 00:00:00:00 at December 31, 2026 12:00 Midnight",
+          "Synchronized with global countdown hitting 00:00:00:00 at End of March 2027",
           "Unlocks 14th website Arithmo Database (Subsite #13) + IMO, Putnam, RMM, BMO, BdMO & Internal Academy archives",
           "Launches Periodic Sunday Mega (#01 Infinite Gauntlet 60m, Total+1 4-Stage Audit, 35% Championship ELO) & World Cup (128 \u2192 Final 4)",
           "Custom .com domain rollout joining permanent arithmo-edge.github.io infrastructure in 2 months"
@@ -2166,13 +2166,13 @@ var init_ecosystem = __esm({
         filterLabel: "Series 4: V4.0 Grand Singularity",
         badge: "Series 4",
         title: "V4.0 \u2014 Grand Singularity & Arithmo Database Launch",
-        dateRange: "Dec 31, 2026 \u2014 12:00 Midnight",
+        dateRange: "End of March 2027",
         tagline: "Global countdown hits 00:00:00:00, unlocking the 14th Portal, Infinite Gauntlet & World Cup",
         accentColor: "#F59E0B",
         steps: [
           {
             code: "V4.0 \xB7 Grand Singularity",
-            date: "Dec 31, 2026 \u2014 12:00 Midnight",
+            date: "End of March 2027",
             title: "Grand Singularity Release & 14th Portal (Arithmo Database)",
             summary: "Synchronized with the countdown hitting 00:00:00:00, unlocking Arithmo Database (#13), Sunday Mega #01: The Infinite Gauntlet (60m zero-dashboard speed-run + Total + 1 4-Stage Audit + 35% Championship ELO bonus + Top 3 stacking medals), and the World Cup (128 \u2192 64 \u2192 32 \u2192 16 \u2192 8 \u2192 Final 4).",
             highlights: [
@@ -2998,7 +2998,7 @@ var init_SiteShell = __esm({
                 /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "mt-4 p-3.5 rounded-xl border border-cyan-400/25 bg-slate-900/75", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "flex items-center justify-between text-xs text-cyan-300 mb-2", children: [
                     /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { className: "font-medium", children: "Global Launch Target" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { className: "font-mono-tabular text-slate-400", children: "Dec 31, 2026 \xB7 12:00 AM" })
+                    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { className: "font-mono-tabular text-slate-400", children: "End of March 2027" })
                   ] }),
                   /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "grid grid-cols-4 gap-2 text-center", "data-countdown": "", children: [
                     /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "rounded-lg bg-slate-950/80 border border-slate-800 py-1.5", children: [
@@ -6215,7 +6215,7 @@ var init_HomePage = __esm({
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "flex flex-wrap items-center justify-between gap-2 mb-4", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { children: [
                     /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h2", { className: "font-display text-base sm:text-lg font-semibold text-white", children: "V4.0 Grand Singularity Global Launch Countdown" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "text-xs text-slate-400", children: "Targeting December 31, 2026 at 12:00 Midnight (2027-01-01 00:00:00) \xB7 .com Domain Launches in 2 Months" })
+                    /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "text-xs text-slate-400", children: "Targeting End of March 2027 \xB7 .com Domain Launches in 2 Months" })
                   ] }),
                   /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("span", { className: "font-mono-tabular text-xs text-cyan-300", children: "T-Minus Live Telemetry" })
                 ] }),
@@ -6725,7 +6725,7 @@ var init_HomePage = __esm({
             {
               kicker: "08 \xB7 Decimal Release Engineering Preview",
               title: "Staged Decimal Rollout: V1.0 through V4.0 Grand Singularity",
-              subtitle: "Every production subsystem graduates in disciplined decimal waves culminating on Dec 31, 2026 Midnight\u2014paired with our custom .com domain launch in 2 months.",
+              subtitle: "Every production subsystem graduates in disciplined decimal waves culminating at End of March 2027\u2014paired with our custom .com domain launch in 2 months.",
               action: /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("a", { href: "roadmap.html", className: "btn-glass px-4 py-2 text-xs whitespace-nowrap", children: "Full V1.0\u2013V11.0+ Roadmap & 8 Spin-Offs \u2192" })
             }
           ),
@@ -6741,12 +6741,12 @@ var init_HomePage = __esm({
                 }
               ),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "absolute inset-0 bg-gradient-to-t from-[#050811] via-[#050811]/35 to-transparent" }),
-              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "absolute bottom-3.5 left-4 right-4 text-[11px] font-mono-tabular text-cyan-300", children: "Dec 6 Core Build \u2192 Dec 16 V1.0 \u2192 Dec 31 V4.0 Singularity" })
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "absolute bottom-3.5 left-4 right-4 text-[11px] font-mono-tabular text-cyan-300", children: "Dec 6 Core Build \u2192 Dec 16 V1.0 \u2192 End of March 2027 V4.0 Singularity" })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("div", { className: "lg:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5", children: [
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "Four-Wave Decimal Production Cadence" }),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("h3", { className: "font-display text-lg sm:text-xl font-bold text-white leading-snug", children: "Engineered for Zero-Downtime Public Rollout on arithmo-edge.github.io & Custom .com" }),
-              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Every subsystem unlocks in audited increments across December 2026\u2014launching Mixed-First on Dec 16 with Core Portal (#00) and Flagship Mixed Olympiad (#05) + Shadow Bot Gauntlet (TRK-05/10/15/16 live; Subject Arenas #01\u2013#04 progressive post-V1.0 with Seed 60 continuity), scaling through AI & Academy SaaS in V2.0\u2013V3.0, and activating full World Cup governance at Midnight Dec 31, 2026." }),
+              /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Every subsystem unlocks in audited increments starting December 2026\u2014launching Mixed-First on Dec 16 with Core Portal (#00) and Flagship Mixed Olympiad (#05) + Shadow Bot Gauntlet (TRK-05/10/15/16 live; Subject Arenas #01\u2013#04 progressive post-V1.0 with Seed 60 continuity), scaling through AI & Academy SaaS in V2.0\u2013V3.0, and activating full World Cup governance at End of March 2027." }),
               /* @__PURE__ */ (0, import_jsx_runtime8.jsxs)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed", children: [
                 "Sequential decimal waves verify Firebase security rules, Cloudflare Edge PAT isolation, closed-loop Lemon Squeezy and bKash/Nagad wallet webhooks, and QPRT-4 ChronoVault failover under live concurrency before the custom ",
                 /* @__PURE__ */ (0, import_jsx_runtime8.jsx)("code", { className: "font-mono-tabular text-cyan-300", children: ".com" }),
@@ -7555,13 +7555,13 @@ var init_WhyArithmoPage = __esm({
         /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("section", { className: "ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(ScrollReveal, { children: [
           /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "glass-panel rounded-2xl p-6 sm:p-10 border-cyan-400/35 space-y-6", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "grid lg:grid-cols-12 gap-8 items-center", children: [
             /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "lg:col-span-7 space-y-3", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "08 \xB7 Genesis Rollout Window \xB7 Dec 16 \u2013 Dec 31, 2026 Midnight" }),
+              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "08 \xB7 Genesis Rollout Window \xB7 Dec 16, 2026 \u2013 End of March 2027" }),
               /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h2", { className: "section-title-fluid font-display font-bold text-white", children: "Claim Your @handle in the Founding Cohort" }),
               /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("p", { className: "ae-prose text-justify text-sm sm:text-base text-slate-300 leading-relaxed", children: [
                 "Begin immediately with ",
                 /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { className: "text-white font-semibold", children: "No-Login 60-Second Guest Access" }),
                 " ",
-                "or lock in Genesis Early-Bird launch perks as all 14 portals come online toward Midnight Dec 31, 2026."
+                "or lock in Genesis Early-Bird launch perks as all 14 portals come online toward late March 2027."
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex flex-wrap gap-3 pt-2", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("a", { href: "architecture.html", className: "btn-cyber px-5 py-3 text-sm whitespace-nowrap shrink-0", children: [
@@ -7594,11 +7594,11 @@ var init_WhyArithmoPage = __esm({
             {
               src: MEDIA.whyCohort,
               alt: "Founding cohort onboarding ahead of December 2026 Genesis release",
-              kicker: "Founding Rollout Window \xB7 Dec 16 \u2013 Dec 31, 2026",
+              kicker: "Founding Rollout Window \xB7 Dec 16, 2026 \u2013 End of March 2027",
               title: "Enter Before V4.0 Grand Singularity Unlocks",
               summary: "Verify early to secure permanent Genesis status across all 14 federated portals, unlocked prior to our custom .com edge cutover.",
               details: [
-                "Series 1\u20134 deploys Mixed-First across Dec 16\u201331, 2026: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01\u2013#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.",
+                "Series 1\u20134 deploys Mixed-First from Dec 16, 2026 through End of March 2027: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01\u2013#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.",
                 "Existing arithmo-edge.github.io endpoints remain permanently synchronized with the upcoming custom .com production deployment via Arithmo-Core-SDK (engine.js)."
               ],
               accentColor: "#8B5CF6"
@@ -14932,7 +14932,7 @@ var init_RoadmapPage = __esm({
                   /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("span", { className: "text-white font-semibold", children: "V10.0\u2013V10.3" }),
                   " breakthroughs, the",
                   " ",
-                  /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("span", { className: "text-white font-semibold", children: "December 31, 2026 Midnight" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("span", { className: "text-white font-semibold", children: "End of March 2027" }),
                   " Global Launch, custom",
                   " ",
                   /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("code", { className: "font-mono-tabular text-cyan-300", children: ".com" }),
@@ -14988,7 +14988,7 @@ var init_RoadmapPage = __esm({
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-slate-800/90 rounded-2xl bg-[#070b16]/80 divide-y sm:divide-y-0 sm:divide-x divide-slate-800/80 overflow-hidden", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "p-4 sm:p-5 space-y-1", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300", children: /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(CountUpStat, { value: 26, suffix: " Days Release", delayMs: 0 }) }),
+                  /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300", children: "End of March 2027" }),
                   /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "text-xs text-slate-400", children: "V1.0\u2013V4.0 Grand Singularity Rollout" })
                 ] }),
                 /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "p-4 sm:p-5 space-y-1", children: [
@@ -15016,9 +15016,9 @@ var init_RoadmapPage = __esm({
               /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(ScrollReveal, { children: /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(
                 SectionHeader,
                 {
-                  kicker: "02 \xB7 Canonical 26-Day Launch Sequence \xB7 Dec 6 \u2013 Dec 31, 2026",
+                  kicker: "02 \xB7 Canonical Launch Sequence \xB7 Dec 6, 2026 \u2013 End of March 2027",
                   title: "Decimal Release Rollout Timeline (V1.0 \u2013 V4.0 Grand Singularity)",
-                  subtitle: "Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01\u2013#04 unlocking progressively with Seed 60 continuity) through the Dec 31 Midnight World Cup and 14th Portal."
+                  subtitle: "Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01\u2013#04 unlocking progressively with Seed 60 continuity) through the End of March 2027 World Cup and 14th Portal."
                 }
               ) }),
               /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(ScrollReveal, { delay: 0.05, children: /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-8", children: [
@@ -15141,7 +15141,7 @@ var init_RoadmapPage = __esm({
                       }
                     ),
                     /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/35 to-transparent" }),
-                    /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "absolute bottom-3 left-4 right-4 text-xs font-mono-tabular text-cyan-300", children: "Phase 0 (Dec 6\u201315) \u2192 Grand Singularity (Dec 31 Midnight)" })
+                    /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "absolute bottom-3 left-4 right-4 text-xs font-mono-tabular text-cyan-300", children: "Phase 0 (Dec 6\u201315) \u2192 Grand Singularity (End of March 2027)" })
                   ] }),
                   /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "rounded-xl border border-slate-800 overflow-hidden aspect-[16/10] max-h-[185px] relative media-frame", children: [
                     /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(
@@ -15510,7 +15510,7 @@ var init_RoadmapPage = __esm({
           /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(ScrollReveal, { children: /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(
             SectionHeader,
             {
-              kicker: "07 \xB7 Dec 31, 2026 Cohort + Custom .com in 2 Months",
+              kicker: "07 \xB7 End of March 2027 Cohort + Custom .com in 2 Months",
               title: "Genesis Launch Scarcity Window & Edge Cutover",
               subtitle: "All arithmo-edge.github.io links remain live forever while our custom .com domain activates alongside full production in 2 months."
             }
@@ -15567,7 +15567,7 @@ var init_RoadmapPage = __esm({
             /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "grid lg:grid-cols-12 gap-6 items-start", children: [
               /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "lg:col-span-7", children: /* @__PURE__ */ (0, import_jsx_runtime21.jsx)(FaqAccordion, { items: ROADMAP_FAQS, accentClass: "text-cyan-300" }) }),
               /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "lg:col-span-5 glass-panel rounded-2xl p-6 sm:p-8 space-y-4 border-cyan-400/35", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "Join Before Midnight Dec 31, 2026" }),
+                /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("div", { className: "text-xs font-mono-tabular text-cyan-300", children: "Join Before End of March 2027" }),
                 /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("h3", { className: "font-display text-2xl font-bold text-white", children: "Partner With Olympiad Edge & Pioneers" }),
                 /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("p", { className: "ae-prose text-justify text-sm text-slate-300 leading-relaxed", children: [
                   "Schools, open-source contributors, problemsetters, and patrons can connect directly via",
@@ -15595,12 +15595,12 @@ var init_RoadmapPage = __esm({
               CyberMediaFrame,
               {
                 src: MEDIA.roadFaq,
-                alt: "Global contributor onboarding before Dec 31, 2026 Grand Singularity",
+                alt: "Global contributor onboarding before End of March 2027 Grand Singularity",
                 kicker: "Open Federation Onboarding",
-                title: "Connect Ahead of Dec 31, 2026 V4.0 Grand Singularity",
+                title: "Connect Ahead of End of March 2027 V4.0 Grand Singularity",
                 summary: "Academies, problemsetters, open-source engineers, and educational patrons collaborate directly through github.com/Arithmo-Edge ahead of full cutover.",
                 details: [
-                  "Inspect live subsite repositories, test client-side BigInt utilities, or register institutional cohorts prior to Series 4 Midnight activation on December 31, 2026.",
+                  "Inspect live subsite repositories, test client-side BigInt utilities, or register institutional cohorts prior to Series 4 activation at End of March 2027.",
                   "All competitive public arenas, Top 128 World Cup qualifiers, and Arithmo Database indices stay permanently accessible without financial barrier."
                 ],
                 accentColor: "#8B5CF6",
@@ -16300,7 +16300,7 @@ var init_PioneersPage = __esm({
               /* @__PURE__ */ (0, import_jsx_runtime22.jsxs)(SpotlightCard, { className: "lg:col-span-4 rounded-2xl p-6 space-y-4 border-violet-400/30", children: [
                 /* @__PURE__ */ (0, import_jsx_runtime22.jsx)(import_lucide_react14.Users, { className: "w-6 h-6 text-violet-300" }),
                 /* @__PURE__ */ (0, import_jsx_runtime22.jsx)("h3", { className: "font-display text-lg font-bold text-white", children: "Open Federation & Audits" }),
-                /* @__PURE__ */ (0, import_jsx_runtime22.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Explore the full 14-website architecture, 5-tier HQ governance ladder, or institutional academy onboarding before our Dec 31, 2026 Midnight launch." }),
+                /* @__PURE__ */ (0, import_jsx_runtime22.jsx)("p", { className: "ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed", children: "Explore the full 14-website architecture, 5-tier HQ governance ladder, or institutional academy onboarding before our End of March 2027 launch." }),
                 /* @__PURE__ */ (0, import_jsx_runtime22.jsxs)("div", { className: "pt-2 flex flex-col gap-2.5", children: [
                   /* @__PURE__ */ (0, import_jsx_runtime22.jsx)("a", { href: "governance.html", className: "btn-cyber px-4 py-2.5 text-xs text-center whitespace-nowrap", children: "Explore HQ Governance Ladder" }),
                   /* @__PURE__ */ (0, import_jsx_runtime22.jsx)("a", { href: "architecture.html", className: "btn-glass px-4 py-2.5 text-xs text-center whitespace-nowrap", children: "Inspect 14-Portal Federation" })

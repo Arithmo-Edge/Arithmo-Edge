@@ -1,6 +1,6 @@
 // Arithmo-Edge Core Interactive Engine (ES6+ Vanilla JS + GSAP + Three.js)
 
-const TARGET_MIDNIGHT_MS = new Date("2027-01-01T00:00:00+06:00").getTime();
+const TARGET_MIDNIGHT_MS = new Date("2027-04-01T00:00:00+06:00").getTime();
 
 const AE_CLEANUPS = [];
 const AE_SYNC_FNS = [];
@@ -393,7 +393,7 @@ function initImageErrorFallback() {
   }, true);
 }
 
-/* 2. Live Countdown Engine to December 31, 2026 at 12:00 Midnight */
+/* 2. Live Countdown Engine to End of March 2027 */
 function initCountdown() {
   const containers = document.querySelectorAll("[data-countdown]");
   if (!containers.length) return;

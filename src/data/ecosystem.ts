@@ -13,7 +13,7 @@ export type PageId =
   | 'roadmap.html'
   | 'pioneers.html';
 
-export const TARGET_MIDNIGHT_MS = new Date('2027-01-01T00:00:00+06:00').getTime();
+export const TARGET_MIDNIGHT_MS = new Date('2027-04-01T00:00:00+06:00').getTime();
 
 export const NAV_ROUTES: Array<{
   num: string;
@@ -2126,10 +2126,10 @@ export const DECIMAL_ROLLOUT_PHASES: DecimalRolloutPhase[] = [
   {
     version: 'V4.0',
     title: 'Grand Singularity & Arithmo Database Launch',
-    window: 'Dec 31, 2026 — 12:00 Midnight',
+    window: 'End of March 2027',
     scope: 'Countdown 00:00:00:00 · 14th Portal (#13) + World Cup',
     deliverables: [
-      'Synchronized with global countdown hitting 00:00:00:00 at December 31, 2026 12:00 Midnight',
+      'Synchronized with global countdown hitting 00:00:00:00 at End of March 2027',
       'Unlocks 14th website Arithmo Database (Subsite #13) + IMO, Putnam, RMM, BMO, BdMO & Internal Academy archives',
       'Launches Periodic Sunday Mega (#01 Infinite Gauntlet 60m, Total+1 4-Stage Audit, 35% Championship ELO) & World Cup (128 → Final 4)',
       'Custom .com domain rollout joining permanent arithmo-edge.github.io infrastructure in 2 months',
@@ -2379,13 +2379,13 @@ export const DECIMAL_ROLLOUT_SERIES: RolloutSeriesBlock[] = [
     filterLabel: 'Series 4: V4.0 Grand Singularity',
     badge: 'Series 4',
     title: 'V4.0 — Grand Singularity & Arithmo Database Launch',
-    dateRange: 'Dec 31, 2026 — 12:00 Midnight',
+    dateRange: 'End of March 2027',
     tagline: 'Global countdown hits 00:00:00:00, unlocking the 14th Portal, Infinite Gauntlet & World Cup',
     accentColor: '#F59E0B',
     steps: [
       {
         code: 'V4.0 · Grand Singularity',
-        date: 'Dec 31, 2026 — 12:00 Midnight',
+        date: 'End of March 2027',
         title: 'Grand Singularity Release & 14th Portal (Arithmo Database)',
         summary:
           'Synchronized with the countdown hitting 00:00:00:00, unlocking Arithmo Database (#13), Sunday Mega #01: The Infinite Gauntlet (60m zero-dashboard speed-run + Total + 1 4-Stage Audit + 35% Championship ELO bonus + Top 3 stacking medals), and the World Cup (128 → 64 → 32 → 16 → 8 → Final 4).',

@@ -243,7 +243,7 @@ export const RoadmapPage: React.FC = () => {
                   Trace Arithmo-Edge&apos;s journey from <span className="font-mono-tabular text-cyan-300">Prime-Factor.app</span>{' '}
                   and <span className="font-mono-tabular text-cyan-300">V1.0–V4.0</span> Decimal Rollout waves through
                   our <span className="text-white font-semibold">V10.0–V10.3</span> breakthroughs, the{' '}
-                  <span className="text-white font-semibold">December 31, 2026 Midnight</span> Global Launch, custom{' '}
+                  <span className="text-white font-semibold">End of March 2027</span> Global Launch, custom{' '}
                   <code className="font-mono-tabular text-cyan-300">.com</code> activation in 2 months,{' '}
                   <span className="font-mono-tabular text-cyan-300">V11.0+ Arithmo Database</span>, and Olympiad Edge&apos;s
                   8 spin-off verticals.
@@ -321,7 +321,7 @@ export const RoadmapPage: React.FC = () => {
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-slate-800/90 rounded-2xl bg-[#070b16]/80 divide-y sm:divide-y-0 sm:divide-x divide-slate-800/80 overflow-hidden">
               <div className="p-4 sm:p-5 space-y-1">
                 <div className="font-mono-tabular text-lg sm:text-xl font-bold text-cyan-300">
-                  <CountUpStat value={26} suffix=" Days Release" delayMs={0} />
+                  End of March 2027
                 </div>
                 <div className="text-xs text-slate-400">V1.0–V4.0 Grand Singularity Rollout</div>
               </div>
@@ -355,9 +355,9 @@ export const RoadmapPage: React.FC = () => {
       >
         <ScrollReveal>
           <SectionHeader
-            kicker="02 · Canonical 26-Day Launch Sequence · Dec 6 – Dec 31, 2026"
+            kicker="02 · Canonical Launch Sequence · Dec 6, 2026 – End of March 2027"
             title="Decimal Release Rollout Timeline (V1.0 – V4.0 Grand Singularity)"
-            subtitle="Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01–#04 unlocking progressively with Seed 60 continuity) through the Dec 31 Midnight World Cup and 14th Portal."
+            subtitle="Filter across Phase 0 Core Build through Series 4 Grand Singularity to inspect the Mixed-First V1.0 Genesis launch (Core Portal #00 + Mixed Olympiad #05 live Dec 16; Subject Arenas #01–#04 unlocking progressively with Seed 60 continuity) through the End of March 2027 World Cup and 14th Portal."
           />
         </ScrollReveal>
 
@@ -508,7 +508,7 @@ export const RoadmapPage: React.FC = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#060913] via-[#060913]/35 to-transparent" />
                 <div className="absolute bottom-3 left-4 right-4 text-xs font-mono-tabular text-cyan-300">
-                  Phase 0 (Dec 6–15) &rarr; Grand Singularity (Dec 31 Midnight)
+                  Phase 0 (Dec 6–15) &rarr; Grand Singularity (End of March 2027)
                 </div>
               </div>
               <div className="rounded-xl border border-slate-800 overflow-hidden aspect-[16/10] max-h-[185px] relative media-frame">
@@ -908,7 +908,7 @@ export const RoadmapPage: React.FC = () => {
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-slate-800/60">
         <ScrollReveal>
           <SectionHeader
-            kicker="07 · Dec 31, 2026 Cohort + Custom .com in 2 Months"
+            kicker="07 · End of March 2027 Cohort + Custom .com in 2 Months"
             title="Genesis Launch Scarcity Window &amp; Edge Cutover"
             subtitle="All arithmo-edge.github.io links remain live forever while our custom .com domain activates alongside full production in 2 months."
           />
@@ -972,7 +972,7 @@ export const RoadmapPage: React.FC = () => {
               <FaqAccordion items={ROADMAP_FAQS} accentClass="text-cyan-300" />
             </div>
             <div className="lg:col-span-5 glass-panel rounded-2xl p-6 sm:p-8 space-y-4 border-cyan-400/35">
-              <div className="text-xs font-mono-tabular text-cyan-300">Join Before Midnight Dec 31, 2026</div>
+              <div className="text-xs font-mono-tabular text-cyan-300">Join Before End of March 2027</div>
               <h3 className="font-display text-2xl font-bold text-white">
                 Partner With Olympiad Edge &amp; Pioneers
               </h3>
@@ -996,12 +996,12 @@ export const RoadmapPage: React.FC = () => {
           </div>
           <CyberMediaFrame
             src={MEDIA.roadFaq}
-            alt="Global contributor onboarding before Dec 31, 2026 Grand Singularity"
+            alt="Global contributor onboarding before End of March 2027 Grand Singularity"
             kicker="Open Federation Onboarding"
-            title="Connect Ahead of Dec 31, 2026 V4.0 Grand Singularity"
+            title="Connect Ahead of End of March 2027 V4.0 Grand Singularity"
             summary="Academies, problemsetters, open-source engineers, and educational patrons collaborate directly through github.com/Arithmo-Edge ahead of full cutover."
             details={[
-              'Inspect live subsite repositories, test client-side BigInt utilities, or register institutional cohorts prior to Series 4 Midnight activation on December 31, 2026.',
+              'Inspect live subsite repositories, test client-side BigInt utilities, or register institutional cohorts prior to Series 4 activation at End of March 2027.',
               'All competitive public arenas, Top 128 World Cup qualifiers, and Arithmo Database indices stay permanently accessible without financial barrier.',
             ]}
             accentColor="#8B5CF6"

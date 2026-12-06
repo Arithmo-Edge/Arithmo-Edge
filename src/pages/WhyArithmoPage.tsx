@@ -928,21 +928,21 @@ export const WhyArithmoPage: React.FC = () => {
         </ScrollReveal>
       </section>
 
-      {/* Section 8: Genesis Launch Call-to-Action (Dec 16 – Dec 31, 2026) */}
+      {/* Section 8: Genesis Launch Call-to-Action (Dec 16, 2026 – End of March 2027) */}
       <section className="ae-container mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <ScrollReveal>
           <div className="glass-panel rounded-2xl p-6 sm:p-10 border-cyan-400/35 space-y-6">
             <div className="grid lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-3">
                 <div className="text-xs font-mono-tabular text-cyan-300">
-                  08 · Genesis Rollout Window · Dec 16 – Dec 31, 2026 Midnight
+                  08 · Genesis Rollout Window · Dec 16, 2026 – End of March 2027
                 </div>
                 <h2 className="section-title-fluid font-display font-bold text-white">
                   Claim Your @handle in the Founding Cohort
                 </h2>
                 <p className="ae-prose text-justify text-sm sm:text-base text-slate-300 leading-relaxed">
                   Begin immediately with <span className="text-white font-semibold">No-Login 60-Second Guest Access</span>{' '}
-                  or lock in Genesis Early-Bird launch perks as all 14 portals come online toward Midnight Dec 31, 2026.
+                  or lock in Genesis Early-Bird launch perks as all 14 portals come online toward late March 2027.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <a href="architecture.html" className="btn-cyber px-5 py-3 text-sm whitespace-nowrap shrink-0">
@@ -978,11 +978,11 @@ export const WhyArithmoPage: React.FC = () => {
             <CyberMediaFrame
               src={MEDIA.whyCohort}
               alt="Founding cohort onboarding ahead of December 2026 Genesis release"
-              kicker="Founding Rollout Window · Dec 16 – Dec 31, 2026"
+              kicker="Founding Rollout Window · Dec 16, 2026 – End of March 2027"
               title="Enter Before V4.0 Grand Singularity Unlocks"
               summary="Verify early to secure permanent Genesis status across all 14 federated portals, unlocked prior to our custom .com edge cutover."
               details={[
-                'Series 1–4 deploys Mixed-First across Dec 16–31, 2026: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01–#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.',
+                'Series 1–4 deploys Mixed-First from Dec 16, 2026 through End of March 2027: V1.0 launches Core Portal (#00) and Flagship Mixed Olympiad (#05) on Dec 16 (TRK-05/10/15/16 live), while Subject Arenas #01–#04 unlock progressively with Seed 60 continuity toward Top 128 World Cup seeding and Arithmo Database activation.',
                 'Existing arithmo-edge.github.io endpoints remain permanently synchronized with the upcoming custom .com production deployment via Arithmo-Core-SDK (engine.js).',
               ]}
               accentColor="#8B5CF6"

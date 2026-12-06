@@ -171,7 +171,7 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* Section 1: Flagship Cyber-Constellation Hero + Dec 31, 2026 Countdown + Genesis Legacy */}
+      {/* Section 1: Flagship Cyber-Constellation Hero + End of March 2027 Countdown + Genesis Legacy */}
       <section id="genesis-command" className="relative overflow-hidden border-b border-slate-800/70">
         <WebGLHeroCanvas accentHex="#00F0FF" secondaryHex="#8B5CF6" />
         <div
@@ -232,7 +232,7 @@ export const HomePage: React.FC = () => {
                 </HeroReveal>
               </div>
 
-              {/* Live Countdown Command Deck to December 31, 2026 Midnight */}
+              {/* Live Countdown Command Deck to End of March 2027 */}
               <HeroReveal delay={0.26}>
                 <div className="glass-panel rounded-2xl p-5 sm:p-6 border border-cyan-400/30 shadow-[0_0_50px_rgba(0,240,255,0.08)]">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -241,7 +241,7 @@ export const HomePage: React.FC = () => {
                         V4.0 Grand Singularity Global Launch Countdown
                       </h2>
                       <p className="text-xs text-slate-400">
-                        Targeting December 31, 2026 at 12:00 Midnight (2027-01-01 00:00:00) · .com Domain Launches in 2
+                        Targeting End of March 2027 · .com Domain Launches in 2
                         Months
                       </p>
                     </div>
@@ -821,7 +821,7 @@ export const HomePage: React.FC = () => {
           <SectionHeader
             kicker="08 · Decimal Release Engineering Preview"
             title="Staged Decimal Rollout: V1.0 through V4.0 Grand Singularity"
-            subtitle="Every production subsystem graduates in disciplined decimal waves culminating on Dec 31, 2026 Midnight—paired with our custom .com domain launch in 2 months."
+            subtitle="Every production subsystem graduates in disciplined decimal waves culminating at End of March 2027—paired with our custom .com domain launch in 2 months."
             action={
               <a href="roadmap.html" className="btn-glass px-4 py-2 text-xs whitespace-nowrap">
                 Full V1.0–V11.0+ Roadmap &amp; 8 Spin-Offs &rarr;
@@ -838,7 +838,7 @@ export const HomePage: React.FC = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#050811] via-[#050811]/35 to-transparent" />
               <div className="absolute bottom-3.5 left-4 right-4 text-[11px] font-mono-tabular text-cyan-300">
-                Dec 6 Core Build &rarr; Dec 16 V1.0 &rarr; Dec 31 V4.0 Singularity
+                Dec 6 Core Build &rarr; Dec 16 V1.0 &rarr; End of March 2027 V4.0 Singularity
               </div>
             </div>
             <div className="lg:col-span-8 p-6 sm:p-7 flex flex-col justify-center space-y-2.5">
@@ -847,10 +847,10 @@ export const HomePage: React.FC = () => {
                 Engineered for Zero-Downtime Public Rollout on arithmo-edge.github.io &amp; Custom .com
               </h3>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Every subsystem unlocks in audited increments across December 2026—launching Mixed-First on Dec 16 with
+                Every subsystem unlocks in audited increments starting December 2026—launching Mixed-First on Dec 16 with
                 Core Portal (#00) and Flagship Mixed Olympiad (#05) + Shadow Bot Gauntlet (TRK-05/10/15/16 live;
                 Subject Arenas #01–#04 progressive post-V1.0 with Seed 60 continuity), scaling through AI &amp; Academy
-                SaaS in V2.0–V3.0, and activating full World Cup governance at Midnight Dec 31, 2026.
+                SaaS in V2.0–V3.0, and activating full World Cup governance at End of March 2027.
               </p>
               <p className="ae-prose text-justify text-xs sm:text-sm text-slate-300/95 leading-relaxed">
                 Sequential decimal waves verify Firebase security rules, Cloudflare Edge PAT isolation, closed-loop
