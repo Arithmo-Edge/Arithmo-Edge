@@ -3,6 +3,7 @@
     <img src="./favicon.jpg" alt="Arithmo Edge Logo" width="120" style="border-radius: 24px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);" />
   </a>
 
+
   <h1>Arithmo-Edge</h1>
   <p><strong>Powered by Olympiad Edge</strong></p>
   <p><em>The World's First Real-Time ELO-Rated Competitive Mathematics &amp; Olympiad Mega-Ecosystem.</em></p>
