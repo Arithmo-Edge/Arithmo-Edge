@@ -128,8 +128,8 @@ Arithmo-Edge (GitHub Organization · Transitioning to Custom .com 2 Months Post-
 │   ├── why-arithmo.html           # 02. Why Arithmo-Edge? (Codeforces vs. AoPS Manifesto)
 │   ├── architecture.html          # 03. 14-Site Architecture
 │   ├── arenas-elo.html            # 04. 5 Arenas, 60 Tiers &amp; 20-ELO (+ 2–10p Duels &amp; Bot Gauntlet)
-│   ├── contests.html              # 05. Contest Engine, BdMO Warm-Ups, 6h+6h Audits &amp; Supreme Appeals
-│   ├── ai-core.html               # 06. 42-Engine AI Core (Dual-Model + TokenMeter)
+│   ├── contest-engine.html        # 05. Contest Engine, BdMO Warm-Ups, 6h+6h Audits &amp; Supreme Appeals
+│   ├── ai-engines.html            # 06. 42-Engine AI Core (Dual-Model + TokenMeter)
 │   ├── security-qprt4.html        # 07. QPRT-4 App/Tab Lockdown &amp; Legal Shield
 │   ├── academies.html             # 08. Academy Arena (Dual-Layer ELO, 3 Divisions &amp; KYB)
 │   ├── pricing.html               # 09. Pricing, 5 Bot Packs &amp; 60s Arithmo Wallet Checkout

@@ -1142,7 +1142,7 @@ const PORTALS_14 = [
       "Projective Harmonic Bundles & Pascal/Brianchon Theorems",
       "Barycentric & Complex Number Coordinate Methods",
     ],
-    relatedDocPage: { href: "contests.html", label: "Inspect GeoGebra Tool & Contest Engine" },
+    relatedDocPage: { href: "contest-engine.html", label: "Inspect GeoGebra Tool & Contest Engine" },
   },
   {
     id: "comb",
@@ -1236,7 +1236,7 @@ const PORTALS_14 = [
       "Polynomial Method in Discrete Geometry & Graph Coloring",
       "Invariant + Modular Hybrid Proof Writing",
     ],
-    relatedDocPage: { href: "contests.html", label: "Inspect Sunday Mega & World Cup Engine" },
+    relatedDocPage: { href: "contest-engine.html", label: "Inspect Sunday Mega & World Cup Engine" },
   },
   {
     id: "contests",
@@ -1274,7 +1274,7 @@ const PORTALS_14 = [
       { name: "BdMO Special Warm-Up (Dec 21–22)", scope: "Primary 60m → HS 120m · Top 10", detail: "Hosts Primary (60m integer), Junior (75m 10/5), Secondary (100m 5/3+proof+2m), and Higher Secondary (120m hybrid+2m); Top 10 medals & certs." },
       { name: "Virtual Gym Ghost Mode", scope: "#/Virtual Historical Replay", detail: "Simulates historical contest runs under official clocks alongside original participants without altering live standings." },
     ],
-    relatedDocPage: { href: "contests.html", label: "Open Contest Engine & Find the Flaw Demo" },
+    relatedDocPage: { href: "contest-engine.html", label: "Open Contest Engine & Find the Flaw Demo" },
   },
   {
     id: "standings",
@@ -1350,7 +1350,7 @@ const PORTALS_14 = [
       { name: "Instant Contest Hard-Lock", scope: "T-0 to Final Submission", detail: "Syncs live contest session tokens via Cloudflare Worker so active contenders cannot query Personal AI until rounds finish." },
       { name: "Soft-Pinch Behavioral Advisory", scope: "Arithmo Alert AI", detail: "Encourages organic LaTeX practice and independent lemma formulation privately via AES-256 signed prompts." },
     ],
-    relatedDocPage: { href: "ai-core.html", label: "Inspect All 42 AI Engines & Token Meter" },
+    relatedDocPage: { href: "ai-engines.html", label: "Inspect All 42 AI Engines & Token Meter" },
   },
   {
     id: "academy",
@@ -2846,7 +2846,7 @@ function initShadowBotGauntlet() {
   registerSync(render);
 }
 
-/* 15. Contest Simulators (contests.html) */
+/* 15. Contest Simulators (contest-engine.html) */
 function initContestSimulators() {
   const bdmoBtns = document.querySelectorAll("[data-bdmo-cat]");
   if (bdmoBtns.length) {
@@ -2982,7 +2982,7 @@ function initContestSimulators() {
   }
 }
 
-/* 16. 3-Mode Dynamic Contest Footer Credits (why-arithmo.html & contests.html) */
+/* 16. 3-Mode Dynamic Contest Footer Credits (why-arithmo.html & contest-engine.html) */
 function initDynamicCreditsPreview() {
   document.querySelectorAll("[data-credits-root]").forEach((root) => {
     if (root.dataset.aeBound === "1") return;
@@ -3002,7 +3002,7 @@ function initDynamicCreditsPreview() {
   });
 }
 
-/* 17. 42-Engine AI Explorer, Zero-Copy Genome, Soft-Pinch & Token Meter (ai-core.html) */
+/* 17. 42-Engine AI Explorer, Zero-Copy Genome, Soft-Pinch & Token Meter (ai-engines.html) */
 function initAiExplorer() {
   const filterBtns = document.querySelectorAll("[data-ai-filter]");
   const cards = document.querySelectorAll("[data-ai-group]");

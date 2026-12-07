@@ -23,12 +23,12 @@
     <priority>0.8500</priority>
   </url>
   <url>
-    <loc>https://release.arithmoedge.com/contests.html</loc>
+    <loc>https://release.arithmoedge.com/contest-engine.html</loc>
     <lastmod>2026-12-04T00:00:00+00:00</lastmod>
     <priority>0.8500</priority>
   </url>
   <url>
-    <loc>https://release.arithmoedge.com/ai-core.html</loc>
+    <loc>https://release.arithmoedge.com/ai-engines.html</loc>
     <lastmod>2026-12-04T00:00:00+00:00</lastmod>
     <priority>0.8500</priority>
   </url>

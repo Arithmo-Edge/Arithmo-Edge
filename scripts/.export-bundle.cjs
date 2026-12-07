@@ -167,13 +167,13 @@ var init_ecosystem = __esm({
       },
       {
         num: "05",
-        href: "contests.html",
+        href: "contest-engine.html",
         label: "05. Contest Engine & Flaw Audit",
         shortLabel: "05. Contest Engine & Flaw Audit"
       },
       {
         num: "06",
-        href: "ai-core.html",
+        href: "ai-engines.html",
         label: "06. 42-Engine AI Core",
         shortLabel: "06. 42-Engine AI Core"
       },
@@ -626,7 +626,7 @@ var init_ecosystem = __esm({
           "Barycentric & Complex Number Coordinate Methods"
         ],
         relatedDocPage: {
-          href: "contests.html",
+          href: "contest-engine.html",
           label: "Inspect GeoGebra Tool & Contest Engine"
         }
       },
@@ -760,7 +760,7 @@ var init_ecosystem = __esm({
           "Invariant + Modular Hybrid Proof Writing"
         ],
         relatedDocPage: {
-          href: "contests.html",
+          href: "contest-engine.html",
           label: "Inspect Sunday Mega & World Cup Engine"
         }
       },
@@ -819,7 +819,7 @@ var init_ecosystem = __esm({
           }
         ],
         relatedDocPage: {
-          href: "contests.html",
+          href: "contest-engine.html",
           label: "Open Contest Engine & Find the Flaw Demo"
         }
       },
@@ -937,7 +937,7 @@ var init_ecosystem = __esm({
           }
         ],
         relatedDocPage: {
-          href: "ai-core.html",
+          href: "ai-engines.html",
           label: "Inspect All 42 AI Engines & Token Meter"
         }
       },
@@ -3263,14 +3263,14 @@ var init_media = __esm({
       arenasZeroFrag: pexels(5412396),
       arenasAllRounder: pexels(30182768),
       arenasMatchmaking: pexels(5960157),
-      // 05. ContestsPage (contests.html)
+      // 05. ContestsPage (contest-engine.html)
       contestsHero: pexels(6238050),
       contestsQuorum: pexels(28397730),
       contestsToph: pexels(1181244),
       contestsBdmo: pexels(5412285),
       contestsFlaw: pexels(33688463),
       contestsWorldCup: pexels(38819435),
-      // 06. AiCorePage (ai-core.html)
+      // 06. AiCorePage (ai-engines.html)
       aiHero: pexels(8386440),
       aiDualModel: pexels(3861972),
       aiSympy: pexels(546819),
@@ -6780,8 +6780,8 @@ var init_HomePage = __esm({
               { href: "why-arithmo.html", num: "02", title: "Why Arithmo-Edge?", desc: "Legacy vs. Arithmo matrix, ELO uniqueness & QPRT-4 fairness." },
               { href: "architecture.html", num: "03", title: "14-Site Architecture", desc: "14 portals, Cloudflare Workers, & BigInt Miller-Rabin." },
               { href: "arenas-elo.html", num: "04", title: "5 Arenas & 100 ELO Tiers", desc: "3-Button Contest Tab, 12 Shadow Bots & 100-Tier simulator." },
-              { href: "contests.html", num: "05", title: "Contest Engine & Flaw Audit", desc: "BdMO categories, 3-user quorum, 3-mode credits & World Cup." },
-              { href: "ai-core.html", num: "06", title: "42-Engine AI Core", desc: "Gemini + Qwen-Math + SymPy & Zero-Copy Genome." },
+              { href: "contest-engine.html", num: "05", title: "Contest Engine & Flaw Audit", desc: "BdMO categories, 3-user quorum, 3-mode credits & World Cup." },
+              { href: "ai-engines.html", num: "06", title: "42-Engine AI Core", desc: "Gemini + Qwen-Math + SymPy & Zero-Copy Genome." },
               { href: "security-qprt4.html", num: "07", title: "QPRT-4 & Legal Shield", desc: "Full-Screen App Lockdown, MBTS & 11-Flag Blackhole." },
               { href: "academies.html", num: "08", title: "Academy Arena", desc: "Founding 25% discount, Dual-Handles & KYB shield." },
               { href: "pricing.html", num: "09", title: "Pricing & Wallet Checkout", desc: "Wallet-only checkout, 60s grace & Shadow Bot packs." },
@@ -7307,7 +7307,7 @@ var init_WhyArithmoPage = __esm({
               kicker: "04 \xB7 Uniqueness Pillar #2 \xB7 Subsite #6 Contest Engine",
               title: "True Olympiad Authenticity: Proofs, Find the Flaw & BdMO Warm-Ups",
               subtitle: "Serious mathematicians trust Arithmo-Edge because official rounds combine formal proof rubrics, adversarial hacking, preserved <3 quorum sets, and transparent 3-mode author credits.",
-              action: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("a", { href: "contests.html", className: "btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0", children: "Explore Contest Engine \u2192" })
+              action: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("a", { href: "contest-engine.html", className: "btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0", children: "Explore Contest Engine \u2192" })
             }
           ) }),
           /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(ScrollReveal, { delay: 0.05, children: /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "space-y-6", children: [
@@ -7364,7 +7364,7 @@ var init_WhyArithmoPage = __esm({
               kicker: "05 \xB7 Uniqueness Pillar #3 \xB7 Subsites #8, #9 & #13",
               title: "42 Hybrid AI Engines & Zero-Copy Mathematical Genome",
               subtitle: "AI at Arithmo-Edge accelerates post-contest mastery and problem synthesis while staying strictly locked out of live competition sessions.",
-              action: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("a", { href: "ai-core.html", className: "btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0", children: "Inspect All 42 AI Engines \u2192" })
+              action: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("a", { href: "ai-engines.html", className: "btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0", children: "Inspect All 42 AI Engines \u2192" })
             }
           ) }),
           /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(ScrollReveal, { delay: 0.05, children: /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "grid lg:grid-cols-12 gap-6 items-stretch", children: [
@@ -8934,7 +8934,7 @@ var init_ArenasEloPage = __esm({
               /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("h3", { className: "font-display text-xl font-bold text-white", children: "Live & Upcoming Scheduled Contests Only" }),
               /* @__PURE__ */ (0, import_jsx_runtime12.jsxs)("p", { className: "ae-prose text-justify text-sm text-slate-300 leading-relaxed", children: [
                 "The dedicated ",
-                /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("a", { href: "contests.html", className: "text-amber-300 underline", children: "Contest Portal" }),
+                /* @__PURE__ */ (0, import_jsx_runtime12.jsx)("a", { href: "contest-engine.html", className: "text-amber-300 underline", children: "Contest Portal" }),
                 " hosts Mon\u2013Thu Codeforces-Div rounds (#01\u2013#04), Friday Flagship Mixed Olympiad (#05), Saturday Special Windows (Dec 21\u201322 BdMO & Academy Clashes), Periodic Sunday Mega, and World Cup brackets."
               ] })
             ] })
@@ -16382,8 +16382,8 @@ async function main() {
     ["why-arithmo.html", WhyArithmoPage2],
     ["architecture.html", ArchitecturePage2],
     ["arenas-elo.html", ArenasEloPage2],
-    ["contests.html", ContestsPage2],
-    ["ai-core.html", AiCorePage2],
+    ["contest-engine.html", ContestsPage2],
+    ["ai-engines.html", AiCorePage2],
     ["security-qprt4.html", SecurityQprt4Page2],
     ["academies.html", AcademiesPage2],
     ["pricing.html", PricingPage2],
