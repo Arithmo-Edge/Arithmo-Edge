@@ -601,7 +601,7 @@ export const WhyArithmoPage: React.FC = () => {
             title="True Olympiad Authenticity: Proofs, Find the Flaw &amp; BdMO Warm-Ups"
             subtitle="Serious mathematicians trust Arithmo-Edge because official rounds combine formal proof rubrics, adversarial hacking, preserved <3 quorum sets, and transparent 3-mode author credits."
             action={
-              <a href="contest-engine.html" className="btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
+              <a href="arena-rules.html" className="btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Explore Contest Engine →
               </a>
             }
@@ -686,7 +686,7 @@ export const WhyArithmoPage: React.FC = () => {
             title="42 Hybrid AI Engines &amp; Zero-Copy Mathematical Genome"
             subtitle="AI at Arithmo-Edge accelerates post-contest mastery and problem synthesis while staying strictly locked out of live competition sessions."
             action={
-              <a href="ai-engines.html" className="btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
+              <a href="neural-core.html" className="btn-glass px-4 py-2.5 text-xs sm:text-sm whitespace-nowrap shrink-0">
                 Inspect All 42 AI Engines →
               </a>
             }

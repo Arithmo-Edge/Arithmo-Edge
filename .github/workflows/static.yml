@@ -44,7 +44,7 @@ jobs:
           node --check dist/assets/js/main.js
           test -f dist/.nojekyll
           test -f dist/assets/css/style.css
-          for page in index why-arithmo architecture arenas-elo contest-engine ai-engines security-qprt4 academies pricing socials-forge governance roadmap pioneers; do
+          for page in index why-arithmo architecture arenas-elo arena-rules neural-core security-qprt4 academies pricing socials-forge governance roadmap pioneers; do
             test -f "dist/${page}.html" || { echo "Missing dist/${page}.html"; exit 1; }
           done
       - name: Setup Pages

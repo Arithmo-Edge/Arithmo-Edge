@@ -188,7 +188,7 @@ export const ArenasEloPage: React.FC = () => {
               </div>
               <h3 className="font-display text-xl font-bold text-white">Live &amp; Upcoming Scheduled Contests Only</h3>
               <p className="ae-prose text-justify text-sm text-slate-300 leading-relaxed">
-                The dedicated <a href="contest-engine.html" className="text-amber-300 underline">Contest Portal</a> hosts
+                The dedicated <a href="arena-rules.html" className="text-amber-300 underline">Contest Portal</a> hosts
                 Mon–Thu Codeforces-Div rounds (#01–#04), Friday Flagship Mixed Olympiad (#05), Saturday Special Windows
                 (Dec 21–22 BdMO &amp; Academy Clashes), Periodic Sunday Mega, and World Cup brackets.
               </p>

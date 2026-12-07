@@ -3,8 +3,8 @@ export type PageId =
   | 'why-arithmo.html'
   | 'architecture.html'
   | 'arenas-elo.html'
-  | 'contest-engine.html'
-  | 'ai-engines.html'
+  | 'arena-rules.html'
+  | 'neural-core.html'
   | 'security-qprt4.html'
   | 'academies.html'
   | 'pricing.html'
@@ -44,13 +44,13 @@ export const NAV_ROUTES: Array<{
   },
   {
     num: '05',
-    href: 'contest-engine.html',
+    href: 'arena-rules.html',
     label: '05. Contest Engine & Flaw Audit',
     shortLabel: '05. Contest Engine & Flaw Audit',
   },
   {
     num: '06',
-    href: 'ai-engines.html',
+    href: 'neural-core.html',
     label: '06. 42-Engine AI Core',
     shortLabel: '06. 42-Engine AI Core',
   },
@@ -579,7 +579,7 @@ export const PORTALS_14: PortalNode[] = [
       'Barycentric & Complex Number Coordinate Methods',
     ],
     relatedDocPage: {
-      href: 'contest-engine.html',
+      href: 'arena-rules.html',
       label: 'Inspect GeoGebra Tool & Contest Engine',
     },
   },
@@ -721,7 +721,7 @@ export const PORTALS_14: PortalNode[] = [
       'Invariant + Modular Hybrid Proof Writing',
     ],
     relatedDocPage: {
-      href: 'contest-engine.html',
+      href: 'arena-rules.html',
       label: 'Inspect Sunday Mega & World Cup Engine',
     },
   },
@@ -785,7 +785,7 @@ export const PORTALS_14: PortalNode[] = [
       },
     ],
     relatedDocPage: {
-      href: 'contest-engine.html',
+      href: 'arena-rules.html',
       label: 'Open Contest Engine & Find the Flaw Demo',
     },
   },
@@ -913,7 +913,7 @@ export const PORTALS_14: PortalNode[] = [
       },
     ],
     relatedDocPage: {
-      href: 'ai-engines.html',
+      href: 'neural-core.html',
       label: 'Inspect All 42 AI Engines & Token Meter',
     },
   },

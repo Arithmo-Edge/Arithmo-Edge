@@ -39,7 +39,7 @@ export const MEDIA = {
   arenasAllRounder: pexels(30182768),
   arenasMatchmaking: pexels(5960157),
 
-  // 05. ContestsPage (contest-engine.html)
+  // 05. ContestsPage (arena-rules.html)
   contestsHero: pexels(6238050),
   contestsQuorum: pexels(28397730),
   contestsToph: pexels(1181244),
@@ -47,7 +47,7 @@ export const MEDIA = {
   contestsFlaw: pexels(33688463),
   contestsWorldCup: pexels(38819435),
 
-  // 06. AiCorePage (ai-engines.html)
+  // 06. AiCorePage (neural-core.html)
   aiHero: pexels(8386440),
   aiDualModel: pexels(3861972),
   aiSympy: pexels(546819),
