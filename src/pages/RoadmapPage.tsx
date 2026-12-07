@@ -187,7 +187,7 @@ const ROADMAP_FAQS = [
   },
   {
     q: 'When does the custom .com domain launch relative to arithmo-edge.github.io?',
-    a: 'Our custom .com domain launches alongside the full production ecosystem in 2 months. All arithmo-edge.github.io/Introductory-Landing-Page/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK.',
+    a: 'Our custom .com domain launches alongside the full production ecosystem in 2 months. All https://release.arithmoedge.com/Intro/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK.',
   },
   {
     q: 'What happens to question sets if an official contest has fewer than 3 registered competitors?',

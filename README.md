@@ -43,7 +43,7 @@ flowchart TB
         EDGE["Cloudflare Workers (Zero GitHub Actions) + Read-Shield Cache"]
     end
 
-    CORE["0. Core Portal\narithmo-edge.github.io/Arithmo-Edge/"]
+    CORE["0. Core Portal\nhttps://release.arithmoedge.com/"]
 
     subgraph ARENAS["5 Core Arenas: 2–10p Arena Duels & 12-Persona Shadow Bot Gauntlet Live Here"]
         NT["1. Number Theory\n(#00F0FF Cyan)"]
@@ -103,7 +103,7 @@ flowchart TB
 <summary><strong>1. The 14 Federated Portals (Core Portal + Subsites #1–#13)</strong></summary>
 <br />
 
-- **0. Core Portal (`arithmo-edge.github.io/Arithmo-Edge/`):** **V1.0 Genesis Live (Dec 16, 2026)** alongside Mixed Olympiad (`#05`). Gmail SSO onboarding, `@handle` registration (7-day 1-time free rename; `$2.99` once/year thereafter; permanent `@handle` tombstone upon deletion), Free Printable Guidebook, Internal `Arithmo Wallet` checkout, Overall All-Rounder Rating (`TRK-16` Seed `300`), and Co-Founder Patronage hub.
+- **0. Core Portal (`https://release.arithmoedge.com/`):** **V1.0 Genesis Live (Dec 16, 2026)** alongside Mixed Olympiad (`#05`). Gmail SSO onboarding, `@handle` registration (7-day 1-time free rename; `$2.99` once/year thereafter; permanent `@handle` tombstone upon deletion), Free Printable Guidebook, Internal `Arithmo Wallet` checkout, Overall All-Rounder Rating (`TRK-16` Seed `300`), and Co-Founder Patronage hub.
 - **1. Number Theory Arena (`arithmo-edge.github.io/number-theory/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#00F0FF` Electric Cyan arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Foundry Initiate* → *Arithmetic Singularity*); Seed `60` continuity (`TRK-01` 200 / `TRK-06` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
 - **2. Algebra Arena (`arithmo-edge.github.io/algebra/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#8B5CF6` Vibrant Violet arena; Mon–Thu Codeforces-Div rated rounds; 12 titles (*Variable Initiate* → *Algebraic Singularity*); Seed `60` continuity (`TRK-02` 200 / `TRK-07` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
 - **3. Geometry Arena (`arithmo-edge.github.io/geometry/`):** **Progressive Unlock (Post-V1.0)** · Fixed `#F59E0B` Laser Amber arena; Mon–Thu Codeforces-Div rated rounds; built-in GeoGebra studio; 12 titles (*Euclidean Initiate* → *Geometric Singularity*); Seed `60` continuity (`TRK-03` 200 / `TRK-08` 0); hosts `2–10p` Arena Duels &amp; Shadow Bot Play Zone.
@@ -311,7 +311,7 @@ Structured with clean API boundaries from Day 1, Olympiad Edge scales across an 
   <p>
     <a href="https://github.com/orgs/Arithmo-Edge/repositories"><strong>Explore Repositories</strong></a> &nbsp;•&nbsp;
     <a href="https://github.com/orgs/Arithmo-Edge/discussions"><strong>Join Discussions</strong></a> &nbsp;•&nbsp;
-    <a href="https://arithmo-edge.github.io/Introductory-Landing-Page/"><strong>Explore 13-Page Showcase</strong></a>
+    <a href="https://release.arithmoedge.com/Intro/"><strong>Explore 13-Page Showcase</strong></a>
   </p>
   <p><sub>Support &amp; Sponsorships: rayaantasnim@gmail.com · Custom .com Domain Launching 2 Months Post-Launch</sub></p>
   <hr><center>Authorized by Rayaan Tasnim <br>© All Rights Reserved <br>© Arithmo-Edge <br>Powered by Olympiad Edge</center>

@@ -221,14 +221,14 @@ var init_ecosystem = __esm({
       },
       {
         num: "14",
-        href: "https://rayaantasnim.github.io/Arithmo-Gallery/",
+        href: "https://release.arithmoedge.com/Gallery/",
         label: "14. Visual Gallery",
         shortLabel: "14. Visual Gallery",
         external: true
       },
       {
         num: "15",
-        href: "https://arithmo-edge.github.io/Contest-Portal/",
+        href: "https://release.arithmoedge.com/contest/",
         label: "15. Contest Mechanisms & Problem Setting Rulebook",
         shortLabel: "15. Contest Mechanisms & Problem Setting Rulebook",
         external: true,
@@ -236,7 +236,7 @@ var init_ecosystem = __esm({
       },
       {
         num: "16",
-        href: "https://rayaantasnim.github.io/Rating-Telemetry/",
+        href: "https://release.arithmoedge.com/rating/",
         label: "16. Rating Telemetry Hub",
         shortLabel: "16. Rating Telemetry Hub",
         external: true,
@@ -378,8 +378,8 @@ var init_ecosystem = __esm({
         },
         shortTitle: "Arithmo-Edge Core Portal",
         roleSummary: "V1.0 Genesis Live (Dec 16) \xB7 Central Auth, @handle Governance & All-Rounder Telemetry",
-        displayUrl: "arithmo-edge.github.io/Arithmo-Edge/",
-        fullUrl: "https://arithmo-edge.github.io/Arithmo-Edge/",
+        displayUrl: "https://release.arithmoedge.com/",
+        fullUrl: "https://release.arithmoedge.com/",
         title: "Core Portal: Arithmo-Edge Core Portal",
         titleHeader: "Core Portal: Arithmo-Edge Core Portal",
         desc: "Primary V1.0 Genesis hub launching Dec 16, 2026 alongside Flagship Mixed Mathematical Olympiad (#05). Orchestrates Gmail SSO, custom @handle registration (7-day 1-time free change; $2.99 once/year thereafter; permanent @handle tombstone upon deletion while anonymized Zero-PII data remains for AI training), Subscriptions & 7-day 1-time free trial, Closed-loop Personal Arithmo Wallet, Free Printable Guidebook, Overall All-Rounder Rating (Seed 300), and \u2615 Support the 13-Year-Old System Architect / Buy Me a Coffee.",
@@ -2186,7 +2186,7 @@ var init_ecosystem = __esm({
         ]
       }
     ];
-    RATING_TELEMETRY_HUB_URL = "https://rayaantasnim.github.io/Rating-Telemetry/";
+    RATING_TELEMETRY_HUB_URL = "https://release.arithmoedge.com/rating/";
     ALL_ROUNDER_TIERS = [
       {
         range: "0\u2013599",
@@ -14884,7 +14884,7 @@ var init_RoadmapPage = __esm({
       },
       {
         q: "When does the custom .com domain launch relative to arithmo-edge.github.io?",
-        a: "Our custom .com domain launches alongside the full production ecosystem in 2 months. All arithmo-edge.github.io/Introductory-Landing-Page/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK."
+        a: "Our custom .com domain launches alongside the full production ecosystem in 2 months. All https://release.arithmoedge.com/Intro/ and 14 portal endpoints remain intact and synchronized via Arithmo-Core-SDK."
       },
       {
         q: "What happens to question sets if an official contest has fewer than 3 registered competitors?",
